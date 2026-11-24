@@ -41,48 +41,72 @@
       },
       "releases": [
         {
-          "version": "22.0.6+neoforge",
+          "version": "21.2.14+fabric",
           "source": "modrinth",
-          "published": "2026-11-16T17:25:13.227972Z",
+          "published": "2026-11-24T17:21:26.857079Z",
           "prerelease": false,
           "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "neoforge"
-          ],
-          "files": [
-            {
-              "name": "architectury-neoforge-22.0.6.jar",
-              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/faZ1g4vs/architectury-neoforge-22.0.6.jar",
-              "size": 622642,
-              "hashes": {
-                "sha1": "c163d336096804a9cf5455a73dc7bdc47eed033d",
-                "sha512": "b411017eb85409a6ae3b2ee7b0ac414fa3de198442d9c1ae6d5c529e0628a9428479fdd4f8b19c93ed80704f25109d0c4a9f1b5e57c74211b72c347e72676805"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "22.0.6+fabric",
-          "source": "modrinth",
-          "published": "2026-11-16T17:25:13.217899Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
+            "26.2"
           ],
           "loaders": [
             "fabric"
           ],
           "files": [
             {
-              "name": "architectury-fabric-22.0.6.jar",
-              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Njpa4lhR/architectury-fabric-22.0.6.jar",
-              "size": 622575,
+              "name": "architectury-fabric-21.2.14.jar",
+              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/h0lxxX0G/architectury-fabric-21.2.14.jar",
+              "size": 654032,
               "hashes": {
-                "sha1": "045bb291a25967e82770308d77fd9dbbdefd54d6",
-                "sha512": "ba6c4facc8b6fd0bc2759de295b2db007471a7baa3523ca9163c2e17d7106ed1c6bf90dd54ba9da6235fba5a84141739b18e06be7fd0beea628cb67c7eaa2ec5"
+                "sha1": "1a054becf6d01d7e1957e760e04189bbd99b41ab",
+                "sha512": "e9ad3c506d032d4f02573e687e744152d5b0a0fb2ae28e0ab4f603bd6fe5e07a74685f4d091654080643bad391f2656e332ad173670423c0da7377516ae82eb0"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "21.2.14+neoforge",
+          "source": "modrinth",
+          "published": "2026-11-24T17:21:26.854662Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "neoforge"
+          ],
+          "files": [
+            {
+              "name": "architectury-neoforge-21.2.14.jar",
+              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/bpTtIXMw/architectury-neoforge-21.2.14.jar",
+              "size": 651977,
+              "hashes": {
+                "sha1": "1bc58d23ea966c73c86f6680351dbe0525583315",
+                "sha512": "6c98cba0591b441a3159b78c29e7a38a027730cf73823ee91c31ecaa555f025b36fbec8c65a3f9c149dd12b6e348d2196759ba2d3b4aa414f262583cb622b595"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "20.2.19+fabric",
+          "source": "modrinth",
+          "published": "2026-11-24T15:54:34.381682Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "architectury-fabric-20.2.19.jar",
+              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/mdKWkQZP/architectury-fabric-20.2.19.jar",
+              "size": 652751,
+              "hashes": {
+                "sha1": "ff5465324964ccfa93bd0f57f06eae43c68c32d8",
+                "sha512": "ba74ab3d93fb2ea5f9c472557ea7eaa05746bb43989a0d45cd6671dbda2222d9487852eeb00e5d3a7e281b48d168b3af7542181428a8dce5c20c13a3181a4d70"
               },
               "primary": true
             }
@@ -107,30 +131,6 @@
               "hashes": {
                 "sha1": "cab4d3e8166d7f9d546b4b94e4e1ddf3b168124c",
                 "sha512": "14b196c987643e7470fe210460f366ddfbfb6205febb14f8a7be476d18bc6d212e1d3d7ec546376187daa8245eed5fdbf1eabb1184dda75968c5c618d864366d"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "21.1.13+fabric",
-          "source": "modrinth",
-          "published": "2026-11-16T17:20:35.566137Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "architectury-fabric-21.1.13.jar",
-              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Qnq8I4rX/architectury-fabric-21.1.13.jar",
-              "size": 624173,
-              "hashes": {
-                "sha1": "1a6c88dd2d372f6aa60d27eef855bccaf8443c74",
-                "sha512": "24b607e0a9e453589fde96f0be4d29a499ad04f70ad53cfb2a0b64be6ac9f0bc7430001ea731c8cf4d7468e986116eb0e44fced6a2604c33f35ed004c3d1cb91"
               },
               "primary": true
             }
@@ -187,30 +187,6 @@
           ]
         },
         {
-          "version": "21.1.12+fabric",
-          "source": "modrinth",
-          "published": "2026-10-09T19:23:17.877564Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "architectury-fabric-21.1.12.jar",
-              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/ohb3PBGZ/architectury-fabric-21.1.12.jar",
-              "size": 624143,
-              "hashes": {
-                "sha1": "13358dcb2fcd29890f9ee73109553c179940c9e6",
-                "sha512": "df244fce6ffe38209e70d88696e05570e261b43780f76bd19e7a1813ffc29e128b21de6776816f3e76e50ffa0dcd32141fc3a09e5c33066f46e35d9d364dc173"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
           "version": "13.0.11+neoforge",
           "source": "modrinth",
           "published": "2026-07-23T09:57:30.306316Z",
@@ -236,7 +212,7 @@
           ]
         }
       ],
-      "latest": "22.0.6+neoforge"
+      "latest": "21.2.14+fabric"
     },
     "axiom": {
       "name": "Axiom",
@@ -3237,6 +3213,30 @@
       },
       "releases": [
         {
+          "version": "0.167.1+26.4",
+          "source": "modrinth",
+          "published": "2026-11-24T15:28:46.210106Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4-pre-1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.167.1+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/e3fLe6Cu/fabric-api-0.167.1%2B26.4.jar",
+              "size": 1636737,
+              "hashes": {
+                "sha1": "9304537680d158a3ccaa5d5cacb2758937c0aa27",
+                "sha512": "c2786b9a1da3abfe9bbe6611ce8a834abf7703f44004956fcfd72a8b2026b85520a36a26a7b51da3106278c253c81ffeb3a9fb47217bc6d649e21b6b3d5813d4"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.167.0+26.4",
           "source": "modrinth",
           "published": "2026-11-23T13:41:39.209222Z",
@@ -3279,30 +3279,6 @@
               "hashes": {
                 "sha1": "5784ccebbac7ad1729da9c4f7207d2f2e96e73ee",
                 "sha512": "c01532a9a46ae90f83fb57de265e884bbb46106a844e6d9db21d08d1713f360e0a987255d5d965697465fe3910798af6c5dcf64ed3d34e85064ca41b7bff3d20"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.166.4+26.4",
-          "source": "modrinth",
-          "published": "2026-11-20T14:50:55.474355Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.4-snapshot-10"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.166.4+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/4UONjsQe/fabric-api-0.166.4%2B26.4.jar",
-              "size": 1583834,
-              "hashes": {
-                "sha1": "ffb4980d979c8611130345ee92e716fd06cad15d",
-                "sha512": "c7522d050353af841c3b13577ed1fef3fbf8a916f1e2064e0390ad91158cbb207c7014e08ae0ece6a5a959414b086eaec6d7bc4e076ae6f430d414b4b390f8f4"
               },
               "primary": true
             }
