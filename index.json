@@ -7610,6 +7610,54 @@
       },
       "releases": [
         {
+          "version": "0.3.0-alpha.0.8+26.4-pre-1",
+          "source": "modrinth",
+          "published": "2026-11-27T12:22:04.962707Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4-pre-1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ScalableLux-fabric-mc26.4-pre-1-0.3.0-alpha.0.8-all.jar",
+              "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/clNe57kH/ScalableLux-fabric-mc26.4-pre-1-0.3.0-alpha.0.8-all.jar",
+              "size": 192499,
+              "hashes": {
+                "sha1": "0e77aec62f94bb0ff1b43576ef0d46e067395941",
+                "sha512": "b4e695ac6dfa45ca4c63054989135abfdf8cfbfeb4d4b2a624b654e010c0047ecd631afba2039255eeb222da474ffb2877f76f1ce90fc782f994b9f77bbec51d"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "0.3.0-alpha.0.7+26.3",
+          "source": "modrinth",
+          "published": "2026-11-27T12:06:39.366059Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
+              "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Rk0njkTn/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
+              "size": 192490,
+              "hashes": {
+                "sha1": "b8e4e39123d40cb68cf1184aa14c0661da7c98a5",
+                "sha512": "22a176c9ef8b939b5692fb820e7b2f051fe8d35be3799aa27f352ffb24e3320db1463bcf5dce970d0e8a0d3cf09b7cf200b78476fb81556cb6c35f157bc616af"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.3.0-alpha.0.6+26.3",
           "source": "modrinth",
           "published": "2026-09-16T13:41:48.559727Z",
@@ -7628,31 +7676,6 @@
               "hashes": {
                 "sha1": "d51dcbe901452a1cb378139ca351009254e7ab0d",
                 "sha512": "ded5a939fb20ab81c1f33b147ca9b98050773dbb28dff16df939c7d567b626809522994ec8dbfb99e7f498dc6a4e62f25e141a87d18efb43f73fc5ad1569ccc9"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.3.0-alpha.0.4+26.3-rc-2",
-          "source": "modrinth",
-          "published": "2026-09-12T09:16:24.024646Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.3",
-            "26.3-rc-2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "ScalableLux-fabric-0.3.0-alpha.0.4-all.jar",
-              "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/z2JqNJyJ/ScalableLux-fabric-0.3.0-alpha.0.4-all.jar",
-              "size": 193027,
-              "hashes": {
-                "sha1": "b363d41dbe12000ed8290cf4ea85c888093fa10a",
-                "sha512": "4684717bc68f78ddf4166edd7fa78746b5e1770573f1eb15acfd696736b7a96ec2adcb49bc24ce02281e6e2ccb6003a565849fe91ed3a9f7ff686f55f65d35de"
               },
               "primary": true
             }
