@@ -1143,6 +1143,34 @@
       },
       "releases": [
         {
+          "version": "5.30-fabric",
+          "source": "modrinth",
+          "published": "2026-12-02T17:35:06.055090Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "bluemap-5.30-fabric.jar",
+              "url": "https://cdn.modrinth.com/data/swbUV1cr/versions/a0AceKdM/bluemap-5.30-fabric.jar",
+              "size": 7155795,
+              "hashes": {
+                "sha1": "f7895f869ac9bc2a8ffa943a8d0b817deb65dc31",
+                "sha512": "f50dfd146e5ee74300cf3170ab6868e407cdcbe6804ca499680e749a966e34fe859e90f72e49efd8549c9dcb632df8506380e3746d5a00cfabd0c06a12e5271e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "5.29-fabric",
           "source": "modrinth",
           "published": "2026-10-10T17:42:04.727286Z",
@@ -1193,34 +1221,6 @@
               "hashes": {
                 "sha1": "0f4289092d6cd5e1e028ace14b4464f096e90595",
                 "sha512": "21978808ee083f6abe06ba23fd0ff6c0e07fcfa7260f3e1cff959a517836e3e71a08a43574a3711ec37456bd6ad9fc1ebaabb736b590ee53f0d79f01637f8b26"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "5.27-fabric",
-          "source": "modrinth",
-          "published": "2026-09-16T07:20:43.247387Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2",
-            "26.2",
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "bluemap-5.27-fabric.jar",
-              "url": "https://cdn.modrinth.com/data/swbUV1cr/versions/MX0sTM4l/bluemap-5.27-fabric.jar",
-              "size": 7025635,
-              "hashes": {
-                "sha1": "3bdb1400b8976cbf0fd4d78ed3f8c69ee4c24d6f",
-                "sha512": "bfc07f69c6582b892967e8b2cd11c37ac2cad2b1930f7e325c9acd6ddad389752f082f9f3d735e2d4e2528fa7888c152e29c1e28dcf68acc0afd368828b67d34"
               },
               "primary": true
             }
@@ -1312,7 +1312,7 @@
           ]
         }
       ],
-      "latest": "5.29-fabric"
+      "latest": "5.30-fabric"
     },
     "botinventory-carpet": {
       "name": "BotInventory",
@@ -3548,6 +3548,77 @@
       },
       "releases": [
         {
+          "version": "1.14.4+kotlin.2.5.0",
+          "source": "modrinth",
+          "published": "2026-12-02T13:36:17.580590Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.14",
+            "1.14.1",
+            "1.14.2",
+            "1.14.3",
+            "1.14.4",
+            "1.15",
+            "1.15.1",
+            "1.15.2",
+            "1.16",
+            "1.16.1",
+            "1.16.2",
+            "1.16.3",
+            "1.16.4",
+            "1.16.5",
+            "1.17",
+            "1.17.1",
+            "1.18",
+            "1.18.1",
+            "1.18.2",
+            "1.19",
+            "1.19.1",
+            "1.19.2",
+            "1.19.3",
+            "1.19.4",
+            "1.20",
+            "1.20.1",
+            "1.20.2",
+            "1.20.3",
+            "1.20.4",
+            "1.20.5",
+            "1.20.6",
+            "1.21",
+            "1.21.1",
+            "1.21.2",
+            "1.21.3",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.7",
+            "1.21.8",
+            "1.21.9",
+            "1.21.10",
+            "1.21.11",
+            "26.1",
+            "26.1.1",
+            "26.1.2",
+            "26.2",
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+              "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+              "size": 8344584,
+              "hashes": {
+                "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+                "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "1.14.2+kotlin.2.4.21",
           "source": "modrinth",
           "published": "2026-10-09T08:17:15.786208Z",
@@ -3688,79 +3759,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "1.14.0+kotlin.2.4.20",
-          "source": "modrinth",
-          "published": "2026-09-07T12:42:46.001553Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.14",
-            "1.14.1",
-            "1.14.2",
-            "1.14.3",
-            "1.14.4",
-            "1.15",
-            "1.15.1",
-            "1.15.2",
-            "1.16",
-            "1.16.1",
-            "1.16.2",
-            "1.16.3",
-            "1.16.4",
-            "1.16.5",
-            "1.17",
-            "1.17.1",
-            "1.18",
-            "1.18.1",
-            "1.18.2",
-            "1.19",
-            "1.19.1",
-            "1.19.2",
-            "1.19.3",
-            "1.19.4",
-            "1.20",
-            "1.20.1",
-            "1.20.2",
-            "1.20.3",
-            "1.20.4",
-            "1.20.5",
-            "1.20.6",
-            "1.21",
-            "1.21.1",
-            "1.21.10",
-            "1.21.11",
-            "1.21.2",
-            "1.21.3",
-            "1.21.4",
-            "1.21.5",
-            "1.21.6",
-            "1.21.7",
-            "1.21.8",
-            "1.21.9",
-            "26.1",
-            "26.1.1",
-            "26.1.2",
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-language-kotlin-1.14.0+kotlin.2.4.20.jar",
-              "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/BKnpByHl/fabric-language-kotlin-1.14.0%2Bkotlin.2.4.20.jar",
-              "size": 8142858,
-              "hashes": {
-                "sha1": "41ca3595b9570c658d22c6fecf59115cf6f05792",
-                "sha512": "6f2890448dad00547b11e0b0141609fd4a1d73fa5fc2126495e73d1ebe55c8228b6e6a98a5bd19f3c0da417ce6d1765c0468398722b4b9c73140e56cfdf35b90"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "1.14.2+kotlin.2.4.21"
+      "latest": "1.14.4+kotlin.2.5.0"
     },
     "fabricproxy-lite": {
       "name": "FabricProxy-Lite",
