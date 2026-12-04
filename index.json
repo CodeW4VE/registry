@@ -495,6 +495,390 @@
       },
       "releases": [
         {
+          "version": "2.3.3+26.3",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:16.110911Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+26.3.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/Z4jZyqnU/beaconator-2.3.3%2B26.3.jar",
+              "size": 306293,
+              "hashes": {
+                "sha1": "529abe7c52c51e5ce31dc385f6f75b75bf53fa91",
+                "sha512": "a5ca7017eb417ccccc7e7f83563df260342b5f694840ae0234ece6f350009256c1e7f307add371c152439e9a9e9bd23d997a58f5a1cdd131def29d899ee6efbb"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+26.1.2",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:15.571654Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+26.1.2.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/9Sx3OMHB/beaconator-2.3.3%2B26.1.2.jar",
+              "size": 306057,
+              "hashes": {
+                "sha1": "773de80a0ddcdc69ab07057724671ae61ea00961",
+                "sha512": "3218fd6b2f4ff5b209ed98a48d341248b52d916dfcdcb310f1f937b2af5d287ce143e8013cb578ee6d039af478d9a997908c3ef55fbb254c72c8f744281c3e9e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.11",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:15.167765Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.11"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/F1SayOSp/beaconator-2.3.3%2B1.21.11.jar",
+              "size": 306378,
+              "hashes": {
+                "sha1": "0c7a4179273991d5fadc43571b0ca9d91e2c7aa8",
+                "sha512": "fd549c694533ceac41f3ccceca18a04f0bbfd61948e957f7f11420bfd6dd276410e35e78fbeab9327cb1eab08a011265824e0874507f692986cee92a71419c9b"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.8",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:14.830096Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.8"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.8.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/dY6Z76qa/beaconator-2.3.3%2B1.21.8.jar",
+              "size": 307970,
+              "hashes": {
+                "sha1": "cdcf9a3015fd4d3d843fab9fbb3854bdd5e08bca",
+                "sha512": "0c1da6015b923649bbfb5ca54a0b61005f4ebbfcc87dde419449fa619b6871bb33da8364428d59c9a01e602c0d3faa076b57c73e235b35e1a973c378f8c3f196"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.7",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:14.327857Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.7"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.7.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/D9z1aqa0/beaconator-2.3.3%2B1.21.7.jar",
+              "size": 307971,
+              "hashes": {
+                "sha1": "807b4680d9eb730d54ecf5d5828ab43f27755eb1",
+                "sha512": "1f3376dd47b81f608ce85f2656359e17af3775f53b16f5de6ae8c1bf8af83f6d0bead0ab8027d32d89406a255ad2aeeead9c640d99688d720ede9f1665656e71"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.6",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:13.653084Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.6"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.6.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/iPg7BmBI/beaconator-2.3.3%2B1.21.6.jar",
+              "size": 307970,
+              "hashes": {
+                "sha1": "47fe0c98092fe9e3d1cda545478157f4be5efc0c",
+                "sha512": "18e4335b07203edba29f939858c5440a0e2e74aa806fcc402debb74ced9ebb2f69973b71225361e13792aae6974e694573780834ef43be3c2fe3397086d5cd41"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.5",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:13.004809Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.5"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.5.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/XCksC3Cv/beaconator-2.3.3%2B1.21.5.jar",
+              "size": 307507,
+              "hashes": {
+                "sha1": "a3bd8d18792389f6cb1a75e707178d93c875da73",
+                "sha512": "38abe82d7f692535ba11dee265748fa336aad228de6748abf73643b753e3b764e3e7ceb6f005a9f28abed5971e006e1af163e781fe9c99111f4615eca2a32be3"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.4",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:12.501103Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.4.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/Hcb0K5jD/beaconator-2.3.3%2B1.21.4.jar",
+              "size": 304149,
+              "hashes": {
+                "sha1": "83031172e62c92f2416d54d52d6ac60be5e0af6c",
+                "sha512": "e75e89cf35d57baee4a5cf2c0cb1032a353375b8c5f7db874b50e4623369e43ed2c44e75fd481c6f8a06f6149fa992029ee1f5545ec3dc4a8b8fb7aac8bcf6be"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.3",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:12.042662Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.3.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/yFENtKba/beaconator-2.3.3%2B1.21.3.jar",
+              "size": 304100,
+              "hashes": {
+                "sha1": "f30da24fb377e9ef561fa85fbd8b1c6b1a6ca994",
+                "sha512": "5b932203e8d2794aedf2d9f3920b4edad65d0df2011c0a2d469be822f82b532e0ac6d2098c3964321b95fccfda8646b84e3d62fc46fd5523c1b98c7a6a210456"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21.2",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:11.104170Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.2.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/Zvno4lTL/beaconator-2.3.3%2B1.21.2.jar",
+              "size": 304099,
+              "hashes": {
+                "sha1": "e2dde415816cd9b0c079ef6a4d35dd1569f890a2",
+                "sha512": "fe574a671fbe8796b9f82caed1f569ccae4b6c517c3e38d30a608286dd79869a0c1e003ca97d4ea7279811c92daa9f9a13aa3534cedc34cf679133fc4ac519c7"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3+1.21",
+          "source": "modrinth",
+          "published": "2026-12-03T18:48:10.338595Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/gCmkdWAQ/beaconator-2.3.3%2B1.21.jar",
+              "size": 303693,
+              "hashes": {
+                "sha1": "7f45a6ea013508c9a4407ea9919bc639132ebc3c",
+                "sha512": "482f76279d9298aa9b03aa284dd73675ce4b97e0643611eed88714ac4721feda57c8e3016425992a2fad1c32d40709d0517c7c08493e180d3fb780510793953a"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.3.3",
+          "tag": "v2.3.3",
+          "source": "github",
+          "published": "2026-12-03T18:48:09Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "beaconator-2.3.3+1.21.1.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.1.jar",
+              "size": 303695,
+              "minecraft": [
+                "1.21.1"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.11.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.11.jar",
+              "size": 306378,
+              "minecraft": [
+                "1.21.11"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.2.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.2.jar",
+              "size": 304099,
+              "minecraft": [
+                "1.21.2"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.3.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.3.jar",
+              "size": 304100,
+              "minecraft": [
+                "1.21.3"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.4.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.4.jar",
+              "size": 304149,
+              "minecraft": [
+                "1.21.4"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.5.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.5.jar",
+              "size": 307507,
+              "minecraft": [
+                "1.21.5"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.6.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.6.jar",
+              "size": 307970,
+              "minecraft": [
+                "1.21.6"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.7.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.7.jar",
+              "size": 307971,
+              "minecraft": [
+                "1.21.7"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.8.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.8.jar",
+              "size": 307970,
+              "minecraft": [
+                "1.21.8"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+1.21.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B1.21.jar",
+              "size": 303693,
+              "minecraft": [
+                "1.21"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+26.1.2.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B26.1.2.jar",
+              "size": 306057,
+              "minecraft": [
+                "26.1.2"
+              ]
+            },
+            {
+              "name": "beaconator-2.3.3+26.3.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B26.3.jar",
+              "size": 306293,
+              "minecraft": [
+                "26.3"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21",
+            "1.21.1",
+            "1.21.11",
+            "1.21.2",
+            "1.21.3",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.7",
+            "1.21.8",
+            "26.1.2",
+            "26.3"
+          ]
+        },
+        {
           "version": "2.3.2+26.3",
           "source": "modrinth",
           "published": "2026-10-04T23:52:51.537621Z",
@@ -685,393 +1069,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "2.3.2+1.21.3",
-          "source": "modrinth",
-          "published": "2026-10-04T23:52:43.724246Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.2+1.21.3.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/C1468UFe/beaconator-2.3.2%2B1.21.3.jar",
-              "size": 304012,
-              "hashes": {
-                "sha1": "3cfeae13dea24cc8f60ba26379437f4038cd6b4d",
-                "sha512": "75e4fed1536e75f503f3e45b2e65d32aae58399125ab8700ac9336449e919c7b005a671394677be2bcf2b9ab297ecf2332581a1ed61fdb7c16d52dc47c32cd04"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.2+1.21.2",
-          "source": "modrinth",
-          "published": "2026-10-04T23:52:42.413533Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.2+1.21.2.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/pg4v3SNJ/beaconator-2.3.2%2B1.21.2.jar",
-              "size": 304011,
-              "hashes": {
-                "sha1": "ddae7e1fc087541d4dedc47ad0aa6217d40111ba",
-                "sha512": "38393aa357937748ad5b9326bc18c4262fccc1a70e9e45e474b7ec3271d6642314cc3e39ac6242a375fbc0a734b7db9172cae98d7fb7847568d3d8da143c5c93"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.2+1.21",
-          "source": "modrinth",
-          "published": "2026-10-04T23:52:41.644613Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21",
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.2+1.21.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/gVqcAoz2/beaconator-2.3.2%2B1.21.jar",
-              "size": 303605,
-              "hashes": {
-                "sha1": "9914f318255ebf2e45c23aa7c1751e4d8a6f52b3",
-                "sha512": "54b26c6107922d6d0d13aed9a616e4619585c7a95c450448023ad2b4d077033d88d7b2267be90c6f1287676ca84d5c2a809ed6dc874359c68e538cfd824ecabf"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.2",
-          "tag": "v2.3.2",
-          "source": "github",
-          "published": "2026-10-04T23:52:40Z",
-          "prerelease": false,
-          "files": [
-            {
-              "name": "beaconator-2.3.2+1.21.1.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.1.jar",
-              "size": 303607,
-              "minecraft": [
-                "1.21.1"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.11.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.11.jar",
-              "size": 306280,
-              "minecraft": [
-                "1.21.11"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.2.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.2.jar",
-              "size": 304011,
-              "minecraft": [
-                "1.21.2"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.3.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.3.jar",
-              "size": 304012,
-              "minecraft": [
-                "1.21.3"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.4.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.4.jar",
-              "size": 304061,
-              "minecraft": [
-                "1.21.4"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.5.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.5.jar",
-              "size": 307419,
-              "minecraft": [
-                "1.21.5"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.6.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.6.jar",
-              "size": 307882,
-              "minecraft": [
-                "1.21.6"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.7.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.7.jar",
-              "size": 307883,
-              "minecraft": [
-                "1.21.7"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.8.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.8.jar",
-              "size": 307882,
-              "minecraft": [
-                "1.21.8"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+1.21.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B1.21.jar",
-              "size": 303605,
-              "minecraft": [
-                "1.21"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+26.1.2.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B26.1.2.jar",
-              "size": 305973,
-              "minecraft": [
-                "26.1.2"
-              ]
-            },
-            {
-              "name": "beaconator-2.3.2+26.3.jar",
-              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.2/beaconator-2.3.2%2B26.3.jar",
-              "size": 306197,
-              "minecraft": [
-                "26.3"
-              ]
-            }
-          ],
-          "minecraft": [
-            "1.21",
-            "1.21.1",
-            "1.21.11",
-            "1.21.2",
-            "1.21.3",
-            "1.21.4",
-            "1.21.5",
-            "1.21.6",
-            "1.21.7",
-            "1.21.8",
-            "26.1.2",
-            "26.3"
-          ]
-        },
-        {
-          "version": "2.3.1+26.1.2",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:24.887432Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+26.1.2.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/fTk1pPIC/beaconator-2.3.1%2B26.1.2.jar",
-              "size": 304558,
-              "hashes": {
-                "sha1": "967e6a29ecf5f0c1455a859360085855d2dceb80",
-                "sha512": "7a5ebaf43737fbbd2fbcbf3f614b54d8c1537bca62092fed37b36c56eba33897fe89123f62c75d60195fb52f0a4bd0dc7e6a3e0287450d0d6be41ed81bba9b1f"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.11",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:23.317162Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.11"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.11.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/k19U7YqW/beaconator-2.3.1%2B1.21.11.jar",
-              "size": 304898,
-              "hashes": {
-                "sha1": "94e24f4f37d4f5ede954513799dd4a221ea978d7",
-                "sha512": "568467f60f426d09d22c8cead8565ab3d31db6ffc400dc6a7047cce1127c7278003e0113e27dfd9ea8677ae9f7f6f6bfaa359640c690caf90949f81b2123c183"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.8",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:21.570943Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.8"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.8.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/F64slyoB/beaconator-2.3.1%2B1.21.8.jar",
-              "size": 306503,
-              "hashes": {
-                "sha1": "54206219507619a5ef7e2f96e34f5f244e108dcd",
-                "sha512": "3c7e07d5bb57fc7186246d3a809a01d9891ef10482b76c1a862cab0fb854d9d46dbc2752ee9c431495b08dd936de4f69416165686efdc38addb75b7949d377f0"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.7",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:19.888520Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.7"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.7.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/yJBxVhiM/beaconator-2.3.1%2B1.21.7.jar",
-              "size": 306502,
-              "hashes": {
-                "sha1": "acb4e9c192205c9bc7d071a5f2b5ce9cd8b0e76c",
-                "sha512": "6af31b722ed875833abfa17d4c87ffac9d25fe6dcf0d3dd26cf120cfb1bad0a5ec4885ecf00f5716be24f5b58f23ba477dd5c49bb00339ba6651f85a56e282c6"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.6",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:18.050381Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.6"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.6.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/kzfZvjBH/beaconator-2.3.1%2B1.21.6.jar",
-              "size": 306503,
-              "hashes": {
-                "sha1": "c4488b678fb09205aaa8a9814079121f2410e4be",
-                "sha512": "fd75941027a6fa93d1b0973532bff3c7d8601b59216771baef5af930feeffca1786a401df26b63fc605bccce434065dab5a500572a15c388471ca2a0730743f6"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.5",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:16.473654Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.5"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.5.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/sVuNNPQi/beaconator-2.3.1%2B1.21.5.jar",
-              "size": 306036,
-              "hashes": {
-                "sha1": "7aef6b10c91ad15852eb484dc8a69ca9575dfa3a",
-                "sha512": "0e6b745c4d355d096295e69f5572bbc073fa333719649e12ee9acf418a56e571684efc67826f336561389fa05ce59103b95fa131936f265dc3d440ba7690f23a"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.4",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:14.912394Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.4.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/umu7O6H7/beaconator-2.3.1%2B1.21.4.jar",
-              "size": 302678,
-              "hashes": {
-                "sha1": "9ab44e4b35a41528817645db67ea223e54134626",
-                "sha512": "3ee86e5ae1041c31347d3e78585a63080cf5939efe76c2d62e58e78f1d7a5305cad49cdafa8c03f0d141fa7aadc9511923daf5bfe8c5d46e23ff742dcebc9d40"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.3.1+1.21.3",
-          "source": "modrinth",
-          "published": "2026-08-28T02:13:13.087624Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.1+1.21.3.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/XEZIJ7E3/beaconator-2.3.1%2B1.21.3.jar",
-              "size": 302629,
-              "hashes": {
-                "sha1": "5d0cf65a19f16307ddd562b7cc2ac3a05ad6e244",
-                "sha512": "6a03aab9008b26be195fab7d7a205604e17833c2b8b9e1612de45f8c01c445947b37db84e89f361db8b6237e753e07f3e87f5691efb80f7ad2ac353e68a03331"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "2.3.2+26.3"
+      "latest": "2.3.3+26.3"
     },
     "beep": {
       "name": "Beep",
@@ -3237,72 +3237,74 @@
       },
       "releases": [
         {
-          "version": "0.168.1+26.4",
+          "version": "0.155.4+26.1.2",
           "source": "modrinth",
-          "published": "2026-12-01T16:20:16.679084Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.4-pre-3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.168.1+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Bslqen7E/fabric-api-0.168.1%2B26.4.jar",
-              "size": 1662936,
-              "hashes": {
-                "sha1": "2c7fc1ea59b05a62d4d8930382a766f3ee222bd9",
-                "sha512": "3eef43c19cd169598ad9b26a0b02b2844ccd12b4c57e4b53da4308ac0fac113fc8213037195b95f444b0d7701a259e002a33c65058c058dac2bf9cc119ba240c"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.168.0+26.4",
-          "source": "modrinth",
-          "published": "2026-12-01T13:51:36.710006Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.4-pre-2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.168.0+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5OLXPfGn/fabric-api-0.168.0%2B26.4.jar",
-              "size": 1663055,
-              "hashes": {
-                "sha1": "e101af46e7cf4aeb9e951f0fd24dada04e0dcfe8",
-                "sha512": "9dfebf5f940a3aef8a1d75b0c754e73be5ff365463cccfce1d2fabbeb94cbe18b7548ae545368bd5b79ef66053640bb21506cb3450180dfb4b2536aedd501d55"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.168.0+26.3",
-          "source": "modrinth",
-          "published": "2026-12-01T13:42:17.159419Z",
+          "published": "2026-12-04T14:47:45.304082Z",
           "prerelease": false,
           "minecraft": [
-            "26.3"
+            "26.1.2",
+            "26.1.1",
+            "26.1"
           ],
           "loaders": [
             "fabric"
           ],
           "files": [
             {
-              "name": "fabric-api-0.168.0+26.3.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
-              "size": 1875408,
+              "name": "fabric-api-0.155.4+26.1.2.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/1Tj1Vv5F/fabric-api-0.155.4%2B26.1.2.jar",
+              "size": 2521383,
               "hashes": {
-                "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
-                "sha512": "5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21"
+                "sha1": "97b27a2b3fb487deec7388d17ad33ee9f62b3c7e",
+                "sha512": "db6bf7e28e8f1fb26bcd17408f82f747f61556b77a4b2635aa67fb22815523dba1bdfd1e05d8be126c154a4dc3e9988ab56adbdf06481a7d3168289981e3c60b"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "0.141.7+1.21.11",
+          "source": "modrinth",
+          "published": "2026-12-04T14:35:28.626031Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.11"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.141.7+1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+              "size": 2426111,
+              "hashes": {
+                "sha1": "e5805026aba354802b6117cc69ec483650909a73",
+                "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "0.116.19+1.21.1",
+          "source": "modrinth",
+          "published": "2026-12-04T14:24:17.891673Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.116.19+1.21.1.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+              "size": 2453994,
+              "hashes": {
+                "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+                "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82"
               },
               "primary": true
             }
@@ -3429,30 +3431,6 @@
           ]
         },
         {
-          "version": "0.116.16+1.21.1",
-          "source": "modrinth",
-          "published": "2026-09-01T10:29:57.072338Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.116.16+1.21.1.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/fpB2VatZ/fabric-api-0.116.16%2B1.21.1.jar",
-              "size": 2467467,
-              "hashes": {
-                "sha1": "07fcbd957f45592ac3ac63161b0bf4f0b724c665",
-                "sha512": "1ee763b538619b917b3bf02568dd2fb6c4ca3dc98e5554dc944e4524c316437946b00b6c1c4597ca86871f820b894c4b7b2b5701f7479e2dd057b0ea947886df"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
           "version": "0.102.0+1.21",
           "source": "modrinth",
           "published": "2024-08-07T18:04:55.412663Z",
@@ -3525,7 +3503,7 @@
           ]
         }
       ],
-      "latest": "0.168.0+26.3"
+      "latest": "0.155.4+26.1.2"
     },
     "fabric-language-kotlin": {
       "name": "Fabric Language Kotlin",
@@ -8236,9 +8214,34 @@
       },
       "releases": [
         {
-          "version": "4.0.1",
+          "version": "4.1.0",
           "source": "modrinth",
-          "published": "2026-10-28T04:03:37.580746Z",
+          "published": "2026-12-03T08:49:09.823696Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.0-fabric-mc26.2.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/LbE1V9ND/server_waypoint-4.1.0-fabric-mc26.2.jar",
+              "size": 2966839,
+              "hashes": {
+                "sha1": "49a4b43a9c537c397b26e47b8a5cd478093c4620",
+                "sha512": "9c3231ded4269460000f7a6003845c64d5c154bbb8993218d6e041c2fffa028c43fea6289d26c688a019ed473be88d8bc54d4f20a2aebbe3b735dc2202130396"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "4.1.0",
+          "source": "modrinth",
+          "published": "2026-12-03T08:49:07.992436Z",
           "prerelease": false,
           "minecraft": [
             "26.3"
@@ -8249,12 +8252,64 @@
           ],
           "files": [
             {
-              "name": "server_waypoint-4.0.1-fabric-mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/WHIsEilS/server_waypoint-4.0.1-fabric-mc26.3.jar",
-              "size": 2661736,
+              "name": "server_waypoint-4.1.0-fabric-mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/3jqEezfq/server_waypoint-4.1.0-fabric-mc26.3.jar",
+              "size": 2966812,
               "hashes": {
-                "sha1": "ca52e9730dec7a88fe192c6b5708f853c218cc1f",
-                "sha512": "362c5d97365e08fb113b56833e028c2135faacd83e214475a863a17c2782dce2097c16c447d25d740177152cf15f7fa2dc09c783a1c72cfe50c5389a86ecf398"
+                "sha1": "05a4852fd3b232b661488a497e0f235ef7a2b412",
+                "sha512": "7d76f1c0b75dfbea596a1d519ee1601c9472d23684e50994ed3f33ccfef62d745f382a18058c3ca5f968746a8dbe9a41bf19d3ed958b51c943579526aa284809"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "4.1.0",
+          "source": "modrinth",
+          "published": "2026-12-03T08:49:03.666940Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.9",
+            "1.21.10"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.0-fabric-mc1.21.9-1.21.10.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/tA4LV1sP/server_waypoint-4.1.0-fabric-mc1.21.9-1.21.10.jar",
+              "size": 2978267,
+              "hashes": {
+                "sha1": "c25269d1ac96db929d7e5317296820f199f81106",
+                "sha512": "360bb9c7c6b36440ce02cacb147850af08a6f90d8af4084dd1f4d7b52b883c713204911a1b1161a74e7722c795d80687ad0d1b5104b3e098d8f474af915d256c"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "4.1.0",
+          "source": "modrinth",
+          "published": "2026-12-03T08:32:35.392572Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.0-fabric-mc1.21-1.21.1.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/JU5sA4Ah/server_waypoint-4.1.0-fabric-mc1.21-1.21.1.jar",
+              "size": 2869003,
+              "hashes": {
+                "sha1": "691dc77362605dd767f2c35722aff056329123ef",
+                "sha512": "f8353adc2b1ab4b75ef84e0884428253d5142bbf354f337f9e9d1e7923bf99e7f3be590ddd5ae5f945871217c4d1e1d21ca8f9444ee7b8387af29fdd6e97ce50"
               },
               "primary": true
             }
@@ -8280,33 +8335,6 @@
               "hashes": {
                 "sha1": "f40e97cc1551d6c86840ae40a7ebc08dedb3efd5",
                 "sha512": "bf92546087a7e1203aa99740b312998a22f107cdec164ed9156d8185552c2fb56f5d3a1a40b5e67f412e7473bf56ff30606df916a225f881f217ab47a97cab3f"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "4.0.1",
-          "source": "modrinth",
-          "published": "2026-10-28T04:03:25.768757Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-4.0.1-fabric-mc26.1-26.1.2.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/euT9QzW5/server_waypoint-4.0.1-fabric-mc26.1-26.1.2.jar",
-              "size": 2661648,
-              "hashes": {
-                "sha1": "6e44d6cc8d2197ae4f20c7eab3b85f2dc3af5194",
-                "sha512": "014df7a995ee82ff39716b2e018c6c90b4460d5836f0be24c9bb2e5f93fa9beb128998a73900c8ee42de25c8f2b20507b92cd381264421701cb60bc922449d12"
               },
               "primary": true
             }
@@ -8388,60 +8416,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "3.0.4",
-          "source": "modrinth",
-          "published": "2026-08-24T08:51:09.460861Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-3.0.4-fabric-mc26.2.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/I5VAtOOR/server_waypoint-3.0.4-fabric-mc26.2.jar",
-              "size": 997908,
-              "hashes": {
-                "sha1": "4596a9a382791f657686d2c1a0ead4cf86c95400",
-                "sha512": "b30600b8004f847e341b2fad824e0b180ca5be9cd6c588899da28e0627e95f3906bbc147574e08f6c99fdee16e695e947e698eb0dde61c1700a7200ff32a218e"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "3.0.4",
-          "source": "modrinth",
-          "published": "2026-08-24T08:50:28.059391Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21",
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-3.0.4-fabric-mc1.21-1.21.1.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/lUku5qYZ/server_waypoint-3.0.4-fabric-mc1.21-1.21.1.jar",
-              "size": 903178,
-              "hashes": {
-                "sha1": "11c3f14e8cb58b6bd40513324cac5ec4136be92a",
-                "sha512": "91e8f78ae07919926c880e52d21672d17ec957e769afa3d3e6108e03e875ba6c85789d303daef1e594e8723b5362633b55319fb7b36ba3faaa3190f77accba50"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "4.0.1"
+      "latest": "4.1.0"
     },
     "servux": {
       "name": "Servux",
