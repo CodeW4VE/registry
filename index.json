@@ -3237,6 +3237,30 @@
       },
       "releases": [
         {
+          "version": "0.169.1+26.4",
+          "source": "modrinth",
+          "published": "2026-12-06T11:30:48.592723Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4-rc-1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.169.1+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PNnd4S1q/fabric-api-0.169.1%2B26.4.jar",
+              "size": 1838258,
+              "hashes": {
+                "sha1": "8083f13e95f33a8d9e64a285102f3cc85efe9def",
+                "sha512": "ff56ba23b03884b0f6542e7eb08503d04fa6bc3bab38323d83c7e1e0cc12dac0a7118666b5b5fa67ab42bb22e01ee17a6a1cf433b1d6110a762b7da29c9538d2"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.169.0+26.4",
           "source": "modrinth",
           "published": "2026-12-04T15:56:56.799333Z",
@@ -5350,6 +5374,31 @@
       },
       "releases": [
         {
+          "version": "mc26.3-0.26.5-fabric",
+          "source": "modrinth",
+          "published": "2026-12-06T14:50:52.589293Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "lithium-fabric-0.26.5+mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar",
+              "size": 924082,
+              "hashes": {
+                "sha1": "ea61a6f4b777b6ed9fad82fae361fd72ead710ec",
+                "sha512": "291b058673d634dca6cc64c1342923e75dfe9764e51ce82b778563f80627cf750510c2834cfa0480cfbb7d5b5b409627c27cc3113963955138caedb2e305d80f"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "mc26.3-0.26.4-fabric",
           "source": "modrinth",
           "published": "2026-11-19T17:19:43.055881Z",
@@ -5394,31 +5443,6 @@
               "hashes": {
                 "sha1": "2d3afe9d43bb2549e23479d8d93e644ff366bebf",
                 "sha512": "2ca92fb530135d2baddf0ba4cc4f93976234876a38c4aa02b487b2552400f005afcfbeebf5373fb4396fe2020537a42d7597b8da5a52b904355ef51d5fef07ad"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc26.3-0.26.2-fabric",
-          "source": "modrinth",
-          "published": "2026-09-28T03:43:35.593224Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "lithium-fabric-0.26.2+mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/xS0Q8LSi/lithium-fabric-0.26.2%2Bmc26.3.jar",
-              "size": 914543,
-              "hashes": {
-                "sha1": "dd5a4ec2c68d7601d8bce9076f789c55a5f8bef3",
-                "sha512": "4d7fee66132eedc71feab9390b92c95d7058edbdad0fecfac1d836a2950b97a7ca463afbede61c7ef361ce65e1f927ab9e89dde5bf2e0e0ce486afb5c5dbee40"
               },
               "primary": true
             }
@@ -5626,7 +5650,7 @@
           ]
         }
       ],
-      "latest": "mc26.3-0.26.4-fabric"
+      "latest": "mc26.3-0.26.5-fabric"
     },
     "malilib": {
       "name": "MaLiLib",
@@ -10266,6 +10290,30 @@
       },
       "releases": [
         {
+          "version": "2.15.0+26.4",
+          "source": "modrinth",
+          "published": "2026-12-06T15:04:11.235370Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4-rc-1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "styled-chat-2.15.0+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/doqSKB0e/versions/8skSotdQ/styled-chat-2.15.0%2B26.4.jar",
+              "size": 492630,
+              "hashes": {
+                "sha1": "aaf017020c086dde2158e3a7b357d83fb0af2e89",
+                "sha512": "8db7ce79156783250c866988a905814ad68754fe3fdfe64b7fdb24b365437b0ea0e51227c38aa64804ccad5af19bcab1151a6e165101e838d357c02b3c9e0181"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "2.14.0+26.3",
           "source": "modrinth",
           "published": "2026-09-11T11:17:36.928109Z",
@@ -10309,30 +10357,6 @@
               "hashes": {
                 "sha1": "1b29da288b42b129a0f9d74cf80a053106e28649",
                 "sha512": "1d11214389acd0299a83803305b592da2782113b52ec0d228f91d5bc1205390333a6ccdcb6d72d3de455566c9d30ff34d922a2ca6d43816a10aed80a8ff7b4ff"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.12.0+26.1.2",
-          "source": "modrinth",
-          "published": "2026-05-19T19:17:01.696814Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "styled-chat-2.12.0+26.1.2.jar",
-              "url": "https://cdn.modrinth.com/data/doqSKB0e/versions/N8ASEpbM/styled-chat-2.12.0%2B26.1.2.jar",
-              "size": 493363,
-              "hashes": {
-                "sha1": "3649f0bd1b41543b5327e05e8802b7faf609920c",
-                "sha512": "00fb483310d05fc914153f4e37f1a4fec88b6c741d43d1ae49805529e821cedd2fc709da6fab2214fc821ec2f8bcbda0b42db162bb851b1d1112966e4dbaf800"
               },
               "primary": true
             }
@@ -10394,7 +10418,7 @@
           ]
         }
       ],
-      "latest": "2.14.0+26.3"
+      "latest": "2.15.0+26.4"
     },
     "syncmatica": {
       "name": "Syncmatica",
