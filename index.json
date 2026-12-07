@@ -3237,6 +3237,30 @@
       },
       "releases": [
         {
+          "version": "0.169.2+26.4",
+          "source": "modrinth",
+          "published": "2026-12-07T14:34:10.006122Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4-rc-1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.169.2+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar",
+              "size": 1838438,
+              "hashes": {
+                "sha1": "76cd786b058279e8a8d40d1947d6f0adca03e577",
+                "sha512": "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.169.1+26.4",
           "source": "modrinth",
           "published": "2026-12-06T11:30:48.592723Z",
@@ -3279,30 +3303,6 @@
               "hashes": {
                 "sha1": "4c06db2bb5f0ab8baea604fc7708d8f94657164c",
                 "sha512": "9dbb1a928d47be9686d624409b639ae41ff4a365da5b71d66b9f16a2a5aa29cbe1f6cd77bfa94dd2d25117e21a5815b4cf62ecfcf56846bc0cbecd07cab59a7e"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.169.0+26.3",
-          "source": "modrinth",
-          "published": "2026-12-04T15:50:20.188478Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.169.0+26.3.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar",
-              "size": 1830910,
-              "hashes": {
-                "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
-                "sha512": "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772"
               },
               "primary": true
             }
@@ -7015,6 +7015,31 @@
       },
       "releases": [
         {
+          "version": "mc26.3-1.17.1",
+          "source": "modrinth",
+          "published": "2026-12-07T09:40:09.912345Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "redstone-multimeter-fabric-mc26.3-1.17.1.jar",
+              "url": "https://cdn.modrinth.com/data/X6YTb3G1/versions/Hi7ZF5JZ/redstone-multimeter-fabric-mc26.3-1.17.1.jar",
+              "size": 651322,
+              "hashes": {
+                "sha1": "bbda72f573dab3025f630c0c9ccf25910cc81da3",
+                "sha512": "53e68221b7a55e1136f4f1c3a9183e5643f93ea4e9f4feb167d00b3a181d69622aa2107d7d2543bff207dfbb041d9acd86f70869ff9fb1e235953711168d7621"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "mc26.2-1.17.1",
           "source": "modrinth",
           "published": "2026-10-18T18:38:33.189850Z",
@@ -7061,31 +7086,6 @@
               "hashes": {
                 "sha1": "e14f844193f795c05a6afa61419d3f1a5f84bbe6",
                 "sha512": "053d9972ca4accc91a204cf6ee58ef92c422d89b267137735a3fa98c1830d6966244a323d3c4220a6854a35294a565a9168c70ac18ca30f7c986a95cc9d4be8e"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc1.21.11-1.17.2",
-          "source": "modrinth",
-          "published": "2026-10-18T18:37:25.393861Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.11"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "redstone-multimeter-fabric-mc1.21.11-1.17.2.jar",
-              "url": "https://cdn.modrinth.com/data/X6YTb3G1/versions/E0mxAHgd/redstone-multimeter-fabric-mc1.21.11-1.17.2.jar",
-              "size": 653567,
-              "hashes": {
-                "sha1": "8e73571323af6ed2fa58d0db29cd409a26cb4363",
-                "sha512": "55306a9e1422c80880598429a4899c38a7e16cae5eebd27b87ce71174df6aaf1fb115ebb3bc3529c6a4bdae7fcc1a843e4d938de0c784ba3e4169a80af8fe91d"
               },
               "primary": true
             }
@@ -7195,7 +7195,7 @@
           ]
         }
       ],
-      "latest": "mc26.2-1.17.1"
+      "latest": "mc26.3-1.17.1"
     },
     "regioncast": {
       "name": "RegionCast",
@@ -7591,6 +7591,30 @@
       },
       "releases": [
         {
+          "version": "0.3.0-alpha.0.9+26.4-rc-1",
+          "source": "modrinth",
+          "published": "2026-12-07T15:27:07.856271Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4-rc-1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ScalableLux-fabric-mc26.4-rc-1-0.3.0-alpha.0.9-all.jar",
+              "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/6mvBLkEo/ScalableLux-fabric-mc26.4-rc-1-0.3.0-alpha.0.9-all.jar",
+              "size": 192499,
+              "hashes": {
+                "sha1": "2680887bfa2c934bf806f8bd670796c35940b942",
+                "sha512": "73c20425615d4fa4bd8a0c6f79ef665bdc83bb0f3a4bbb6c93cd5a47389b6c1fefde77cd99c5a401ba71ed9984793768047fd206329f993006cfa4d9e6eb87fb"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.3.0-alpha.0.8+26.4-pre-1",
           "source": "modrinth",
           "published": "2026-11-27T12:22:04.962707Z",
@@ -7633,30 +7657,6 @@
               "hashes": {
                 "sha1": "b8e4e39123d40cb68cf1184aa14c0661da7c98a5",
                 "sha512": "22a176c9ef8b939b5692fb820e7b2f051fe8d35be3799aa27f352ffb24e3320db1463bcf5dce970d0e8a0d3cf09b7cf200b78476fb81556cb6c35f157bc616af"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.3.0-alpha.0.6+26.3",
-          "source": "modrinth",
-          "published": "2026-09-16T13:41:48.559727Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.6-all.jar",
-              "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/g4eqNSKd/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.6-all.jar",
-              "size": 193021,
-              "hashes": {
-                "sha1": "d51dcbe901452a1cb378139ca351009254e7ab0d",
-                "sha512": "ded5a939fb20ab81c1f33b147ca9b98050773dbb28dff16df939c7d567b626809522994ec8dbfb99e7f498dc6a4e62f25e141a87d18efb43f73fc5ad1569ccc9"
               },
               "primary": true
             }
