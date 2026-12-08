@@ -261,9 +261,9 @@
       },
       "releases": [
         {
-          "version": "6.1.5",
+          "version": "6.2.0",
           "source": "modrinth",
-          "published": "2026-10-28T05:54:39.924906Z",
+          "published": "2026-12-07T20:04:40.703330Z",
           "prerelease": false,
           "minecraft": [
             "26.3"
@@ -273,12 +273,85 @@
           ],
           "files": [
             {
-              "name": "Axiom-6.1.5-for-MC26.3.jar",
-              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/Gm9DhTF6/Axiom-6.1.5-for-MC26.3.jar",
-              "size": 46796174,
+              "name": "Axiom-6.2.0-for-MC26.3.jar",
+              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/6TeiqRRk/Axiom-6.2.0-for-MC26.3.jar",
+              "size": 46078644,
               "hashes": {
-                "sha1": "02d17d2f1cd78adadd7077a18aa51342524e8a25",
-                "sha512": "b37108eaf452b1426786a2bb2f97ca948d76083c733823f2271d1a8fcde83d728ed00ac18b706bce48a755b504d0523b67fea3a458f7e89fb547ca382960ffbd"
+                "sha1": "04fa34b9eb5cada5d772017b926aad14cc558027",
+                "sha512": "80403ccf3eda655ba2caf8ac810534b799f449fade37e8de34b6fecf889c62841b5c0212c0329433f63d966310066079b0c4f482011e3c7ee39605da45caf88e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "6.2.0",
+          "source": "modrinth",
+          "published": "2026-12-07T20:04:29.721486Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "Axiom-6.2.0-for-MC26.2.jar",
+              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/qoFbsbrX/Axiom-6.2.0-for-MC26.2.jar",
+              "size": 46243706,
+              "hashes": {
+                "sha1": "fff5f5a955bfa3436db9060598fb925f4eeea3f6",
+                "sha512": "ebdf38b01987a61edacf02266c718b9fa4fe7f0beca5973fc8f0cce608677f025b267e744cb78c5596452fe1ed4ebc146a4a459aa7cbc1b666ab9519ad7ec28f"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "6.2.0",
+          "source": "modrinth",
+          "published": "2026-12-07T20:04:15.948784Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "Axiom-6.2.0-for-MC26.1.jar",
+              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/vFPVdKvO/Axiom-6.2.0-for-MC26.1.jar",
+              "size": 46229854,
+              "hashes": {
+                "sha1": "d4629f3b88946b4797804f2b009d9de038195b9c",
+                "sha512": "baa7a220aed4f44dbdbb82867401348913dfe7f420c3e1e4b297353451ae65ef0bd6226d2556d4b5ba7e308951d69353eb02c52e734b95f4ad2fa38048b79742"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "6.2.0",
+          "source": "modrinth",
+          "published": "2026-12-07T20:02:44.261278Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "Axiom-6.2.0-for-MC1.21.1.jar",
+              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/RswBC8cH/Axiom-6.2.0-for-MC1.21.1.jar",
+              "size": 46466296,
+              "hashes": {
+                "sha1": "84b64d89e999de3c6dd71cb8a73ea80a46224caf",
+                "sha512": "aab27ef254a18680625ff6af9351ccb1a8a657c3d344662fccf1615e25e28e3591a3613aa77b21d77221618d9f38c1752ec237c03c821c6257a29357f2a46aeb"
               },
               "primary": true
             }
@@ -303,32 +376,6 @@
               "hashes": {
                 "sha1": "de89577b5f47f9cbe4b53e9194eead9f7f52d19e",
                 "sha512": "f86cd704915257cc07c20a48b284bd5be70d427c12769a6cd2ca5a8d25b041c86c315752b358f41034b34ad0a5735b72aeb0cd8b615f946a0d26e2c7db4cdf7b"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "6.1.5",
-          "source": "modrinth",
-          "published": "2026-10-28T05:40:33.421540Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "Axiom-6.1.5-for-MC26.1.jar",
-              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/b4kwO4nc/Axiom-6.1.5-for-MC26.1.jar",
-              "size": 46948654,
-              "hashes": {
-                "sha1": "b08046edf14ab13dc7f13b08a1fe2b5602250627",
-                "sha512": "f9b947365448d35f9e51e976781d05a66879976a92d99408648547fab3b3fe5cee20e428730b14d5400f94571fc78cddeed464a00004cce95eab78eed1742df6"
               },
               "primary": true
             }
@@ -407,58 +454,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "6.0.5",
-          "source": "modrinth",
-          "published": "2026-09-03T09:10:09.271328Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "Axiom-6.0.5-for-MC26.2.jar",
-              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/o59cWLPI/Axiom-6.0.5-for-MC26.2.jar",
-              "size": 46972660,
-              "hashes": {
-                "sha1": "71e67f4fcea8dc75ba29d1426d56bc247d9ea90e",
-                "sha512": "b7983617669a73739ea21486d8ea232980e10b6692b02911a873d64ab37cb4ffb0a58c27e35a31a68f65883c689a787f5f57b0cb2d29d325ed7cfc8351a0e3bc"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "6.0.5",
-          "source": "modrinth",
-          "published": "2026-09-03T09:06:11.250771Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21",
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "Axiom-6.0.5-for-MC1.21.1.jar",
-              "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/mDWuY6t7/Axiom-6.0.5-for-MC1.21.1.jar",
-              "size": 47202626,
-              "hashes": {
-                "sha1": "589dc29b3f03530f9404b2ab5c501c56dc5b02f1",
-                "sha512": "c8ac3482b77b0f1c167b24ada463914d24770d3865c438fce09da54bde3b7d6383fde5ddd27c2c8a81e19640847584568915f620afa05b34d82aefeaadddd52b"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "6.1.5"
+      "latest": "6.2.0"
     },
     "beaconator": {
       "name": "Beaconator",
@@ -3240,9 +3238,9 @@
           "version": "0.169.2+26.4",
           "source": "modrinth",
           "published": "2026-12-07T14:34:10.006122Z",
-          "prerelease": true,
+          "prerelease": false,
           "minecraft": [
-            "26.4-rc-1"
+            "26.4"
           ],
           "loaders": [
             "fabric"
@@ -3525,7 +3523,7 @@
           ]
         }
       ],
-      "latest": "0.161.1+26.2"
+      "latest": "0.169.2+26.4"
     },
     "fabric-language-kotlin": {
       "name": "Fabric Language Kotlin",
@@ -3600,7 +3598,8 @@
             "26.1.1",
             "26.1.2",
             "26.2",
-            "26.3"
+            "26.3",
+            "26.4"
           ],
           "loaders": [
             "fabric"
@@ -5374,6 +5373,56 @@
       },
       "releases": [
         {
+          "version": "mc26.4-0.27.0-fabric",
+          "source": "modrinth",
+          "published": "2026-12-08T16:30:23.991630Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "lithium-fabric-0.27.0+mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
+              "size": 922379,
+              "hashes": {
+                "sha1": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
+                "sha512": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "mc26.3-0.26.6-fabric",
+          "source": "modrinth",
+          "published": "2026-12-08T12:37:20.833152Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "lithium-fabric-0.26.6+mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+              "size": 924614,
+              "hashes": {
+                "sha1": "c76412bbfb645652ca53e5d44c9419b431f18cd0",
+                "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "mc26.3-0.26.5-fabric",
           "source": "modrinth",
           "published": "2026-12-06T14:50:52.589293Z",
@@ -5393,56 +5442,6 @@
               "hashes": {
                 "sha1": "ea61a6f4b777b6ed9fad82fae361fd72ead710ec",
                 "sha512": "291b058673d634dca6cc64c1342923e75dfe9764e51ce82b778563f80627cf750510c2834cfa0480cfbb7d5b5b409627c27cc3113963955138caedb2e305d80f"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc26.3-0.26.4-fabric",
-          "source": "modrinth",
-          "published": "2026-11-19T17:19:43.055881Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "lithium-fabric-0.26.4+mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar",
-              "size": 921530,
-              "hashes": {
-                "sha1": "b87fcae581c1ff1b3aac8314004c9d7616f90827",
-                "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc26.3-0.26.3-fabric",
-          "source": "modrinth",
-          "published": "2026-10-28T22:31:14.497352Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "lithium-fabric-0.26.3+mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/fWv5bnZk/lithium-fabric-0.26.3%2Bmc26.3.jar",
-              "size": 919892,
-              "hashes": {
-                "sha1": "2d3afe9d43bb2549e23479d8d93e644ff366bebf",
-                "sha512": "2ca92fb530135d2baddf0ba4cc4f93976234876a38c4aa02b487b2552400f005afcfbeebf5373fb4396fe2020537a42d7597b8da5a52b904355ef51d5fef07ad"
               },
               "primary": true
             }
@@ -5650,7 +5649,7 @@
           ]
         }
       ],
-      "latest": "mc26.3-0.26.5-fabric"
+      "latest": "mc26.4-0.27.0-fabric"
     },
     "malilib": {
       "name": "MaLiLib",
@@ -7596,7 +7595,9 @@
           "published": "2026-12-07T15:27:07.856271Z",
           "prerelease": true,
           "minecraft": [
-            "26.4-rc-1"
+            "26.4-rc-1",
+            "26.4-rc-2",
+            "26.4"
           ],
           "loaders": [
             "fabric"
@@ -11363,9 +11364,34 @@
       },
       "releases": [
         {
-          "version": "fabric-26.3-26.6.2",
+          "version": "fabric-26.4-26.6.3",
           "source": "modrinth",
-          "published": "2026-10-25T15:15:45.680811Z",
+          "published": "2026-12-08T10:21:29.105776Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "xaerominimap-fabric-26.4-26.6.3.jar",
+              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/w99BTmsz/xaerominimap-fabric-26.4-26.6.3.jar",
+              "size": 2214129,
+              "hashes": {
+                "sha1": "fbb9141720496c351fa5f5f1fc697946e205f2cc",
+                "sha512": "b18ec9edc4558bede4cfd1db2f1cd239208667d6deade865bd8685016f23a9a46e91e6a96de9cc9acffe237364d7327adbef8ba2445ae7f5217d4ef7d0f8ddf7"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "fabric-26.3-26.6.3",
+          "source": "modrinth",
+          "published": "2026-12-08T10:20:22.935767Z",
           "prerelease": false,
           "minecraft": [
             "26.3"
@@ -11376,12 +11402,37 @@
           ],
           "files": [
             {
-              "name": "xaerominimap-fabric-26.3-26.6.2.jar",
-              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/MfxfgXaO/xaerominimap-fabric-26.3-26.6.2.jar",
-              "size": 2233189,
+              "name": "xaerominimap-fabric-26.3-26.6.3.jar",
+              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/nlWMQvIZ/xaerominimap-fabric-26.3-26.6.3.jar",
+              "size": 2233178,
               "hashes": {
-                "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a",
-                "sha512": "edf57b80cfe0e0fe229728a6babc3b25c364c07a0406bcdb3a21f73fc225b98954c68ff456c7b1af3182c48512f29d47238ddc501dbfd5eaca0a4609fddcc280"
+                "sha1": "eb94e39d8ebaac93757b6249c7b013c81be08a19",
+                "sha512": "e1d2c59576032afb0dbff284d5af99d2641964430f8540e7f49dfb393cad18769546e38d6a7d5e3387cd54e81a6a4b405a0837affceb06cb9e883481f6899710"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "fabric-26.2-26.6.3",
+          "source": "modrinth",
+          "published": "2026-12-08T10:19:41.586398Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "xaerominimap-fabric-26.2-26.6.3.jar",
+              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/Tumn1en6/xaerominimap-fabric-26.2-26.6.3.jar",
+              "size": 2225165,
+              "hashes": {
+                "sha1": "c8d34aaeacc1092fa32c8b192e7e09884878b122",
+                "sha512": "43221e060af85b8ff39ac56a9f0426c97c90457370beee1a8b795e7edb6a7712391dd277e2f1c5324d16954309c1618b4922565164ee6327381b7dcc7ef8010d"
               },
               "primary": true
             }
@@ -11413,33 +11464,6 @@
           ]
         },
         {
-          "version": "fabric-26.1.2-26.6.2",
-          "source": "modrinth",
-          "published": "2026-10-25T15:14:36.285876Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "xaerominimap-fabric-26.1.2-26.6.2.jar",
-              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/DVSdniw4/xaerominimap-fabric-26.1.2-26.6.2.jar",
-              "size": 2216931,
-              "hashes": {
-                "sha1": "731fc1b0f79ae4ccc9cd1d74dd40e266b55da7a8",
-                "sha512": "9a3417e2949d8e0267d805ede2b0b7989c35db4345eea312de3ee1f3aa9b9b1128ee7ce1ebf1d73f5398a4ebae899f39daff0c74eba8b4cba23ac45b98faf1a1"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
           "version": "fabric-26.2-26.6.1",
           "source": "modrinth",
           "published": "2026-10-20T11:02:44.424072Z",
@@ -11459,31 +11483,6 @@
               "hashes": {
                 "sha1": "282806b90ce2428f9f882df6c092689f3d0bef05",
                 "sha512": "68d7991750b5cff9fdfe2a262ee61f548a36e4f39c3fb689231c3e6b5071be14dad33c141d21ba8024cab05e92ddfb2a18faf9e684a438eabad99cb23d457d6a"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "fabric-26.2-26.6.0",
-          "source": "modrinth",
-          "published": "2026-10-05T07:47:55.085254Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "xaerominimap-fabric-26.2-26.6.0.jar",
-              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/JRopWECg/xaerominimap-fabric-26.2-26.6.0.jar",
-              "size": 2222684,
-              "hashes": {
-                "sha1": "2c5c6f8ac852d0fcb6666ff79e52efef9b468166",
-                "sha512": "7452e9d462d5803eb81ef0f931d265da86ce81917eba6de124cccee40eb244d7e4bfd88eb85f8bb739970ecd12d74a6b0754e60c3fcbbdd9cabb0012c1f04f46"
               },
               "primary": true
             }
@@ -11643,7 +11642,7 @@
           ]
         }
       ],
-      "latest": "fabric-26.3-26.6.2"
+      "latest": "fabric-26.4-26.6.3"
     }
   },
   "profiles": {
