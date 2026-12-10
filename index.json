@@ -3308,6 +3308,31 @@
       },
       "releases": [
         {
+          "version": "0.169.3+26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-10T13:31:44.381505Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4.1-rc-1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.169.3+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/s9L6Wwgj/fabric-api-0.169.3%2B26.4.1.jar",
+              "size": 1838714,
+              "hashes": {
+                "sha1": "c78fa309a80ee1b928fd17342a180045b8813752",
+                "sha512": "52c7b3b5d2e330263b360bce39d0f58d3455791533c7cdc9c2a85fc788be95f5676d94adca997102656cb8d2eb71187ab46ea292f0ff95dba7302c8cc11c5280"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.169.3+26.4",
           "source": "modrinth",
           "published": "2026-12-09T13:07:12.407783Z",
@@ -3350,30 +3375,6 @@
               "hashes": {
                 "sha1": "76cd786b058279e8a8d40d1947d6f0adca03e577",
                 "sha512": "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.169.1+26.4",
-          "source": "modrinth",
-          "published": "2026-12-06T11:30:48.592723Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.4-rc-1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.169.1+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PNnd4S1q/fabric-api-0.169.1%2B26.4.jar",
-              "size": 1838258,
-              "hashes": {
-                "sha1": "8083f13e95f33a8d9e64a285102f3cc85efe9def",
-                "sha512": "ff56ba23b03884b0f6542e7eb08503d04fa6bc3bab38323d83c7e1e0cc12dac0a7118666b5b5fa67ab42bb22e01ee17a6a1cf433b1d6110a762b7da29c9538d2"
               },
               "primary": true
             }
