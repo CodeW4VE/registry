@@ -353,8 +353,7 @@ blurb = "The message a player sees on joining: a welcome in one of your members'
 type = "w4ve-package"
 side = "server"
 origin = "w4ve"
-# `unreleased` until CodeW4VE/joinboard is public with a release carrying the `.w4ve`.
-status = "unreleased"
+status = "stable"
 requires = ["w4ve"]
 repo = "CodeW4VE/joinboard"
 tags = ["motd", "welcome", "community", "carpet"]
