@@ -343,6 +343,22 @@ requires = []
 repo = "CodeW4VE/WaveChat-Server"
 tags = ["chat", "discord", "emotes", "images"]
 
+# The first native W4VE plugin (RFC-0003): no MCDR, no RCON to the other
+# servers. Who is where comes from each server's own console, through the
+# community's hub. Ships as a `.w4ve` that lands in w4ve/plugins/joinboard.
+[pieces.joinboard]
+name = "joinboard"
+summary = "A welcome in your members' languages when somebody joins, and who is on every server of your community, people and bots apart."
+blurb = "The message a player sees on joining: a welcome in one of your members' own languages, how long the community has been open, and every server of the community on one line each, with people and Carpet bots told apart and a click to go there. Nothing to install on the other servers and no RCON passwords to share."
+type = "w4ve-package"
+side = "server"
+origin = "w4ve"
+# `unreleased` until CodeW4VE/joinboard is public with a release carrying the `.w4ve`.
+status = "unreleased"
+requires = ["w4ve"]
+repo = "CodeW4VE/joinboard"
+tags = ["motd", "welcome", "community", "carpet"]
+
 [pieces.discord-todo-board]
 name = "Discord To-Do Board"
 summary = "Self-hosted Discord bot: a live project board in a channel, all buttons. One or many boards, optional HTTP webhook."
