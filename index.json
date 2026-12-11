@@ -2488,6 +2488,30 @@
       },
       "releases": [
         {
+          "version": "2.10.0+26.4",
+          "source": "modrinth",
+          "published": "2026-12-11T23:39:01.931575Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ChunkDebug-2.10.0+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/zQxjhDPq/versions/IXjjISEd/ChunkDebug-2.10.0%2B26.4.jar",
+              "size": 197712,
+              "hashes": {
+                "sha1": "858d6a3942a9928b22abbacce55c501d25c3dd8a",
+                "sha512": "61d59e6f862fb44117b3664b820825659ac6a32edfe0ea62deff76d8586fb850ef5057d92a9c49e551484955311b484b534cd80713ab6a1c705853e8bb95253c"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "2.9.1+26.3",
           "source": "modrinth",
           "published": "2026-11-02T19:22:25.227573Z",
@@ -2658,7 +2682,7 @@
           ]
         }
       ],
-      "latest": "2.9.1+26.3"
+      "latest": "2.10.0+26.4"
     },
     "command-suggest": {
       "name": "CommandSuggest",
