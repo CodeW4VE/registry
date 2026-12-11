@@ -4924,6 +4924,20 @@
       "conflicts": [],
       "releases": [
         {
+          "version": "1.1.0",
+          "tag": "v1.1.0",
+          "source": "github",
+          "published": "2026-12-11T20:53:41Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "joinboard-1.1.0.w4ve",
+              "url": "https://github.com/CodeW4VE/joinboard/releases/download/v1.1.0/joinboard-1.1.0.w4ve",
+              "size": 22095
+            }
+          ]
+        },
+        {
           "version": "1.0.0",
           "tag": "v1.0.0",
           "source": "github",
@@ -4938,7 +4952,7 @@
           ]
         }
       ],
-      "latest": "1.0.0"
+      "latest": "1.1.0"
     },
     "krypton": {
       "name": "Krypton",
@@ -5304,9 +5318,59 @@
       },
       "releases": [
         {
-          "version": "v1.3.14-mc26.3",
+          "version": "v1.4.0-mc26.4",
           "source": "modrinth",
-          "published": "2026-09-26T19:18:54.140875Z",
+          "published": "2026-12-11T17:26:47.759842Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "litematica-server-paster-v1.4.0-mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/sNMeZBKX/litematica-server-paster-v1.4.0-mc26.4.jar",
+              "size": 80410,
+              "hashes": {
+                "sha1": "2637e8167d2c68a06ee99c030b9f5c777c647924",
+                "sha512": "15ee6b9e761cdcd34c11db782f81a0be63ee88327c7bd69336852e10e190c232f9463bf6460e3e367483928e3849137a305cf34f122f13c13a9190f4388803e5"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "v1.4.0-mc26.1.2",
+          "source": "modrinth",
+          "published": "2026-12-11T17:26:41.649380Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1.2",
+            "26.1.1",
+            "26.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "litematica-server-paster-v1.4.0-mc26.1.2.jar",
+              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/Ygw28HmS/litematica-server-paster-v1.4.0-mc26.1.2.jar",
+              "size": 80409,
+              "hashes": {
+                "sha1": "dd0429c1fa4e6edd29cf98fabdf827a0e5787827",
+                "sha512": "c662c73f1323631e5a016126f0bc9cef76e19b25a600b89182321321fb8e8c049c65f61fb1a77c1fc128746f8afb9904acf3f1cdd83e9f1696b9ea6f73f64596"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "v1.4.0-mc26.3",
+          "source": "modrinth",
+          "published": "2026-12-11T17:26:41.232445Z",
           "prerelease": false,
           "minecraft": [
             "26.3"
@@ -5316,36 +5380,61 @@
           ],
           "files": [
             {
-              "name": "litematica-server-paster-v1.3.14-mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/766FLe1j/litematica-server-paster-v1.3.14-mc26.3.jar",
-              "size": 80006,
+              "name": "litematica-server-paster-v1.4.0-mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/3JSN6HPG/litematica-server-paster-v1.4.0-mc26.3.jar",
+              "size": 80414,
               "hashes": {
-                "sha1": "4de7a03789c94a278c4d08fdf46169ddb09577a1",
-                "sha512": "2c8238421af729d571b8bf104b96f8347e5cf4651671d44ca46a805aaf7f4005801ff08c13eba380c1ed99a6d75cbde5d0577e9eab067cb3caa6e51c6ef72290"
+                "sha1": "7ce39d60da066c6975c18d53f101f968c70e4432",
+                "sha512": "ac924fa9824af55a25481d858b10a919a368dad148330080b4791951d5bf0fff423b17b4325d0f9beb39404d306a48bd0640d31b3ab8869e0fba20e8dba74ae6"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "v1.3.14-mc1.21.11",
+          "version": "v1.4.0-mc26.2",
           "source": "modrinth",
-          "published": "2026-09-26T19:18:53.555645Z",
+          "published": "2026-12-11T17:26:36.766394Z",
           "prerelease": false,
           "minecraft": [
-            "1.21.11"
+            "26.2"
           ],
           "loaders": [
             "fabric"
           ],
           "files": [
             {
-              "name": "litematica-server-paster-v1.3.14-mc1.21.11.jar",
-              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/BpoLlvPp/litematica-server-paster-v1.3.14-mc1.21.11.jar",
-              "size": 80034,
+              "name": "litematica-server-paster-v1.4.0-mc26.2.jar",
+              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/fgI51zRC/litematica-server-paster-v1.4.0-mc26.2.jar",
+              "size": 80414,
               "hashes": {
-                "sha1": "dbf652cbb1c248ce3ed6cce6c30b95be4fc740ca",
-                "sha512": "e10d9c13b6e4eb5c3640bbad7300058fef102093a57df6b96777034bded1205c66764b6e3d3199dff5b590eef083063eee66582d96cac6b7377e0ae4e431e64d"
+                "sha1": "0cfbad7cf06fd1758cbfe6fbf4f33d3081581a88",
+                "sha512": "ff69b0a7ec64eac329d8564483692096f9f3b4545fbebd94a1e8a41706652e335bc3dcfa8d4a52c55166a1e5a6cd261f4d08b300357d3c9429bb1ef6d4fa84be"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "v1.4.0-mc1.21.1",
+          "source": "modrinth",
+          "published": "2026-12-11T17:26:12.230782Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.1",
+            "1.21"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "litematica-server-paster-v1.4.0-mc1.21.1.jar",
+              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/onOoNC2C/litematica-server-paster-v1.4.0-mc1.21.1.jar",
+              "size": 79736,
+              "hashes": {
+                "sha1": "8a67edc4b0404e5f41eb4bf4fafd8695a27a5e12",
+                "sha512": "4eca06d0b7ebc9812426242bb2c49381aca231ad333d94991106b4ba711a63f167ff5bb6a5ca38d2cf675b8cd50c68360a27d2d62cb3ed5935d8f67e3b0c11c6"
               },
               "primary": true
             }
@@ -5424,34 +5513,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "v1.3.12-mc1.21.1",
-          "source": "modrinth",
-          "published": "2025-12-12T19:43:31.232377Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21",
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "litematica-server-paster-v1.3.12-mc1.21.1.jar",
-              "url": "https://cdn.modrinth.com/data/HCbarMw6/versions/kQumT3lk/litematica-server-paster-v1.3.12-mc1.21.1.jar",
-              "size": 79525,
-              "hashes": {
-                "sha1": "ba859bd3a60f5c3375b58c8373f00fe8f4435f44",
-                "sha512": "4c63a49c596eb42018a79c5743fd16aa23df59844c2a30619992a680e200b1d307094d13c11ca3390233735a549e09d649aa60c5f43beb6a9698916d062a389e"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "v1.3.14-mc26.3"
+      "latest": "v1.4.0-mc26.4"
     },
     "lithium": {
       "name": "Lithium",
@@ -10572,6 +10636,30 @@
       },
       "releases": [
         {
+          "version": "0.3.21",
+          "source": "modrinth",
+          "published": "2026-12-11T02:06:47.276383Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "syncmatica-fabric-26.4-0.3.21.jar",
+              "url": "https://cdn.modrinth.com/data/bfneejKo/versions/cSox2CYJ/syncmatica-fabric-26.4-0.3.21.jar",
+              "size": 671188,
+              "hashes": {
+                "sha1": "c06b1f782c34339d3407e8b93a2ddba2ca56aaa1",
+                "sha512": "125f0544a5bf6170c841570802b1f4855ee2f97621fb92757ef6e8163f8c552075c0cdab7c30ddc0a92784042e5b41567dcf617346c63a210a36e2243316f808"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.3.20",
           "source": "modrinth",
           "published": "2026-09-22T01:47:04.086837Z",
@@ -10614,32 +10702,6 @@
               "hashes": {
                 "sha1": "d1d1095c0923df0718f99fc39b8ed2c2464ff905",
                 "sha512": "cf49f987ffdc626e1987ef81cdf54c9c72f8e3c906b3535013b568a22252a2991e3b1ad6d9221bad8f99e9a867ee9a12f6f1c357d64f476807092b4d1800ea16"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.3.20",
-          "source": "modrinth",
-          "published": "2026-08-20T01:17:50.112079Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "syncmatica-fabric-26.1.2-0.3.20.jar",
-              "url": "https://cdn.modrinth.com/data/bfneejKo/versions/wsFbuMkX/syncmatica-fabric-26.1.2-0.3.20.jar",
-              "size": 612398,
-              "hashes": {
-                "sha1": "b9e76eed5a8ac0082adf900328c964e2e30c760c",
-                "sha512": "dc59580bf971412f39bd84fa8f7757d148946ea949934eadc15670bf1fc9a371a7619f36fb390ad22952a913496c506ff981299d4b49030a9deb5417b35568bd"
               },
               "primary": true
             }
@@ -10769,7 +10831,7 @@
           ]
         }
       ],
-      "latest": "0.3.20"
+      "latest": "0.3.21"
     },
     "url-preview-api": {
       "name": "URLPreviewAPI",
