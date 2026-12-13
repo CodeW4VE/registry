@@ -2253,9 +2253,9 @@
       },
       "releases": [
         {
-          "version": "v1.85.0-mc26.4",
+          "version": "v1.85.1-mc26.4",
           "source": "modrinth",
-          "published": "2026-12-09T20:03:18.755547Z",
+          "published": "2026-12-13T18:39:42.916774Z",
           "prerelease": false,
           "minecraft": [
             "26.4"
@@ -2265,21 +2265,21 @@
           ],
           "files": [
             {
-              "name": "carpet-tis-addition-v1.85.0-mc26.4.jar",
-              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/mKuuw9iy/carpet-tis-addition-v1.85.0-mc26.4.jar",
-              "size": 2002782,
+              "name": "carpet-tis-addition-v1.85.1-mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/ub3CDtel/carpet-tis-addition-v1.85.1-mc26.4.jar",
+              "size": 2002808,
               "hashes": {
-                "sha1": "def40e37fa376eab959ca6b9de66949f0be20ea6",
-                "sha512": "3cd260fae8ceec7585f78b25feddb3c38e2a1e68ac3340f0b7374409c23a825fa6f6b8d7c540d5efb4f6f62891f8d45175e889eb9005e3d57083756ccefaab9f"
+                "sha1": "bf1bb70630b77a8fee3434e6e73e6fc19913322e",
+                "sha512": "45175c5b7111506563f36e030f3e56d9cf2b6e957144b3a5ef8d73977b6957976268d27da2febbb34c17db64337e620ac18f174e459beff6295dd8b95611fe1e"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "v1.85.0-mc26.3",
+          "version": "v1.85.1-mc26.3",
           "source": "modrinth",
-          "published": "2026-12-09T20:03:16.780616Z",
+          "published": "2026-12-13T18:39:38.749909Z",
           "prerelease": false,
           "minecraft": [
             "26.3"
@@ -2289,12 +2289,87 @@
           ],
           "files": [
             {
-              "name": "carpet-tis-addition-v1.85.0-mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/g7PIys19/carpet-tis-addition-v1.85.0-mc26.3.jar",
-              "size": 2001942,
+              "name": "carpet-tis-addition-v1.85.1-mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/3SJ42ch0/carpet-tis-addition-v1.85.1-mc26.3.jar",
+              "size": 2001968,
               "hashes": {
-                "sha1": "1550aee3bce0b9e46c0404f1b935420012473757",
-                "sha512": "163de6b0fff56868929fd1911fdc97fb24b8eaff16a018738b3d1d7e334949260e2756b55a6c91a71c0359e268a87cd561a14eb8be7552faa323f5a4a1b49761"
+                "sha1": "90f334aaf680b69c0f35765977f30824717a0c3e",
+                "sha512": "0091cd99e266a8a1210aec02b7d51a2785062a05ed0a997554d6c43944b5493d30869e665457f27362aa13f831e5d21d6868e07c516c61315c94c920616829e2"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "v1.85.1-mc26.1.2",
+          "source": "modrinth",
+          "published": "2026-12-13T18:39:33.458105Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1.2",
+            "26.1.1",
+            "26.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "carpet-tis-addition-v1.85.1-mc26.1.2.jar",
+              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/nJwB1ZX1/carpet-tis-addition-v1.85.1-mc26.1.2.jar",
+              "size": 1999769,
+              "hashes": {
+                "sha1": "da1e1a3f2036fb94cb2445289b0d2b9f4527bf44",
+                "sha512": "e807c42f9cf31df3b491b2ef8d1f7a79545b4f154ef3c4d66b5b2a0080bcfb9470a488f313de24cb9c6470415fb28cc0cc690d004aa6798cf608eaff4f84082d"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "v1.85.1-mc26.2",
+          "source": "modrinth",
+          "published": "2026-12-13T18:39:28.568096Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "carpet-tis-addition-v1.85.1-mc26.2.jar",
+              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/2Xo0e2yr/carpet-tis-addition-v1.85.1-mc26.2.jar",
+              "size": 1999551,
+              "hashes": {
+                "sha1": "b9b971dacf376c82b9db29c1c94c4c0a20f911c0",
+                "sha512": "6c0aab9033c161e25696509969a78fc23d288b1305af3318773af73c293438b240666959a91b1eb449d072adcfaa856029409f098a8ce7e82b5650fbb24ce574"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "v1.85.1-mc1.21.1",
+          "source": "modrinth",
+          "published": "2026-12-13T18:38:56.022570Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.1",
+            "1.21"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "carpet-tis-addition-v1.85.1-mc1.21.1.jar",
+              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/r2u3wFy5/carpet-tis-addition-v1.85.1-mc1.21.1.jar",
+              "size": 2776602,
+              "hashes": {
+                "sha1": "9c8d68e04aef0561ad7cb9fa208eeac7e0c7cfaf",
+                "sha512": "46e1b8d0782f9234ec5dce73d08a48aa7917a04bf272be56f66f9d15d0c96a9caf3f7711f8b7b1c47082f2206834f1a05735cfb391a92dd08defa9d978135d31"
               },
               "primary": true
             }
@@ -2397,58 +2472,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "v1.83.3-mc26.2",
-          "source": "modrinth",
-          "published": "2026-11-14T10:22:20.221816Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "carpet-tis-addition-v1.83.3-mc26.2.jar",
-              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/jtyqAhAd/carpet-tis-addition-v1.83.3-mc26.2.jar",
-              "size": 1720941,
-              "hashes": {
-                "sha1": "fb279ef8befe712656d518ce5e42761f542353fa",
-                "sha512": "5675ad02fb57d9b1b7ed83857f10d6fd36f4a7904587463e87f67440b83e4fce07af677bbf3e056136ea420c12145d5869c458c3c9d3f3bb7e30e0eb2b3417a5"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "v1.83.3-mc1.21.1",
-          "source": "modrinth",
-          "published": "2026-11-14T10:21:34.370874Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.1",
-            "1.21"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "carpet-tis-addition-v1.83.3-mc1.21.1.jar",
-              "url": "https://cdn.modrinth.com/data/jE0SjGuf/versions/SaAXgiNV/carpet-tis-addition-v1.83.3-mc1.21.1.jar",
-              "size": 1863574,
-              "hashes": {
-                "sha1": "343de372bebaf25f99cde968047ceda53960a886",
-                "sha512": "671e01751a445161903b720c757d9c42d05e2ab91b72ba0d48ede6b3538bd5f406b21f11e76318892a045e1dc64d9abc30ab603ce56fc1817031e494cef826a4"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "v1.85.0-mc26.4"
+      "latest": "v1.85.1-mc26.4"
     },
     "chatbridge": {
       "name": "ChatBridge",
@@ -3356,9 +3382,9 @@
       },
       "releases": [
         {
-          "version": "0.169.3+26.4.1",
+          "version": "0.169.4+26.4.1",
           "source": "modrinth",
-          "published": "2026-12-10T13:31:44.381505Z",
+          "published": "2026-12-13T12:20:37.060118Z",
           "prerelease": true,
           "minecraft": [
             "26.4.1-rc-1",
@@ -3369,21 +3395,21 @@
           ],
           "files": [
             {
-              "name": "fabric-api-0.169.3+26.4.1.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/s9L6Wwgj/fabric-api-0.169.3%2B26.4.1.jar",
-              "size": 1838714,
+              "name": "fabric-api-0.169.4+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/KQPTsS3l/fabric-api-0.169.4%2B26.4.1.jar",
+              "size": 1839490,
               "hashes": {
-                "sha1": "c78fa309a80ee1b928fd17342a180045b8813752",
-                "sha512": "52c7b3b5d2e330263b360bce39d0f58d3455791533c7cdc9c2a85fc788be95f5676d94adca997102656cb8d2eb71187ab46ea292f0ff95dba7302c8cc11c5280"
+                "sha1": "c379e935b29226cbc2b2f60d9f9d025baaa2c52b",
+                "sha512": "534972c48259444158da088a6fa6fea6e6dc94c65063465f95735f92c420a92bd5f8a8bf089ded1cbddb6f17075b1c4127d17a472b5104f4159123bf47fa2fab"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "0.169.3+26.4",
+          "version": "0.169.4+26.4",
           "source": "modrinth",
-          "published": "2026-12-09T13:07:12.407783Z",
+          "published": "2026-12-13T12:14:19.733344Z",
           "prerelease": false,
           "minecraft": [
             "26.4"
@@ -3393,36 +3419,60 @@
           ],
           "files": [
             {
-              "name": "fabric-api-0.169.3+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3%2B26.4.jar",
-              "size": 1838436,
+              "name": "fabric-api-0.169.4+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar",
+              "size": 1839181,
               "hashes": {
-                "sha1": "ede5bb9554c0e693211e94fd600bc047c40cc0f4",
-                "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55"
+                "sha1": "c2730283756428794d1f7c779139f44882f0bc78",
+                "sha512": "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "0.169.2+26.4",
+          "version": "0.169.4+26.3",
           "source": "modrinth",
-          "published": "2026-12-07T14:34:10.006122Z",
+          "published": "2026-12-13T12:07:41.011765Z",
           "prerelease": false,
           "minecraft": [
-            "26.4"
+            "26.3"
           ],
           "loaders": [
             "fabric"
           ],
           "files": [
             {
-              "name": "fabric-api-0.169.2+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar",
-              "size": 1838438,
+              "name": "fabric-api-0.169.4+26.3.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/wlxCP3za/fabric-api-0.169.4%2B26.3.jar",
+              "size": 1831392,
               "hashes": {
-                "sha1": "76cd786b058279e8a8d40d1947d6f0adca03e577",
-                "sha512": "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035"
+                "sha1": "6f5c7266d20018659523cdc4e7a58a1474dcac74",
+                "sha512": "a6ac1670aedadd2abd16c50f96f9df762c4ad91755beadebac0e7f7b4fe000ddcb36b166825e10ba1b4049ec2547facc15320d03c7d8303768a7f2cf3af83f6f"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "0.161.2+26.2",
+          "source": "modrinth",
+          "published": "2026-12-13T12:01:50.283025Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.161.2+26.2.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar",
+              "size": 2574552,
+              "hashes": {
+                "sha1": "8f9e9b7263127296ff1c607b3944138599ce9919",
+                "sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271"
               },
               "primary": true
             }
@@ -3525,30 +3575,6 @@
           ]
         },
         {
-          "version": "0.160.0+26.2",
-          "source": "modrinth",
-          "published": "2026-09-07T17:48:36.708374Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.160.0+26.2.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/UWwhUX3k/fabric-api-0.160.0%2B26.2.jar",
-              "size": 2542898,
-              "hashes": {
-                "sha1": "58e82722dee4a78235c4b5c06100ae433973f62e",
-                "sha512": "1a08b68b2c2c90f6005ef441ab71b65f464be964005b9c0d18e6fc6c5ec53fe346e7dd76189c4f09ade59ef9bc3b836376a2cc71d4ce6e9be47122477d1bbd1e"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
           "version": "0.116.17+1.21.1",
           "source": "modrinth",
           "published": "2026-09-01T16:40:04.373428Z",
@@ -3645,7 +3671,7 @@
           ]
         }
       ],
-      "latest": "0.169.3+26.4"
+      "latest": "0.169.4+26.4"
     },
     "fabric-language-kotlin": {
       "name": "Fabric Language Kotlin",
@@ -3907,6 +3933,30 @@
       },
       "releases": [
         {
+          "version": "v2.13.0",
+          "source": "modrinth",
+          "published": "2026-12-13T12:12:00.063499Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "FabricProxy-Lite-2.13.0.jar",
+              "url": "https://cdn.modrinth.com/data/8dI2tmqs/versions/ghr5GlmJ/FabricProxy-Lite-2.13.0.jar",
+              "size": 73423,
+              "hashes": {
+                "sha1": "e9f80db70684504d2f431a85461bb728eccf8b3b",
+                "sha512": "51877b4c19e6fad1054ed16e6e81d849714da7d829b0a294c8cf8409842b92642635ddd448000d2c9b3d2c843b7b552b27be223fa61ad41b0f3a99c76932fb0e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "v2.12.0",
           "source": "modrinth",
           "published": "2026-03-28T11:51:42.581399Z",
@@ -4057,7 +4107,7 @@
           ]
         }
       ],
-      "latest": "v2.12.0"
+      "latest": "v2.13.0"
     },
     "ferritecore": {
       "name": "FerriteCore",
@@ -11434,6 +11484,31 @@
       },
       "releases": [
         {
+          "version": "7.4.7-beta-01",
+          "source": "modrinth",
+          "published": "2026-12-13T03:40:37.539644Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "neoforge"
+          ],
+          "files": [
+            {
+              "name": "worldedit-mod-7.4.7-beta-01.jar",
+              "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/Fgorsc3u/worldedit-mod-7.4.7-beta-01.jar",
+              "size": 5188911,
+              "hashes": {
+                "sha1": "c1f6336f0b43996c07e76fe68cf9b34fe1adc474",
+                "sha512": "f7c8faf714137169540b0df4e81c8fa4b2220e8836de57649e4b50e6d308534b809f79225bacbf98685d1ca15997d0309d2a82c8c11cc064a7e0e2968a61bd3e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "7.4.6",
           "source": "modrinth",
           "published": "2026-10-15T04:01:42.286446Z",
@@ -11478,31 +11553,6 @@
               "hashes": {
                 "sha1": "7b10411d204e7a26c39af7654ae914ea830cd89b",
                 "sha512": "f7de9f7658319f38a9d0211a2592c91d412e98599d1ff378968509ccf0aa8f1ce7ab7e669f5c866552676d2a7a23d3cfdd16b54ee1a50d22c14fce8cfa30bba7"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "7.4.6-beta-01",
-          "source": "modrinth",
-          "published": "2026-09-21T12:34:16.777841Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric",
-            "neoforge"
-          ],
-          "files": [
-            {
-              "name": "worldedit-mod-7.4.6-beta-01.jar",
-              "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/J63KECL1/worldedit-mod-7.4.6-beta-01.jar",
-              "size": 5165505,
-              "hashes": {
-                "sha1": "a472b8e464f45aeb6231a0474e7746978225caa8",
-                "sha512": "2104cc4ebb3cc9c1ef0973b8664c8569eb3d75ab11dee215cdf75dfc54a884553fb29fb97674d5c16fe0a02ef2aadd811033569576a5064ff4a8f7388091c74a"
               },
               "primary": true
             }
