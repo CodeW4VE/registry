@@ -41,6 +41,54 @@
       },
       "releases": [
         {
+          "version": "23.2.3+fabric",
+          "source": "modrinth",
+          "published": "2026-12-14T15:21:06.146441Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "architectury-fabric-23.2.3.jar",
+              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/EmS8mkF6/architectury-fabric-23.2.3.jar",
+              "size": 668166,
+              "hashes": {
+                "sha1": "052adc8517a605d34c2d384b1b79a5e89f9a38b9",
+                "sha512": "b26ddecd841f00bf699aa14b99611b10b45980074c8e002d6b79c050521429d017ad38511d7b3176ba00246cb4265ffc81b7817a7b6fa4324af6f452897ccf7c"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "23.2.3+neoforge",
+          "source": "modrinth",
+          "published": "2026-12-14T15:21:06.125962Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "neoforge"
+          ],
+          "files": [
+            {
+              "name": "architectury-neoforge-23.2.3.jar",
+              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/RKQKFDWj/architectury-neoforge-23.2.3.jar",
+              "size": 672590,
+              "hashes": {
+                "sha1": "79c575ba7365c72ab337c2a652564f7f5314d583",
+                "sha512": "617797a4aab899b7ba4bcf271fd754713c98caa6175197f786cab389d8eeadad9b5ddb821c3dfebd6c48e6fff2505b77a2cf9ecb7ca7a466ed73be1b4fd82077"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "23.1.2+fabric",
           "source": "modrinth",
           "published": "2026-12-12T01:18:33.781923Z",
@@ -59,54 +107,6 @@
               "hashes": {
                 "sha1": "72667976c06388b6c09b354fbec1b7bdf565917d",
                 "sha512": "bc70e390806ecff1be0fceba73e9d37417f2359c5fb855d6cac2475ecf0ec496674d34c78057b76fb29b331bfd2f0b0fda04bacf7378b4e9dadaa0063ac53bc3"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "23.1.2+neoforge",
-          "source": "modrinth",
-          "published": "2026-12-12T01:18:33.759464Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "neoforge"
-          ],
-          "files": [
-            {
-              "name": "architectury-neoforge-23.1.2.jar",
-              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WsuONpBe/architectury-neoforge-23.1.2.jar",
-              "size": 672495,
-              "hashes": {
-                "sha1": "b582f78b0606df033878860367f72ba51b49531a",
-                "sha512": "dcbcb7a32ee3d686f73469f6118a9ca20a9464f2c4448ea8b92cfbc9ab68c6d5b09bf30a4da2d933248b290b07662cc09db408a44ca9d566a10e8078a0288fb5"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "23.0.1+neoforge",
-          "source": "modrinth",
-          "published": "2026-12-09T00:12:46.153359Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "neoforge"
-          ],
-          "files": [
-            {
-              "name": "architectury-neoforge-23.0.1.jar",
-              "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/fUtiWC4v/architectury-neoforge-23.0.1.jar",
-              "size": 671447,
-              "hashes": {
-                "sha1": "70e9b7db76593ebcf3a61bf8e018a71d1176fd18",
-                "sha512": "bd0047b869543210a80b0871e1d885637dd3f91b5ca9d1f95fee2be76d97f05fad0283e8550d2d052604c14e4b1b3cf4fd70a4c67334f77a65570c92c394cf9f"
               },
               "primary": true
             }
@@ -260,7 +260,7 @@
           ]
         }
       ],
-      "latest": "23.1.2+fabric"
+      "latest": "23.2.3+fabric"
     },
     "axiom": {
       "name": "Axiom",
@@ -6567,6 +6567,32 @@
       },
       "releases": [
         {
+          "version": "1.0.1+1.21.6",
+          "source": "modrinth",
+          "published": "2026-12-14T08:07:42.731309Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.6",
+            "1.21.7",
+            "1.21.8"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "mankelist-1.0.1+1.21.6.jar",
+              "url": "https://cdn.modrinth.com/data/cvuaajxS/versions/7FWOOCMR/mankelist-1.0.1%2B1.21.6.jar",
+              "size": 474280,
+              "hashes": {
+                "sha1": "402c7a970dc6897b014ac4d292e5a02ea462e120",
+                "sha512": "d051dabf9d77156ee2fd39245b0211425221aabb533e97b787f01a9002da93efec7055a8a843b86f9a69d0a25b71aab5b7ed6f594e0de8a90773302bb149db24"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "1.0.1+26.4",
           "source": "modrinth",
           "published": "2026-12-12T20:28:40.823536Z",
@@ -6722,7 +6748,7 @@
           ]
         }
       ],
-      "latest": "1.0.1+26.4"
+      "latest": "1.0.1+1.21.6"
     },
     "mcdreforged": {
       "name": "MCDReforged",
@@ -8287,6 +8313,30 @@
       },
       "releases": [
         {
+          "version": "3.7.0+26.4",
+          "source": "modrinth",
+          "published": "2026-12-14T13:37:52.869Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ServerReplay-3.7.0+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/qCvSZ8ra/versions/IfTlevHl/ServerReplay-3.7.0%2B26.4.jar",
+              "size": 10359747,
+              "hashes": {
+                "sha1": "569b6b38c7e3b5e3c09c41c875016bd0d9447ed3",
+                "sha512": "b679ad9684a4285ff9bfe7418fdcfeca5b325903073fcb14be0ca5e76104e399bee40bd043777f3ed3d15153859536f81d84a425270235b23aaaba9d5d309bc8"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "3.6.0+26.3",
           "source": "modrinth",
           "published": "2026-10-30T14:10:17.290011Z",
@@ -8329,30 +8379,6 @@
               "hashes": {
                 "sha1": "385e820b5980c485cab4560587092142ae824cc5",
                 "sha512": "fe857584ff5795dd088b7acae8e8c934e85695df53a095dc8029be18f87b1fec005b5bdd532c2ae20b0be51b9cba2d06bf2e5b14abe58a364d5b7118bfdd8c98"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "3.6.0-beta.2+26.3",
-          "source": "modrinth",
-          "published": "2026-09-21T10:32:14.834670Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "ServerReplay-3.6.0-beta.2+26.3.jar",
-              "url": "https://cdn.modrinth.com/data/qCvSZ8ra/versions/TGUAJcTJ/ServerReplay-3.6.0-beta.2%2B26.3.jar",
-              "size": 10236631,
-              "hashes": {
-                "sha1": "d33a769a0077fe09fd68a87390e550e02109c7ba",
-                "sha512": "1d2a7c1864cf6fcf044748dce513735a5d32f426d5af054df2d0147b975a4e88497e091393c62ed736134a300d9563972a10d5f94517c5da0526e258b33a3620"
               },
               "primary": true
             }
@@ -11735,6 +11761,31 @@
       },
       "releases": [
         {
+          "version": "fabric-26.4-26.6.4",
+          "source": "modrinth",
+          "published": "2026-12-14T21:18:56.744852Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "xaerominimap-fabric-26.4-26.6.4.jar",
+              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/RtnsXSIr/xaerominimap-fabric-26.4-26.6.4.jar",
+              "size": 2214130,
+              "hashes": {
+                "sha1": "c63057094c5c95c47ef34567beb400d64af11292",
+                "sha512": "b1e70dd1cc21a1e23e593f7ba32eb6ee11c596b8b501f9341fad7c774c0e1590f51c429c599fb7c9cc3b051a88552a40e2a86cf81fac3eb7a8d8c6832cceaa65"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "fabric-26.4-26.6.3",
           "source": "modrinth",
           "published": "2026-12-08T10:21:29.105776Z",
@@ -12013,7 +12064,7 @@
           ]
         }
       ],
-      "latest": "fabric-26.4-26.6.3"
+      "latest": "fabric-26.4-26.6.4"
     }
   },
   "profiles": {
