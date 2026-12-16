@@ -8604,6 +8604,107 @@
       },
       "releases": [
         {
+          "version": "4.1.1",
+          "source": "modrinth",
+          "published": "2026-12-16T05:40:15.873652Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.1-fabric-mc26.4.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/s4qBGTly/server_waypoint-4.1.1-fabric-mc26.4.jar",
+              "size": 2980093,
+              "hashes": {
+                "sha1": "883dbb5ee6c59bace91e088bbdd7ed4202f84b6d",
+                "sha512": "df61c40c0f9c8c56c63225dcb669fac3c2deea4255f5f6a8bb010a7cfcd37cbadf10ebb613f72008da38e3388a8f26d4fecf431928c3708659340a766ee5076e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "4.1.1",
+          "source": "modrinth",
+          "published": "2026-12-16T05:40:09.723869Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.1-fabric-mc26.3.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/NjGG0mHT/server_waypoint-4.1.1-fabric-mc26.3.jar",
+              "size": 2974901,
+              "hashes": {
+                "sha1": "30da2a56a07bbc93039d47f4713c2e9b2a42cf1f",
+                "sha512": "e5ba8d37225f54a7cbd7e0c54e60c0e448c43b32621a9615658d25b67732e9be5e89c718bc9af5e73461f20af43e40ed4e1bfc21f6d199024fa51b5467a19630"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "4.1.1",
+          "source": "modrinth",
+          "published": "2026-12-16T05:40:03.669046Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.1-fabric-mc26.2.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/fYE7301S/server_waypoint-4.1.1-fabric-mc26.2.jar",
+              "size": 2974928,
+              "hashes": {
+                "sha1": "be0c58ca746c07c8530a7bbb87ab8946971c3d9f",
+                "sha512": "3420b0e3ea6ae5b62df2016001fe2a1db1988f77835646b868c0a027e4eae0f372c328b632bd101566bc381d4db57c39542ded6805c70e2c67ac8c676b3321f1"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "4.1.1",
+          "source": "modrinth",
+          "published": "2026-12-16T05:39:29.700377Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "server_waypoint-4.1.1-fabric-mc1.21-1.21.1.jar",
+              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/2EiqAKVo/server_waypoint-4.1.1-fabric-mc1.21-1.21.1.jar",
+              "size": 2877316,
+              "hashes": {
+                "sha1": "747f11f447b97b8caadbf884371060b97dae79cc",
+                "sha512": "0ee74492510463428b16079b7fadc9812c07134782a750d430189d4d609008c24493ee065d5454ffa846d89b96d2f651cd0edebf86ab83c93d9d1fe8e5404e55"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "4.1.0",
           "source": "modrinth",
           "published": "2026-12-03T08:49:09.823696Z",
@@ -8623,57 +8724,6 @@
               "hashes": {
                 "sha1": "49a4b43a9c537c397b26e47b8a5cd478093c4620",
                 "sha512": "9c3231ded4269460000f7a6003845c64d5c154bbb8993218d6e041c2fffa028c43fea6289d26c688a019ed473be88d8bc54d4f20a2aebbe3b735dc2202130396"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "4.1.0",
-          "source": "modrinth",
-          "published": "2026-12-03T08:49:07.992436Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-4.1.0-fabric-mc26.3.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/3jqEezfq/server_waypoint-4.1.0-fabric-mc26.3.jar",
-              "size": 2966812,
-              "hashes": {
-                "sha1": "05a4852fd3b232b661488a497e0f235ef7a2b412",
-                "sha512": "7d76f1c0b75dfbea596a1d519ee1601c9472d23684e50994ed3f33ccfef62d745f382a18058c3ca5f968746a8dbe9a41bf19d3ed958b51c943579526aa284809"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "4.1.0",
-          "source": "modrinth",
-          "published": "2026-12-03T08:49:03.666940Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.9",
-            "1.21.10"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-4.1.0-fabric-mc1.21.9-1.21.10.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/tA4LV1sP/server_waypoint-4.1.0-fabric-mc1.21.9-1.21.10.jar",
-              "size": 2978267,
-              "hashes": {
-                "sha1": "c25269d1ac96db929d7e5317296820f199f81106",
-                "sha512": "360bb9c7c6b36440ce02cacb147850af08a6f90d8af4084dd1f4d7b52b883c713204911a1b1161a74e7722c795d80687ad0d1b5104b3e098d8f474af915d256c"
               },
               "primary": true
             }
@@ -8755,60 +8805,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "4.0.0",
-          "source": "modrinth",
-          "published": "2026-10-15T07:46:47.122126Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-4.0.0-fabric-mc26.2.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/VGU7vTn0/server_waypoint-4.0.0-fabric-mc26.2.jar",
-              "size": 2656636,
-              "hashes": {
-                "sha1": "86f76b94670766b14f93792cfb2e785219f3e445",
-                "sha512": "d9feda1ac45e0391a79be39d9d649e7ab2bf8f317bc289a0139c4439458bc5b9460b03c73019b736c9f7793f8d0aad3d19d236251d7c13f480c6fd78ecc8be1d"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "4.0.0",
-          "source": "modrinth",
-          "published": "2026-10-15T07:45:46.348636Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21",
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "server_waypoint-4.0.0-fabric-mc1.21-1.21.1.jar",
-              "url": "https://cdn.modrinth.com/data/UyBaYBa7/versions/D2RbTNNv/server_waypoint-4.0.0-fabric-mc1.21-1.21.1.jar",
-              "size": 2558782,
-              "hashes": {
-                "sha1": "beac2e0acd2f52cce85d370ba371d8715d3a9a02",
-                "sha512": "3d04de9d3a4f8ee58a0cd0e73847065132ddf47fe8db0c2802e1c731a97e38d8d2cdc6628aede089cdfe01eb6f6c037bb755d096387f2bbb9b6602b89809a6a9"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "4.1.0"
+      "latest": "4.1.1"
     },
     "servux": {
       "name": "Servux",
