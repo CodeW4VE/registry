@@ -3940,7 +3940,8 @@
           "published": "2026-12-13T12:12:00.063499Z",
           "prerelease": false,
           "minecraft": [
-            "26.4"
+            "26.4",
+            "26.4.1"
           ],
           "loaders": [
             "fabric"
@@ -4745,6 +4746,32 @@
       },
       "releases": [
         {
+          "version": "1.4.23-26.4+",
+          "source": "modrinth",
+          "published": "2026-12-18T21:28:44.320123Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "InvView-1.4.23-26.4+.jar",
+              "url": "https://cdn.modrinth.com/data/jrDKjZP7/versions/QbVdAhjA/InvView-1.4.23-26.4%2B.jar",
+              "size": 156916,
+              "hashes": {
+                "sha1": "ff47070cdc919ad5ba2b1654283e1b7c60d32167",
+                "sha512": "eaf8f09cb0453e3848b09655e96b27a78d1b29ee8f7d9fd77061af51b3831b2eeb0a735808c1d4a2495a22bf27f25c50418c97f90d946e25f28a973e68c071c3"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "1.4.22",
           "source": "modrinth",
           "published": "2026-09-26T20:25:54.225380Z",
@@ -4795,33 +4822,6 @@
           ]
         },
         {
-          "version": "1.4.20",
-          "source": "modrinth",
-          "published": "2026-03-31T21:41:42.391941Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "InvView-1.4.20-26.1+.jar",
-              "url": "https://cdn.modrinth.com/data/jrDKjZP7/versions/fqTW8gQ3/InvView-1.4.20-26.1%2B.jar",
-              "size": 168652,
-              "hashes": {
-                "sha1": "c28b81317921b351609053331b6a301613044cc9",
-                "sha512": "320d89b83a5613f6cb2c168e3981505f1a3542ac221b8d2649d9abb814a19c607d17a9b1b6d37eaaadb84013d9ce0394df105037870b6c0d64b5d27d08f0107b"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
           "version": "1.4.15",
           "source": "modrinth",
           "published": "2024-05-27T19:56:39.205551Z",
@@ -4853,7 +4853,7 @@
           ]
         }
       ],
-      "latest": "1.4.22"
+      "latest": "1.4.23-26.4+"
     },
     "joacarpet": {
       "name": "JoaCarpet",
@@ -10774,7 +10774,8 @@
           "prerelease": false,
           "minecraft": [
             "26.4-rc-1",
-            "26.4"
+            "26.4",
+            "26.4.1"
           ],
           "loaders": [
             "fabric"
@@ -11878,7 +11879,8 @@
           "published": "2026-12-14T21:18:56.744852Z",
           "prerelease": false,
           "minecraft": [
-            "26.4"
+            "26.4",
+            "26.4.1"
           ],
           "loaders": [
             "fabric",
