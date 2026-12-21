@@ -1170,7 +1170,8 @@
           "published": "2026-12-09T12:29:46.170816Z",
           "prerelease": false,
           "minecraft": [
-            "26.4"
+            "26.4",
+            "26.4.1"
           ],
           "loaders": [
             "fabric"
@@ -1784,57 +1785,9 @@
       },
       "releases": [
         {
-          "version": "mc1.20.6-v26.4",
+          "version": "mc1.21.11-v26.4.1",
           "source": "modrinth",
-          "published": "2026-12-12T09:46:19.740916Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.20.6"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "carpet-ams-addition-v26.4-mc1.20.6.jar",
-              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/1bBFmHYq/carpet-ams-addition-v26.4-mc1.20.6.jar",
-              "size": 1347665,
-              "hashes": {
-                "sha1": "ae2defa5c79328ce81164015c6d103a32e29c25a",
-                "sha512": "f71078b25e7d53a93c27a46bcd9499bc590240e1384f4d3360e5627079fb7214c3d012cebcf08939903fa2e522dd86bb0b8b76d1b0c3e693913e83c74a6f9bee"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc26.4-v26.4",
-          "source": "modrinth",
-          "published": "2026-12-12T09:46:12.684994Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "carpet-ams-addition-v26.4-mc26.4.jar",
-              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/pnrHfhpE/carpet-ams-addition-v26.4-mc26.4.jar",
-              "size": 1363342,
-              "hashes": {
-                "sha1": "c7670b393aa01532bb9a706cabbe3d3fe8919544",
-                "sha512": "baf5efd9d177fe218b666d070301a35aa6981df73e06fc473e6ae04893b78f0e69b7b3dce72eabd33203e0851a0e2890b000611683d9902e924a6380d3df6b76"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc1.21.11-v26.4",
-          "source": "modrinth",
-          "published": "2026-12-12T09:46:12.620347Z",
+          "published": "2026-12-21T14:45:40.395989Z",
           "prerelease": false,
           "minecraft": [
             "1.21.11"
@@ -1844,12 +1797,85 @@
           ],
           "files": [
             {
-              "name": "carpet-ams-addition-v26.4-mc1.21.11.jar",
-              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/GcLciPZ1/carpet-ams-addition-v26.4-mc1.21.11.jar",
-              "size": 1364864,
+              "name": "carpet-ams-addition-v26.4.1-mc1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/tT98vlkc/carpet-ams-addition-v26.4.1-mc1.21.11.jar",
+              "size": 1364866,
               "hashes": {
-                "sha1": "34dc71bb8c4fbdb5c62d87d7401792c9dcacf857",
-                "sha512": "60dd95846b0cb900e5a682a4eee71c04daa6a9b51238ebf2ff9ee8cdd65c8b00b994a1ffd3712f961f3e2f05e247f35487b65e8732cccf9bc2221d9091d7f96e"
+                "sha1": "7d3057506d1c3b0ffb793c9002932288e445b91b",
+                "sha512": "e33436e12c5cb7dd731c12d8c8b0a49e7ce2e6f3fcba5013438dcfcdf7b16745ab39f8444f72721a9f19ea6ebd49ad4ef76965708a6ec3b9f286898f639b9564"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "mc26.4.1-v26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-21T14:45:36.362974Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "carpet-ams-addition-v26.4.1-mc26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/uTGkvHEV/carpet-ams-addition-v26.4.1-mc26.4.1.jar",
+              "size": 1363346,
+              "hashes": {
+                "sha1": "8f688ea974bc9936f575886f575490e6a7f64bdb",
+                "sha512": "796aa74087f3faf5880ce76d96eeae0b041d2d8cbe866dd8a0ea527425c5353692ad9ef6931857ddfa7056ca08f1472fc4e389a760065c31662f2a534e974510"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "mc1.18.2-v26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-21T14:45:33.237241Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.18.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "carpet-ams-addition-v26.4.1-mc1.18.2.jar",
+              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/Lz00s3Ey/carpet-ams-addition-v26.4.1-mc1.18.2.jar",
+              "size": 1347273,
+              "hashes": {
+                "sha1": "cf965e2bb723c1ac2d69a5e34e1fa1e0e84e772f",
+                "sha512": "da2f0b780b40e6812bf6b33386b3ea6fdb4020325830eb9a4485f2e5d4516fe3b75659c9c6bcf870b88724787e5507849ed1f4865207b0dd47ddb2e4a75f950e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "mc26.2-v26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-21T14:45:28.118975Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "carpet-ams-addition-v26.4.1-mc26.2.jar",
+              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/UtHXNa6j/carpet-ams-addition-v26.4.1-mc26.2.jar",
+              "size": 1361715,
+              "hashes": {
+                "sha1": "13b8f422b874cacf38c5f1569f06be0783648830",
+                "sha512": "88ed9d0f41d1e27e31329998bba86d46fdfe2a4c1672dbcf7860c573c4e56d43bde66ecfa1eaeabee9aae6983a19fe366b61901b2b3c985817ca45469055bcaa"
               },
               "primary": true
             }
@@ -1898,30 +1924,6 @@
               "hashes": {
                 "sha1": "2f7a4e3890140a7b146cc3f7cd88ce6aaacac181",
                 "sha512": "0ba401279ec6449d92fb04401681fd0f01b9768d78b7b65b9611ff2338b19332130040a77c08fefe5e44523b1b6909da588bd79d1a2d1bfb3d26f0fd7e2b3a33"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc26.2-v26.4-beta.3",
-          "source": "modrinth",
-          "published": "2026-10-27T13:40:42.608763Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "carpet-ams-addition-v26.4-beta.3-mc26.2.jar",
-              "url": "https://cdn.modrinth.com/data/q4fx1eTg/versions/2ZaVbC6s/carpet-ams-addition-v26.4-beta.3-mc26.2.jar",
-              "size": 1341446,
-              "hashes": {
-                "sha1": "1faba21019de5c0a49f9e6c1b1631ed35f49dfb6",
-                "sha512": "a15426e7fa0be7881250f3a6d374813031e22e715968e4e4df391e3f0044cc7e564fa25fd66cd4691e4770f935e4b93972ae4d4fcdc268c67ec219574f987498"
               },
               "primary": true
             }
@@ -2072,7 +2074,7 @@
           ]
         }
       ],
-      "latest": "mc1.20.6-v26.4"
+      "latest": "mc1.21.11-v26.4.1"
     },
     "carpet-extra": {
       "name": "Carpet Extra",
@@ -7366,6 +7368,32 @@
       },
       "releases": [
         {
+          "version": "mc26.4-1.17.0",
+          "source": "modrinth",
+          "published": "2026-12-21T12:04:15.585985Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "redstone-multimeter-fabric-mc26.4-1.17.0.jar",
+              "url": "https://cdn.modrinth.com/data/X6YTb3G1/versions/mu3sZg7o/redstone-multimeter-fabric-mc26.4-1.17.0.jar",
+              "size": 651325,
+              "hashes": {
+                "sha1": "5e21b02fd76aee63f8fb33ede299db6a03f9e5e2",
+                "sha512": "6e7c70db815850cafecaa402f164224ee70be855c41220da76c72d9531bc9fe5a5c2b8c1da0fff690deb071ba534e5bd28d1a1870109a47effb9473c72087118"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "mc26.3-1.17.1",
           "source": "modrinth",
           "published": "2026-12-07T09:40:09.912345Z",
@@ -7410,33 +7438,6 @@
               "hashes": {
                 "sha1": "929a4be62579a8668b4f5ccde8ba23662088db5f",
                 "sha512": "857ec4133c53bec46055a4a0e8320a58096db234621cd9f53dbb935832893f413c65652469f21d9697925fe630b3c4d2cba1ff489b136f95682b0f58bd13c9a7"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "mc26.1-1.17.1",
-          "source": "modrinth",
-          "published": "2026-10-18T18:38:04.363678Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1",
-            "26.1.1",
-            "26.1.2"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "redstone-multimeter-fabric-mc26.1-1.17.1.jar",
-              "url": "https://cdn.modrinth.com/data/X6YTb3G1/versions/YXee1IIl/redstone-multimeter-fabric-mc26.1-1.17.1.jar",
-              "size": 633705,
-              "hashes": {
-                "sha1": "e14f844193f795c05a6afa61419d3f1a5f84bbe6",
-                "sha512": "053d9972ca4accc91a204cf6ee58ef92c422d89b267137735a3fa98c1830d6966244a323d3c4220a6854a35294a565a9168c70ac18ca30f7c986a95cc9d4be8e"
               },
               "primary": true
             }
@@ -7546,7 +7547,7 @@
           ]
         }
       ],
-      "latest": "mc26.3-1.17.1"
+      "latest": "mc26.4-1.17.0"
     },
     "regioncast": {
       "name": "RegionCast",
