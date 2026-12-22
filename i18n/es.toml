@@ -10,6 +10,15 @@
 # Rule for the prose: plain technical Spanish, no em dashes.
 
 [ui]
+guides_label = "Guías"
+guide_callout_title = "Hay una guía para esto"
+guide_callout_body = 'Cómo funciona, cómo usarlo y qué hacer cuando falla: <a href="../guide/{slug}/index.html">la guía de {name}</a>.'
+guide_fallback_title = "Todavía sin traducir"
+guide_fallback_body = "Esta página por ahora solo está en inglés."
+previous = "Anterior"
+next = "Siguiente"
+guide_foot_private = "Esta guía vive junto al código, en su carpeta <code>docs/guide</code>."
+guide_foot = 'Esta guía vive junto al código, en <a href="{repo}/tree/main/docs/guide"><code>docs/guide</code></a>. Si algo aquí está mal, el arreglo va ahí.'
 docs = "docs"
 guide = "Guía"
 catalog_label = "Catálogo"
@@ -18,6 +27,7 @@ start = "Inicio"
 the_catalog = "El catálogo"
 profiles = "Perfiles"
 commands = "Comandos"
+community = "Tu comunidad"
 language = "Idioma"
 
 kind = "Tipo"
@@ -78,6 +88,10 @@ skip = "Ir al contenido"
 
 # ------------------------------------------------------------------ home page
 [home]
+guides_title = "Guías"
+guides_body = "Escritas para gente que nunca ha tenido un server: para qué sirve cada cosa, con ejemplos, antes de cómo usarla."
+guide_w4ve = "Tu primer server paso a paso, cómo funciona todo, y los comandos de todos los días."
+guide_wavechat = "Emotes, fotos, mensajes privados y música en el chat de Minecraft, explicado sin código."
 eyebrow = "W4VE / documentación"
 tagline = "Instala y corre un servidor técnico de Fabric, con sus mods y plugins de MCDReforged, sin cambiar el juego vanilla."
 cta_start = "Empezar"
@@ -372,3 +386,37 @@ summary = "El editor de mapas que corre dentro del juego: selecciones, esquemát
 
 [pieces.xaeros-minimap]
 summary = "Minimapa con waypoints. Donde MinimapSync sincroniza las cosas."
+
+[community]
+eyebrow = "W4VE / WaveChat"
+title = "Tu comunidad"
+page_title = "Tu comunidad"
+intro = "WaveChat hace del chat de todos tus servers de Minecraft y de tu Discord una sola conversación. Un server corre el hub; los demás se unen con un código. Nadie copia un ID, un secreto ni una dirección a mano."
+first_title = "El primer server"
+first_body = "En el server que va a correr el hub. W4VE pregunta la dirección HTTPS pública por la que entran los jugadores y, si quieres Discord, el token del bot; el canal puente se elige por nombre entre los que el bot ve."
+c_install = "pregunta lo que necesita"
+c_run = "el server, el hub y el puente"
+more_title = "Más servers"
+more_body = "En el primer server, pide un código para el nuevo. Sirve una vez, durante 30 minutos, y trae el comando que hay que correr en la otra máquina."
+c_invite = "en el primer server"
+c_join = "en el nuevo"
+c_list = "quién está"
+join_note_title = "Qué hace join"
+join_note_body = "Une el server a la comunidad, guarda su identidad en un archivo propio (solo el server lo lee), agrega el jar de WaveChat para esa versión de Minecraft con su checksum verificado y enciende el envío y la recepción. Reinicias el server y sus jugadores ya están dentro. El chat se comparte, los mundos no: cada server mantiene su propia dirección, y mover jugadores con /server necesita un proxy como Velocity, que W4VE no monta."
+look_title = "Cómo se ve"
+look_body = "Una línea de otro server dice de cuál viene, en el color de ese server: `[cmp] <Alice> hola`. Los colores siguen el orden en que se unieron hasta que elijas otros."
+c_label = "una etiqueta más corta"
+players_title = "Para los jugadores"
+players_body = "Son comandos de server: funcionan con el mod y sin él."
+c_link = "vincula tu cuenta de Discord, con un código"
+c_chat = "los demás servers, con botones"
+c_off = "oculta cmp hasta que salgas"
+c_forever = "hasta que lo vuelvas a encender"
+mod_body = "Con el mod, la ventana normal del chat (T) hace más: clic derecho sobre una línea para responder, reaccionar, editarla o borrarla, y los emotes se ven como imágenes. Quien no tiene el mod igual lee todas las líneas."
+intent_title = "El interruptor de Discord que todos olvidan"
+intent_body = "En el portal de desarrolladores de Discord, en la página Bot de tu aplicación, enciende \"Message Content Intent\" y guarda. Sin eso Discord rechaza al bot y no cruza nada; el log del hub lo dice con el link exacto."
+discord_title = "Discord"
+discord_body = "El canal puente es un lugar más de la conversación: el chat de cada server aparece ahí con el nombre del jugador y su server, y lo que se escribe ahí llega a todos los servers. Ediciones, borrados, reacciones y respuestas cruzan en los dos sentidos. Los emotes que agregues a tu Discord llegan al juego en minutos, sin actualizar ningún jar."
+shots_body = "Una captura mandada desde el juego a otro canal va ahí y solo ahí, como adjunto de Discord: el hub no se la queda, así que es tan privada como ese canal."
+translate_title = "Traducción"
+translate_body = "Opcional, y corre en tu propia máquina (español, inglés y portugués). Con el mod, dos botones encima de la caja del chat dicen qué pasa: \"Enviar en: EN\" manda lo que escribes en inglés, con tu original debajo, y \"Leer en ES: sí\" pone una línea en tu idioma debajo de lo que escriben otros. Las palabras del juego (nombres de granjas, mods, !!comandos, risas) quedan como están."

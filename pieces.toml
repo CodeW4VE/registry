@@ -358,6 +358,22 @@ requires = ["w4ve"]
 repo = "CodeW4VE/joinboard"
 tags = ["motd", "welcome", "community", "carpet"]
 
+# The slash commands that stand for chat commands (/stats = !!stats), for MCDR and W4VE alike.
+# Its own repo since 12-dic (was w4ve/companion/fabric). Paper's plugin stays out of the catalog.
+[pieces.w4ve-companion]
+name = "W4VE Companion"
+summary = "Slash commands for chat commands: /stats does what typing !!stats does, with Tab completion and no chat spam. For MCDR or W4VE."
+blurb = "Players type `/stats rank used water_bucket` instead of `!!stats ...` in chat: same plugin, same permissions, with Tab completion and nothing in the chat. It only ever speaks for the player who typed it, so `/execute as` and command blocks cannot borrow someone's name. Server-side only."
+type = "fabric-mod"
+side = "server"
+origin = "w4ve"
+status = "stable"
+install_dir = "mods"
+requires = ["fabric-api"]
+mc = ">=1.21"
+repo = "CodeW4VE/w4ve-companion"
+tags = ["mcdr", "commands", "server-side", "w4ve"]
+
 [pieces.discord-todo-board]
 name = "Discord To-Do Board"
 summary = "Self-hosted Discord bot: a live project board in a channel, all buttons. One or many boards, optional HTTP webhook."

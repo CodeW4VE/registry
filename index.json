@@ -11272,6 +11272,60 @@
       ],
       "latest": "1.0.0"
     },
+    "w4ve-companion": {
+      "name": "W4VE Companion",
+      "summary": "Slash commands for chat commands: /stats does what typing !!stats does, with Tab completion and no chat spam. For MCDR or W4VE.",
+      "blurb": "Players type `/stats rank used water_bucket` instead of `!!stats ...` in chat: same plugin, same permissions, with Tab completion and nothing in the chat. It only ever speaks for the player who typed it, so `/execute as` and command blocks cannot borrow someone's name. Server-side only.",
+      "type": "fabric-mod",
+      "side": "server",
+      "origin": "w4ve",
+      "status": "stable",
+      "install_dir": "mods",
+      "requires": [
+        "fabric-api"
+      ],
+      "mc": ">=1.21",
+      "repo": "CodeW4VE/w4ve-companion",
+      "tags": [
+        "mcdr",
+        "commands",
+        "server-side",
+        "w4ve"
+      ],
+      "id": "w4ve-companion",
+      "conflicts": [],
+      "releases": [
+        {
+          "version": "1.1.0",
+          "tag": "v1.1.0",
+          "source": "github",
+          "published": "2026-12-21T00:49:17Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "w4ve-companion-1.1.0+1.21-sources.jar",
+              "url": "https://github.com/CodeW4VE/w4ve-companion/releases/download/v1.1.0/w4ve-companion-1.1.0%2B1.21-sources.jar",
+              "size": 6071,
+              "minecraft": [
+                "1.21"
+              ]
+            },
+            {
+              "name": "w4ve-companion-1.1.0+1.21.jar",
+              "url": "https://github.com/CodeW4VE/w4ve-companion/releases/download/v1.1.0/w4ve-companion-1.1.0%2B1.21.jar",
+              "size": 11052,
+              "minecraft": [
+                "1.21"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21"
+          ]
+        }
+      ],
+      "latest": "1.1.0"
+    },
     "w4ve-core": {
       "name": "w4ve-core",
       "summary": "Shared Java library for W4VE mods: config with hot reload, commands, permissions, Discord boards, and the link to PyW4VE.",
@@ -11390,6 +11444,105 @@
                 "sha512": "4ab5154cc8745b9f46e6879d37e6d4b4f7e616cb5c4c4a26c7d465a1cc78851f3d7751ff12636d385381de01d2325d55408ed2af616d5f7775e906c2b9bbf623"
               },
               "primary": true
+            }
+          ]
+        },
+        {
+          "version": "2.0.1",
+          "tag": "v2.0.1",
+          "source": "github",
+          "published": "2026-07-11T06:22:09Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavemotes-2.0.1+1.21-sources.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v2.0.1/wavemotes-2.0.1%2B1.21-sources.jar",
+              "size": 1996612,
+              "minecraft": [
+                "1.21"
+              ]
+            },
+            {
+              "name": "wavemotes-2.0.1+1.21.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v2.0.1/wavemotes-2.0.1%2B1.21.jar",
+              "size": 2010513,
+              "minecraft": [
+                "1.21"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21"
+          ]
+        },
+        {
+          "version": "1.0.3",
+          "tag": "v1.0.3",
+          "source": "github",
+          "published": "2026-06-30T05:36:28Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavemotes-1.0.3-sources.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.3/wavemotes-1.0.3-sources.jar",
+              "size": 1870686
+            },
+            {
+              "name": "wavemotes-1.0.3.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.3/wavemotes-1.0.3.jar",
+              "size": 1879092
+            }
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "tag": "v1.0.2",
+          "source": "github",
+          "published": "2026-06-30T05:29:19Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavemotes-1.0.2-sources.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.2/wavemotes-1.0.2-sources.jar",
+              "size": 1870685
+            },
+            {
+              "name": "wavemotes-1.0.2.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.2/wavemotes-1.0.2.jar",
+              "size": 1879091
+            }
+          ]
+        },
+        {
+          "version": "1.0.1",
+          "tag": "v1.0.1",
+          "source": "github",
+          "published": "2026-06-30T05:13:40Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavemotes-1.0.1-sources.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.1/wavemotes-1.0.1-sources.jar",
+              "size": 1870595
+            },
+            {
+              "name": "wavemotes-1.0.1.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.1/wavemotes-1.0.1.jar",
+              "size": 1879031
+            }
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "tag": "v1.0.0",
+          "source": "github",
+          "published": "2026-06-30T04:41:18Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavemotes-1.0.0.jar",
+              "url": "https://github.com/CodeW4VE/WaveMotes/releases/download/v1.0.0/wavemotes-1.0.0.jar",
+              "size": 1879015
             }
           ]
         }

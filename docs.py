@@ -29,6 +29,8 @@ import tomllib
 import urllib.request
 from pathlib import Path
 
+import guides
+
 HERE = Path(__file__).parent
 INDEX = HERE / "index.json"
 ASSETS = HERE / "assets"
@@ -182,6 +184,9 @@ SECTIONS = [("index", "index.html", "start", "Start"),
 
 # [(kind, [(id, name, origin), ...])] for the sidebar, filled by build_nav().
 NAV_GROUPS = []
+# {slug: [(page, {lang: title})]} and {slug: {lang: name}}, filled by guides.build().
+GUIDE_MENU = {}
+GUIDE_NAMES = {}
 
 
 def build_nav(pieces):
@@ -198,7 +203,7 @@ def build_nav(pieces):
                 (kind, [(p["id"], p["name"], p.get("origin")) for p in group]))
 
 
-def sidebar(lang, up, nav_here, active_piece):
+def sidebar(lang, up, nav_here, active_piece, active_guide=None):
     def href(path):
         return f"{up}{lang.prefix}{path}"
 
@@ -213,6 +218,25 @@ def sidebar(lang, up, nav_here, active_piece):
         out.append(f'<a href="{href(path)}"{here}>'
                    f'{esc(lang.t("ui", ui_key, label))}</a>')
     out.append("</div>")
+
+    if GUIDE_MENU:
+        out.append('<p class="navlabel">'
+                   f'{esc(lang.t("ui", "guides_label", "Guides"))}</p>')
+        for slug, entries in GUIDE_MENU.items():
+            here_slug = active_guide and active_guide[0] == slug
+            links = []
+            for pg, titles in entries:
+                title = titles.get(lang.code) or titles.get("en")
+                current = (' aria-current="page"'
+                           if here_slug and active_guide[1] == pg else "")
+                links.append(f'<a href="{href(f"guide/{slug}/{pg}.html")}"{current}>'
+                             f"{esc(title)}</a>")
+            name = GUIDE_NAMES.get(slug, {}).get(lang.code, slug)
+            open_ = " open" if here_slug else ""
+            out.append(f'<details class="navgroup"{open_}>'
+                       f"<summary>{esc(name)}"
+                       f'<span class="count">{len(entries)}</span></summary>'
+                       f'<div class="navlist">{"".join(links)}</div></details>')
 
     out.append('<p class="navlabel">'
                f'{esc(lang.t("ui", "catalog_label", "Catalog"))}</p>')
@@ -277,7 +301,8 @@ def headings(body):
     return HEADING.sub(fix, body), found
 
 
-def page(lang, langs, path, title, body, nav_here=None, active_piece=None):
+def page(lang, langs, path, title, body, nav_here=None, active_piece=None,
+         active_guide=None, foot=None):
     depth = path.count("/") + (0 if lang.code == "en" else 1)
     up = "../" * depth
     body, heads = headings(body)
@@ -288,7 +313,7 @@ def page(lang, langs, path, title, body, nav_here=None, active_piece=None):
                f"<p>{esc(on_this)}</p>"
                + "".join(f'<a href="#{esc(hid)}">{text}</a>' for hid, text in heads)
                + "</nav>")
-    foot = lang.t("ui", "foot",
+    foot = foot or lang.t("ui", "foot",
                   'Generated from <a href="https://github.com/CodeW4VE/registry">'
                   "the catalog</a>. If a page here is wrong, the fix belongs in "
                   "<code>pieces.toml</code>, not in the page.")
@@ -306,7 +331,7 @@ def page(lang, langs, path, title, body, nav_here=None, active_piece=None):
 <a class="skip" href="#content">{esc(lang.t("ui", "skip", "Skip to content"))}</a>
 <div class="shell">
 <aside class="sidebar">
-{sidebar(lang, up, nav_here, active_piece)}
+{sidebar(lang, up, nav_here, active_piece, active_guide)}
 {lang_switch(lang, langs, up, path)}
 </aside>
 <main class="main" id="content">
@@ -380,6 +405,15 @@ def render_piece(lang, langs, piece, pieces):
     if long_ is None and lang.code == "en":
         long_ = piece.get("blurb")
     body.append(f'<p class="lede">{inline(long_ or summary)}</p>')
+    guide = guides.GUIDE_FOR_PIECE.get(pid)
+    if guide in GUIDE_MENU:
+        name = GUIDE_NAMES.get(guide, {}).get(lang.code, guide)
+        body.append(callout(
+            "info", esc(lang.t("ui", "guide_callout_title", "There is a guide for this")),
+            lang.t("ui", "guide_callout_body",
+                   'How it works, how to use it and what to do when it breaks: '
+                   '<a href="../guide/{slug}/index.html">the {name} guide</a>.')
+            .format(slug=guide, name=esc(name))))
 
     facts = []
     facts.append((lang.t("ui", "kind", "Kind"), esc(kind)))
@@ -576,6 +610,171 @@ def render_commands(lang, langs, help_texts, commands):
                 "\n".join(body), "commands")
 
 
+def render_community(lang, langs):
+    """One chat across your servers and your Discord: the guide for an admin.
+
+    Only built once wavechat-server has a release (see main): a page telling
+    people to install something they cannot install is worse than no page.
+    """
+    def T(key, default):
+        return lang.t("community", key, default)
+
+    def code(lines):
+        return "<pre><code>" + "\n".join(
+            esc(command) + (f'  <span class="c"># {esc(note)}</span>' if note else "")
+            for command, note in lines) + "</code></pre>"
+
+    body = [
+        f'<p class="eyebrow">{esc(T("eyebrow", "W4VE / WaveChat"))}</p>',
+        f'<h1>{esc(T("title", "Your community"))}</h1>',
+        "<p>" + esc(T("intro",
+            "WaveChat makes the chat of all your Minecraft servers and your Discord "
+            "one conversation. One server runs the hub; every other one joins it "
+            "with a code. Nobody copies an ID, a secret or an address by hand.")) + "</p>",
+
+        f'<h2 id="first">{esc(T("first_title", "The first server"))}</h2>',
+        "<p>" + esc(T("first_body",
+            "On the server that will run the hub. W4VE asks for the public HTTPS "
+            "address players reach it on and, if you want Discord, the bot token; "
+            "the bridge channel is chosen by name from the ones the bot can see.")) + "</p>",
+        code([("w4ve install wavechat-server", T("c_install", "asks what it needs")),
+              ("w4ve run", T("c_run", "the server, the hub and the bridge"))]),
+        callout("warn", esc(T("intent_title", "The Discord switch everybody misses")),
+                esc(T("intent_body",
+                  "In the Discord developer portal, on your application's Bot page, turn "
+                  "ON \"Message Content Intent\" and save. Without it Discord refuses the "
+                  "bot and nothing crosses; the hub's log says so with the exact link."))),
+
+        f'<h2 id="more">{esc(T("more_title", "More servers"))}</h2>',
+        "<p>" + esc(T("more_body",
+            "On the first server, ask for a code for the new one. It works once, "
+            "for 30 minutes, and the command to run on the other machine comes "
+            "with it.")) + "</p>",
+        code([("w4ve community invite cmp", T("c_invite", "on the first server")),
+              ("w4ve join https://chat.example.net W4-7K2P-9QXM", T("c_join", "on the new one")),
+              ("w4ve community", T("c_list", "who is in it"))]),
+        callout("info", esc(T("join_note_title", "What join does")),
+                esc(T("join_note_body",
+                  "It joins the community, keeps the server's identity in its own "
+                  "file (readable only by the server), adds the WaveChat jar for that "
+                  "Minecraft version with its checksum verified, and turns on sending "
+                  "and receiving. Restart the server and its players are in. "
+                  "The chat is shared, the worlds are not: each server keeps its own "
+                  "address, and moving players with /server needs a proxy such as "
+                  "Velocity, which W4VE does not set up."))),
+
+        f'<h2 id="look">{esc(T("look_title", "How it looks"))}</h2>',
+        "<p>" + inline(T("look_body",
+            "A line from another server says which one, in that server's colour: "
+            "`[cmp] <Alice> hi`. Colours follow the order servers "
+            "joined in until you choose.")) + "</p>",
+        code([("w4ve community color cmp red", ""),
+              ("w4ve community label discord dc", T("c_label", "a shorter tag"))]),
+
+        f'<h2 id="players">{esc(T("players_title", "For players"))}</h2>',
+        "<p>" + esc(T("players_body",
+            "These are server commands: they work with the mod and without it.")) + "</p>",
+        code([("/link", T("c_link", "ties your Discord account, with a code")),
+              ("/chat", T("c_chat", "the other servers, with buttons")),
+              ("/chat cmp off", T("c_off", "hide cmp until you leave")),
+              ("/chat cmp off forever", T("c_forever", "until you turn it on")),
+              ("/chat cmp on", "")]),
+        "<p>" + esc(T("mod_body",
+            "With the mod, the normal chat window (T) does more: right click a line "
+            "to reply, react, edit or delete it, and emotes show as pictures. "
+            "Players without the mod still read every line.")) + "</p>",
+
+        f'<h2 id="discord">{esc(T("discord_title", "Discord"))}</h2>',
+        "<p>" + esc(T("discord_body",
+            "The bridge channel is one more place in the conversation: every server's "
+            "chat appears there under the player's name and server, and what people "
+            "write there reaches every server. Edits, deletions, reactions and replies "
+            "cross both ways. Emotes added to your Discord reach the game within "
+            "minutes, with no jar to update.")) + "</p>",
+        "<p>" + esc(T("shots_body",
+            "A screenshot sent from the game to another channel goes there and only "
+            "there, as a Discord attachment: the hub does not keep it, so it is as "
+            "private as that channel.")) + "</p>",
+
+        f'<h2 id="translate">{esc(T("translate_title", "Translation"))}</h2>',
+        "<p>" + esc(T("translate_body",
+            "Optional, and it runs on your own machine (Spanish, English and "
+            "Portuguese). With the mod, two buttons above the chat box say what "
+            "happens: \"Send in: EN\" sends what you write in English, with your "
+            "original shown under it, and \"Read in ES: on\" puts a line in your "
+            "language under what others write. Game words (farm names, mods, "
+            "!!commands, laughs) are left as they are.")) + "</p>",
+        code([("w4ve configure wavechat-server --set translation=true", "")]),
+    ]
+    return page(lang, langs, "community.html", T("page_title", "Your community") + " - W4VE docs",
+                "\n".join(body), "community")
+
+
+def render_guide(lang, langs, path, title, body, slug, pg, fallback):
+    """One page of a guide, with the way to the previous and next pages at the
+    bottom: a guide is read in order, and the end of a page is where you
+    decide to keep going."""
+    name = GUIDE_NAMES.get(slug, {}).get(lang.code, slug)
+    parts = [f'<p class="eyebrow">{esc(lang.t("ui", "guides_label", "Guides"))} / '
+             f'<a href="index.html">{esc(name)}</a></p>']
+    if fallback:
+        parts.append(callout("warn", esc(lang.t("ui", "guide_fallback_title",
+                                                "Not translated yet")),
+                             esc(lang.t("ui", "guide_fallback_body",
+                                        "This page is only in English for now."))))
+    parts.append(body)
+    entries = GUIDE_MENU.get(slug, [])
+    order = [p for p, _ in entries]
+    i = order.index(pg) if pg in order else -1
+    nav = []
+    if i > 0:
+        p, t = entries[i - 1]
+        nav.append(f'<a class="card" href="{p}.html"><span class="card-body">'
+                   f'{esc(lang.t("ui", "previous", "Previous"))}</span>'
+                   f'<span class="card-title">{esc(t.get(lang.code) or t["en"])}</span></a>')
+    if 0 <= i < len(order) - 1:
+        p, t = entries[i + 1]
+        nav.append(f'<a class="card card--next" href="{p}.html"><span class="card-body">'
+                   f'{esc(lang.t("ui", "next", "Next"))}</span>'
+                   f'<span class="card-title">{esc(t.get(lang.code) or t["en"])}</span></a>')
+    if nav:
+        parts.append('<nav class="cards pagenav">' + "".join(nav) + "</nav>")
+    repo = next((g[3] for g in guides.GUIDES if g[0] == slug), "")
+    if slug in guides.PRIVATE:
+        foot = lang.t("ui", "guide_foot_private",
+                      "This guide lives with the code, in its "
+                      "<code>docs/guide</code> folder.")
+    else:
+        foot = lang.t("ui", "guide_foot",
+                      'This guide lives with the code, in <a href="{repo}/tree/main/docs/guide">'
+                      "<code>docs/guide</code></a>. If something here is wrong, the fix "
+                      "belongs there.").format(repo=repo)
+    return page(lang, langs, path, f"{title} - {name} - W4VE docs", "\n".join(parts),
+                active_guide=(slug, pg), foot=foot)
+
+
+def guide_cards(lang, T):
+    """The guides, on the home page, as the first thing after the commands:
+    somebody who just read three commands wants to know what comes next."""
+    if not GUIDE_MENU:
+        return []
+    blurbs = {"w4ve": T("guide_w4ve", "Your first server step by step, how it "
+                                      "all works, and the everyday commands."),
+              "wavechat": T("guide_wavechat", "Emotes, pictures, private messages "
+                                              "and music in the Minecraft chat, "
+                                              "explained without code.")}
+    cards = "".join(
+        f'<a class="card" href="guide/{slug}/index.html">'
+        f'<span class="card-title">{esc(GUIDE_NAMES.get(slug, {}).get(lang.code, slug))}</span>'
+        f'<span class="card-body">{esc(blurbs.get(slug, ""))}</span></a>'
+        for slug in GUIDE_MENU)
+    return [f'<h2>{esc(T("guides_title", "Guides"))}</h2>',
+            "<p>" + esc(T("guides_body", "Written for people who have never run a "
+                                         "server: what each thing is for, with "
+                                         "examples, before how to use it.")) + "</p>",
+            f'<div class="cards">{cards}</div>']
+
+
 def render_home(lang, langs, index):
     reg = index["registry"]
     pieces = index["pieces"]
@@ -651,6 +850,7 @@ def render_home(lang, langs, index):
                       "w4ve help lists the rest. Every question can also be "
                       "answered with a flag, for scripts.")) + "</p>",
 
+        *guide_cards(lang, T),
         f'<h2>{esc(T("catalog_title", "What is in the catalog"))}</h2>',
         "<p>" + esc(T("catalog_body",
                       "{n} pieces: {mods} Fabric mods, {plugins} MCDReforged "
@@ -752,6 +952,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cli", help="path to w4ve.py (default: the latest release)")
     ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--guide", action="append", default=[], metavar="SLUG=PATH",
+                    help="where a guide's .md files are (default: the sibling "
+                         "checkouts, ../w4ve/docs/guide and ../wavemotes/docs/guide)")
     ap.add_argument("--serve", action="store_true",
                     help="serve the result on http://localhost:8080")
     args = ap.parse_args()
@@ -769,6 +972,34 @@ def main():
 
     build_nav(pieces)
     langs = load_langs()
+    # The community guide waits for something people can install.
+    community = bool((pieces.get("wavechat-server") or {}).get("latest"))
+    if community and not any(s[0] == "community" for s in SECTIONS):
+        SECTIONS.insert(1, ("community", "community.html", "community", "Your community"))
+
+    sources = {"w4ve": HERE.parent / "w4ve" / "docs" / "guide",
+               "wavechat": next((HERE.parent / d / "docs" / "guide"
+                                 for d in ("wavemotes", "WaveMotes", "WaveChat")
+                                 if (HERE.parent / d / "docs" / "guide").exists()),
+                                HERE.parent / "wavemotes" / "docs" / "guide")}
+    for spec in args.guide:
+        slug, _, where = spec.partition("=")
+        sources[slug] = Path(where)
+
+    def set_menu(menu, names):
+        GUIDE_MENU.clear(); GUIDE_MENU.update(menu)
+        GUIDE_NAMES.clear(); GUIDE_NAMES.update(names)
+
+    def write_guide(lang, path, title, body, slug, pg, fallback):
+        root = out / lang.prefix if lang.prefix else out
+        (root / path).parent.mkdir(parents=True, exist_ok=True)
+        (root / path).write_text(render_guide(lang, langs, path, title, body,
+                                              slug, pg, fallback))
+
+    def up_for(lang, path):
+        return "../" * (path.count("/") + (0 if lang.code == "en" else 1))
+
+    guides.build(out, langs, sources, write_guide, up_for, set_menu)
 
     cli = Path(args.cli) if args.cli else None
     if cli is None:
@@ -789,6 +1020,8 @@ def main():
         (root / "pieces").mkdir(parents=True, exist_ok=True)
         (root / "index.html").write_text(render_home(lang, langs, index))
         (root / "profiles.html").write_text(render_profiles(lang, langs, index))
+        if community:
+            (root / "community.html").write_text(render_community(lang, langs))
         if helps:
             (root / "commands.html").write_text(
                 render_commands(lang, langs, helps, commands))

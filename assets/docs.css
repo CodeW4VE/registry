@@ -492,3 +492,19 @@ td code { white-space: nowrap; }
 .foot a:hover { color: var(--accent); }
 
 img, svg { max-width: 100%; height: auto; }
+
+/* ------------------------------------------------------------------ guides */
+/* Markdown from the repos: lists, pictures and wide tables need what the
+   generated pages never did. */
+.prose > ul, .prose > ol, .prose > h4 { max-width: var(--reading); }
+.prose ul, .prose ol { padding-left: 1.3rem; margin: 0 0 1.1rem; }
+.prose li { margin: 0.3rem 0; }
+.prose li > pre { margin: 0.6rem 0; }
+.prose h4 { font-size: 17px; font-weight: 600; margin: 1.8rem 0 0.5rem; }
+.prose figure { margin: 1.6rem 0; }
+.prose figure img { display: block; border-radius: 12px; }
+.prose .tablewrap { overflow-x: auto; margin: 0 0 1.4rem; }
+.prose .callout p:last-child { margin-bottom: 0; }
+.pagenav { margin-top: 3.5rem; }
+.pagenav .card-body { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.pagenav .card--next { text-align: right; grid-column: -2; }
