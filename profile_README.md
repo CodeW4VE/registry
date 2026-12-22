@@ -6,9 +6,9 @@ Mods, plugins and tools for technical Minecraft servers. They add to the game wi
 
 | [WaveMatica](https://github.com/CodeW4VE/WaveMatica) | [Beaconator](https://github.com/CodeW4VE/Beaconator) |
 | --- | --- |
-| [![WaveMatica](https://raw.githubusercontent.com/CodeW4VE/WaveMatica/wavematica-1.21/docs/img/wavematica-hud.jpg)](https://github.com/CodeW4VE/WaveMatica) | [![Beaconator](https://raw.githubusercontent.com/CodeW4VE/Beaconator/main/docs/img/01-beams.jpg)](https://github.com/CodeW4VE/Beaconator) |
+| [![WaveMatica](https://raw.githubusercontent.com/CodeW4VE/WaveMatica/wavematica-1.21/docs/img/wavematica-materials.jpg)](https://github.com/CodeW4VE/WaveMatica) | [![Beaconator](https://raw.githubusercontent.com/CodeW4VE/Beaconator/main/docs/img/01-beams.jpg)](https://github.com/CodeW4VE/Beaconator) |
 | [BotInventory](https://github.com/CodeW4VE/BotInventory-Carpet) | [MinimapSync](https://github.com/CodeW4VE/minimap-sync) |
-| [![BotInventory](https://raw.githubusercontent.com/CodeW4VE/BotInventory-Carpet/main/docs/img/bot.jpg)](https://github.com/CodeW4VE/BotInventory-Carpet) | [![MinimapSync](https://raw.githubusercontent.com/CodeW4VE/minimap-sync/1.21/docs/img/minimapsync.jpg)](https://github.com/CodeW4VE/minimap-sync) |
+| [![BotInventory](https://raw.githubusercontent.com/CodeW4VE/BotInventory-Carpet/main/docs/img/botinventory.gif)](https://github.com/CodeW4VE/BotInventory-Carpet) | [![MinimapSync](https://raw.githubusercontent.com/CodeW4VE/minimap-sync/1.21/docs/img/minimapsync.gif)](https://github.com/CodeW4VE/minimap-sync) |
 
 ## w4ve
 

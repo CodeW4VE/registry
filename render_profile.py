@@ -30,11 +30,11 @@ PRIVATE_REPOS = {"CodeW4VE/WaveMotes"}
 
 # Projects with a picture at the top of the page: (piece id, picture).
 FEATURED = [
-    ("wavemotes", f"{RAW}/WaveChat/main/docs/chat.jpg"),
-    ("wavematica", f"{RAW}/WaveMatica/wavematica-1.21/docs/img/wavematica-hud.jpg"),
+    ("wavemotes", f"{RAW}/WaveChat/main/docs/chat.gif"),
+    ("wavematica", f"{RAW}/WaveMatica/wavematica-1.21/docs/img/wavematica-materials.jpg"),
     ("beaconator", f"{RAW}/Beaconator/main/docs/img/01-beams.jpg"),
-    ("botinventory-carpet", f"{RAW}/BotInventory-Carpet/main/docs/img/bot.jpg"),
-    ("minimap-sync", f"{RAW}/minimap-sync/1.21/docs/img/minimapsync.jpg"),
+    ("botinventory-carpet", f"{RAW}/BotInventory-Carpet/main/docs/img/botinventory.gif"),
+    ("minimap-sync", f"{RAW}/minimap-sync/1.21/docs/img/minimapsync.gif"),
 ]
 
 # Public projects that are not catalog pieces yet.
