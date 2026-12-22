@@ -290,7 +290,7 @@ tags = ["mcdreforged", "backup", "admin"]
 
 [pieces.statshelper]
 name = "StatsHelper"
-summary = "Minecraft statistics helper for MCDR, with the MineWave-side fixes."
+summary = "Query and rank Minecraft statistics from chat. This fork counts renamed players once."
 blurb = "Minecraft statistics for MCDR, with a UUID and rename de-duplication fix on top of upstream."
 type = "mcdr-plugin"
 side = "server"
@@ -389,7 +389,7 @@ tags = ["discord", "kanban", "self-hosted", "project-management"]
 
 [pieces.schem-converter]
 name = "Schem Converter"
-summary = "Discord bot that converts .litematic files between NBT versions 4, 5, 6 and 7."
+summary = "Discord bot that converts .litematic files between Minecraft versions, from 1.12.2 to 1.21.8."
 blurb = "Converts `.litematic` files between NBT versions 4, 5, 6 and 7, so old schematics open in newer Litematica and the other way round."
 type = "discord-bot"
 side = "standalone"

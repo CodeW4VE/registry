@@ -22,104 +22,132 @@ OUTPUT = HERE / "profile_README.md"
 DISCORD = "https://discord.gg/keyy8As"
 LIVE_MAP = "https://mapmine.w4ve.xyz/"
 
+RAW = "https://raw.githubusercontent.com/CodeW4VE"
+
+# Repositories that are still private. Their piece links to Modrinth, because
+# the GitHub link is a 404 for everyone else.
+PRIVATE_REPOS = {"CodeW4VE/WaveMotes"}
+
+# Projects with a picture at the top of the page: (piece id, picture).
+FEATURED = [
+    ("wavemotes", f"{RAW}/WaveChat/main/docs/chat.jpg"),
+    ("wavematica", f"{RAW}/WaveMatica/wavematica-1.21/docs/img/wavematica-hud.jpg"),
+    ("beaconator", f"{RAW}/Beaconator/main/docs/img/01-beams.jpg"),
+    ("botinventory-carpet", f"{RAW}/BotInventory-Carpet/main/docs/img/bot.jpg"),
+    ("minimap-sync", f"{RAW}/minimap-sync/1.21/docs/img/minimapsync.jpg"),
+]
+
+# Public projects that are not catalog pieces yet.
+EXTRA = [{
+    "id": "wavematica", "name": "WaveMatica", "type": "fabric-mod", "side": "both",
+    "origin": "fork", "upstream": "sakura-ryoko/syncmatica", "status": "stable",
+    "repo": "CodeW4VE/WaveMatica", "latest": "1.4.1",
+    "summary": "Shared Litematica placements with material lists, item checks and Easy Place for water.",
+}]
+
 # Order and headings of the front page. Each section is (title, blurb, filter).
 SECTIONS = [
-    ("Start here", "One command installs any of the rest.",
-     lambda p: p["type"] in ("tool", "runtime")),
-    ("Server mods", "Drop the jar in `mods/`. Players install nothing.",
-     lambda p: p["type"] == "fabric-mod" and p["side"] in ("server", "both")),
-    ("Client mods", "For your own instance.",
+    ("Server mods", "Players install nothing.",
+     lambda p: p["type"] == "fabric-mod" and p["side"] == "server"),
+    ("Client mods", "",
      lambda p: p["type"] == "fabric-mod" and p["side"] == "client"),
-    ("MCDReforged plugins", "Hot-reloadable, no restart.",
-     lambda p: p["type"] == "mcdr-plugin"),
-    ("Bots and services", "Things that run next to the server.",
+    ("Client and server mods", "",
+     lambda p: p["type"] == "fabric-mod" and p["side"] == "both"),
+    ("Server plugins", "For MCDReforged and W4VE.",
+     lambda p: p["type"] in ("mcdr-plugin", "w4ve-package")),
+    ("Bots and services", "",
      lambda p: p["type"] in ("discord-bot", "service")),
 ]
 
 
 def is_ours(piece):
-    # Private repos are skipped: linking them from the front page is a 404
-    # for everyone who is not you.
     return (piece.get("origin") in ("w4ve", "fork")
             and piece.get("status") in ("stable", "beta")
             and not piece.get("private"))
 
 
+def link(piece):
+    repo = piece.get("repo")
+    if repo and repo not in PRIVATE_REPOS:
+        return f"https://github.com/{repo}"
+    if piece.get("modrinth"):
+        return f"https://modrinth.com/mod/{piece['modrinth']}"
+    return ""
+
+
 def row(piece):
-    name = piece["name"]
-    url = f"https://github.com/{piece['repo']}" if piece.get("repo") else ""
-    label = f"**[{name}]({url})**" if url else f"**{name}**"
+    url = link(piece)
+    label = f"[{piece['name']}]({url})" if url else piece["name"]
+    text = piece["summary"]
     if piece.get("origin") == "fork":
         upstream = piece["upstream"]
-        label += f"<br><sub>fork of [{upstream}](https://github.com/{upstream})</sub>"
-    text = piece.get("blurb") or piece["summary"]
-    version = piece.get("latest") or ""
-    return f"| {label} | {text} | {'`' + version + '`' if version else ''} |"
+        text += f" Fork of [{upstream}](https://github.com/{upstream})."
+    return f"| {label} | {text} | {(piece.get('latest') or '').split('+')[0]} |"
+
+
+def featured(pieces):
+    cells = []
+    for pid, picture in FEATURED:
+        p = pieces.get(pid)
+        # A picture in a private repository would show broken.
+        if not p or not is_ours(p) or p.get("repo") in PRIVATE_REPOS:
+            continue
+        cells.append((p["name"], link(p), picture))
+    cells = cells[:len(cells) - len(cells) % 2]
+    out = []
+    for i in range(0, len(cells), 2):
+        pair = cells[i:i + 2]
+        if i == 0:
+            out += ["| " + " | ".join(f"[{n}]({u})" for n, u, _ in pair) + " |", "| --- | --- |"]
+        else:
+            out.append("| " + " | ".join(f"[{n}]({u})" for n, u, _ in pair) + " |")
+        out.append("| " + " | ".join(f"[![{n}]({pic})]({u})" for n, u, pic in pair) + " |")
+    return out
 
 
 def render(index):
-    reg = index["registry"]
-    pieces = index["pieces"]
+    pieces = dict(index["pieces"])
+    for extra in EXTRA:
+        pieces.setdefault(extra["id"], extra)
     out = [
-        "<div align=\"center\">",
+        "# CodeW4VE",
         "",
-        f"# {reg['name']}",
+        "Mods, plugins and tools for technical Minecraft servers. They add to the game "
+        "without changing vanilla mechanics.",
         "",
-        f"### *{reg['tagline']}*",
-        "",
-        f"{reg['description']}",
-        "",
-        f"[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)]({DISCORD})",
-        f"[![Live Map](https://img.shields.io/badge/MineWave-live%20map-brightgreen?logo=minecraft&logoColor=white)]({LIVE_MAP})",
-        "",
-        "</div>",
-        "",
-        "---",
+        f"[Documentation](https://docs.w4ve.xyz/) · [Catalog](https://docs.w4ve.xyz/pieces/) · "
+        f"[Discord]({DISCORD}) · [MineWave live map]({LIVE_MAP})",
         "",
     ]
-
-    listed = set()
+    out += featured(pieces)
+    out += [
+        "",
+        "## w4ve",
+        "",
+        "[w4ve](https://github.com/CodeW4VE/w4ve) installs, runs and maintains a Fabric server "
+        "from the command line. It can install every project listed here that is in the "
+        "[catalog](https://github.com/CodeW4VE/registry).",
+        "",
+        "```sh",
+        "curl -fsSL https://github.com/CodeW4VE/w4ve/releases/latest/download/get.sh | sh",
+        "```",
+        "",
+    ]
     for title, note, keep in SECTIONS:
         rows = [p for p in pieces.values() if is_ours(p) and keep(p)]
         rows.sort(key=lambda p: p["name"].lower())
         if not rows:
             continue
-        listed.update(p["id"] for p in rows)
-        out += [f"## {title}", "", f"*{note}*", "",
-                "| Project | What it is | Latest |", "| --- | --- | --- |"]
+        out += [f"## {title}", ""]
+        if note:
+            out += [note, ""]
+        out += ["| Project | Description | Version |", "| --- | --- | --- |"]
         out += [row(p) for p in rows]
         out.append("")
-
-    planned = [p for p in pieces.values()
-               if p.get("origin") == "w4ve" and p.get("status") == "planned"]
-    if planned:
-        out += ["## In the works", "",
-                "Not released yet. Listed so you know where this is going.", ""]
-        out += [f"- **{p['name']}** {chr(8212).join([])}- {p['summary']}"
-                for p in sorted(planned, key=lambda p: p["name"].lower())]
-        out.append("")
-
-    profiles = index.get("profiles", {})
-    if profiles:
-        out += ["## Profiles", "",
-                "Curated sets, so you do not have to pick fifteen mods one by "
-                "one. `w4ve install --profile <name>` and you are done.",
-                ""]
-        for key, prof in profiles.items():
-            count = len(prof.get("pieces", []))
-            out.append(f"- **{prof['name']}** (`{key}`, {count} pieces) - "
-                       f"{prof['description']}")
-        out.append("")
-
     out += [
-        "---",
+        "## Support",
         "",
-        "Built for and running on **MineWave**, our private whitelisted server. ",
-        f"Peek at the world on the [live map]({LIVE_MAP}), or come hang out in the "
-        f"[Discord]({DISCORD}).",
-        "",
-        "<sub>One person maintains all of this. Issues get answered when they get "
-        "answered.</sub>",
+        f"Report bugs in the issues of each repository. For questions, use the [Discord]({DISCORD}).",
         "",
     ]
     return "\n".join(out)
