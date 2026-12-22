@@ -131,10 +131,11 @@ repo = "CodeW4VE/MankeList"
 modrinth = "mankelist"
 tags = ["material-list", "building", "litematica", "hud"]
 
+# The id stays `wavemotes`: it is the Modrinth slug and what people already installed.
 [pieces.wavemotes]
-name = "WaveMotes"
-summary = "Type :emote: in chat and pick it from a popup. Built-in emote pack rendered client-side, no resource pack needed, plus optional Discord emojis."
-blurb = "Type `:emote:` in chat, pick from a `/`-style popup. Emotes baked into the jar and rendered client-side, plus optional Discord emojis."
+name = "WaveChat"
+summary = "The chat your server deserves: pictures, emotes, replies, private messages and music, next to the chat you already have."
+blurb = "Pictures and GIFs in chat, `:emotes:`, replies, reactions, private messages and music with friends. Used to be called WaveMotes."
 type = "fabric-mod"
 side = "client"
 origin = "w4ve"
@@ -142,7 +143,7 @@ status = "stable"
 install_dir = "mods"
 requires = ["fabric-api"]
 mc = ">=1.21 <1.22"
-repo = "CodeW4VE/WaveMotes"
+repo = "CodeW4VE/WaveChat"
 modrinth = "wavemotes"
 tags = ["chat", "emotes", "emoji", "client-side"]
 
@@ -335,10 +336,7 @@ blurb = "The server side, in one command: images in chat, sending screenshots fr
 type = "w4ve-package"
 side = "server"
 origin = "w4ve"
-# `unreleased` until the repository is public and a release carries the `.w4ve`.
-# It is written, packaged and tested, but the catalog is read by a program: a
-# `stable` piece whose repository answers 404 is the catalog lying to it.
-status = "unreleased"
+status = "stable"
 requires = []
 repo = "CodeW4VE/WaveChat-Server"
 tags = ["chat", "discord", "emotes", "images"]

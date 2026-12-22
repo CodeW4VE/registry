@@ -24,13 +24,13 @@ GUIDES = [
     ("w4ve", "W4VE", "W4VE", "https://github.com/CodeW4VE/w4ve",
      ["index", "first-server", "how-it-works", "everyday", "from-mcdr",
       "reference", "troubleshooting", "fixes"]),
-    ("wavechat", "WaveChat", "WaveChat", "https://github.com/CodeW4VE/WaveMotes",
+    ("wavechat", "WaveChat", "WaveChat", "https://github.com/CodeW4VE/WaveChat",
      ["index", "how-it-works", "under-the-hood", "playing", "run-your-own", "troubleshooting"]),
 ]
 
 # Guides whose repository is private: the site never links into them, because
 # a link that answers 404 to everybody but us is worse than no link.
-PRIVATE = {"wavechat"}
+PRIVATE = set()
 
 # Which catalog pieces a guide explains, so their pages can point at it.
 GUIDE_FOR_PIECE = {"wavemotes": "wavechat", "wavechat-server": "wavechat",
