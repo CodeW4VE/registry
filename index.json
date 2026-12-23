@@ -290,7 +290,8 @@
           "published": "2026-12-12T02:54:38.266671Z",
           "prerelease": false,
           "minecraft": [
-            "26.4"
+            "26.4",
+            "26.4.1"
           ],
           "loaders": [
             "fabric"
@@ -3362,6 +3363,31 @@
       },
       "releases": [
         {
+          "version": "0.170.1+26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-22T14:27:32.620610Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "fabric-api-0.170.1+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/PBs6hru1/fabric-api-0.170.1%2B26.4.1.jar",
+              "size": 1846734,
+              "hashes": {
+                "sha1": "d78a69488620b6a8b3cd890c750adc2ebd03b312",
+                "sha512": "376b56e67cd1fba6d07580b5fe905e7a8ae9b624aa19ea5014cee05e077c72153f50a03b6c23dc8f3f28069c86418260149201a787eb21a7aed4c07852d0f5f4"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "0.170.0+26.4.1",
           "source": "modrinth",
           "published": "2026-12-18T10:57:32.702029Z",
@@ -3405,31 +3431,6 @@
               "hashes": {
                 "sha1": "da692dc95948b14896fa9b1dc1e16b6dcfeff7c9",
                 "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.169.5+26.4.1",
-          "source": "modrinth",
-          "published": "2026-12-17T13:02:49.703327Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4",
-            "26.4.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "fabric-api-0.169.5+26.4.1.jar",
-              "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tqkeSlzt/fabric-api-0.169.5%2B26.4.1.jar",
-              "size": 1840049,
-              "hashes": {
-                "sha1": "593ef52db83c79b428c8a14de4cfa5af4eb0f8d8",
-                "sha512": "18d5126a2fa03c64a53cb04f37f30e860a5aab08f90ab6bcae4ed15f3cf93458053cf95f7ea2ee9ea1e43395eff07c14c5b26e45fd353ae151a8e8d608ad5527"
               },
               "primary": true
             }
@@ -3652,7 +3653,7 @@
           ]
         }
       ],
-      "latest": "0.170.0+26.4.1"
+      "latest": "0.170.1+26.4.1"
     },
     "fabric-language-kotlin": {
       "name": "Fabric Language Kotlin",
