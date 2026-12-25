@@ -11386,7 +11386,7 @@
       "type": "w4ve-package",
       "side": "server",
       "origin": "w4ve",
-      "status": "unreleased",
+      "status": "stable",
       "requires": [],
       "repo": "CodeW4VE/WaveChat-Server",
       "tags": [
@@ -11397,13 +11397,28 @@
       ],
       "id": "wavechat-server",
       "conflicts": [],
-      "releases": [],
-      "latest": null
+      "releases": [
+        {
+          "version": "1.1.0",
+          "tag": "v1.1.0",
+          "source": "github",
+          "published": "2026-12-25T01:39:38Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavechat-server-1.1.0.w4ve",
+              "url": "https://github.com/CodeW4VE/WaveChat-Server/releases/download/v1.1.0/wavechat-server-1.1.0.w4ve",
+              "size": 15195273
+            }
+          ]
+        }
+      ],
+      "latest": "1.1.0"
     },
     "wavemotes": {
-      "name": "WaveMotes",
-      "summary": "Type :emote: in chat and pick it from a popup. Built-in emote pack rendered client-side, no resource pack needed, plus optional Discord emojis.",
-      "blurb": "Type `:emote:` in chat, pick from a `/`-style popup. Emotes baked into the jar and rendered client-side, plus optional Discord emojis.",
+      "name": "WaveChat",
+      "summary": "The chat your server deserves: pictures, emotes, replies, private messages and music, next to the chat you already have.",
+      "blurb": "Pictures and GIFs in chat, `:emotes:`, replies, reactions, private messages and music with friends. Used to be called WaveMotes.",
       "type": "fabric-mod",
       "side": "client",
       "origin": "w4ve",
@@ -11413,7 +11428,7 @@
         "fabric-api"
       ],
       "mc": ">=1.21 <1.22",
-      "repo": "CodeW4VE/WaveMotes",
+      "repo": "CodeW4VE/WaveChat",
       "modrinth": "wavemotes",
       "tags": [
         "chat",
@@ -11430,6 +11445,62 @@
         "server_side": "unsupported"
       },
       "releases": [
+        {
+          "version": "5.1.0",
+          "tag": "v5.1.0",
+          "source": "github",
+          "published": "2026-12-25T01:39:35Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavechat-5.1.0+1.21.10.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.0/wavechat-5.1.0%2B1.21.10.jar",
+              "size": 2835308,
+              "minecraft": [
+                "1.21.10"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.0+1.21.11.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.0/wavechat-5.1.0%2B1.21.11.jar",
+              "size": 2843838,
+              "minecraft": [
+                "1.21.11"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.0+1.21.4.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.0/wavechat-5.1.0%2B1.21.4.jar",
+              "size": 2828972,
+              "minecraft": [
+                "1.21.4"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.0+1.21.6.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.0/wavechat-5.1.0%2B1.21.6.jar",
+              "size": 2829221,
+              "minecraft": [
+                "1.21.6"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.0+1.21.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.0/wavechat-5.1.0%2B1.21.jar",
+              "size": 2828421,
+              "minecraft": [
+                "1.21"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21",
+            "1.21.10",
+            "1.21.11",
+            "1.21.4",
+            "1.21.6"
+          ]
+        },
         {
           "version": "2.0.1",
           "source": "modrinth",
@@ -11456,7 +11527,7 @@
           ]
         }
       ],
-      "latest": "2.0.1"
+      "latest": "5.1.0"
     },
     "where-is": {
       "name": "WhereIs",
