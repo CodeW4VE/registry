@@ -3145,6 +3145,31 @@
       },
       "releases": [
         {
+          "version": "2.7.1+26.4",
+          "source": "modrinth",
+          "published": "2026-12-27T12:48:52.516824Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4",
+            "26.4.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "EssentialAddons-2.7.1+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/3WQaouc1/versions/pnww6djK/EssentialAddons-2.7.1%2B26.4.jar",
+              "size": 1357253,
+              "hashes": {
+                "sha1": "792119524b9545bee89e8885c4dc16cfae935ee8",
+                "sha512": "0e7fcc0ad97d1ae6e84e94bccbe16822eca4410fac1a58c97844afc90e30d094babcb945c1556ac8d586c2f3e1ba4085316f351bce19014dd3e4be715e31887e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "2.7.0+26.4",
           "source": "modrinth",
           "published": "2026-12-12T17:46:40.834706Z",
@@ -3188,30 +3213,6 @@
               "hashes": {
                 "sha1": "e4b91ea3e744809d4e84fcfd6f124c8174b1c80d",
                 "sha512": "89499079d82e44761a8a579ee14f796205ca4e7f45fb6b05d9e72102f3d0f5f21f047e281e248c80a359e6cee23cf184ef927b678e7acaacfd461bf42522c9a7"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "2.6.1+26.3",
-          "source": "modrinth",
-          "published": "2026-09-15T22:18:39.218873Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "EssentialAddons-2.6.1+26.3.jar",
-              "url": "https://cdn.modrinth.com/data/3WQaouc1/versions/z85W57NI/EssentialAddons-2.6.1%2B26.3.jar",
-              "size": 1366344,
-              "hashes": {
-                "sha1": "298384857dc02fa662c2cd18dd0ea3cc4b537002",
-                "sha512": "4ed8a6e019274c74b01dc7974dd9630426b202933f5810e96c4389131519412979eba0c45c2624c5d9e2eaa2bd656d9c2b289ea0fce980f9009b584102039433"
               },
               "primary": true
             }
@@ -3340,7 +3341,7 @@
           ]
         }
       ],
-      "latest": "2.7.0+26.4"
+      "latest": "2.7.1+26.4"
     },
     "fabric-api": {
       "name": "Fabric API",
@@ -8349,6 +8350,31 @@
       },
       "releases": [
         {
+          "version": "3.7.1+26.4",
+          "source": "modrinth",
+          "published": "2026-12-27T12:45:19.606753Z",
+          "prerelease": true,
+          "minecraft": [
+            "26.4",
+            "26.4.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ServerReplay-3.7.1+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/qCvSZ8ra/versions/Lxcc2JsT/ServerReplay-3.7.1%2B26.4.jar",
+              "size": 10358199,
+              "hashes": {
+                "sha1": "de730a70d2a013b0d93d19eb49ff655af8ab51ea",
+                "sha512": "f75b0dd29918f38703df73e5df5b65e13d8b892a99073deb1cbea6dd618f665f166bad34ba6b4b672b5732d76f2e7b8844efc04a469124d7e3997e9d262223f8"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "3.7.0+26.4",
           "source": "modrinth",
           "published": "2026-12-14T13:37:52.869Z",
@@ -8392,30 +8418,6 @@
               "hashes": {
                 "sha1": "a1f6d811a96071662fcb6f062c4b3f6eab821c9d",
                 "sha512": "17e2e88d1277d41fe6b447c23063eee73d939b14879c38a12a444fbce6c4180405660ab18b25d1558c0490cda03de9fdd5a141d459b7df851ffde0f228f113bb"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "3.6.0-beta.5+26.3",
-          "source": "modrinth",
-          "published": "2026-10-10T21:29:13.372374Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "ServerReplay-3.6.0-beta.5+26.3.jar",
-              "url": "https://cdn.modrinth.com/data/qCvSZ8ra/versions/rCmC09FF/ServerReplay-3.6.0-beta.5%2B26.3.jar",
-              "size": 10299035,
-              "hashes": {
-                "sha1": "385e820b5980c485cab4560587092142ae824cc5",
-                "sha512": "fe857584ff5795dd088b7acae8e8c934e85695df53a095dc8029be18f87b1fec005b5bdd532c2ae20b0be51b9cba2d06bf2e5b14abe58a364d5b7118bfdd8c98"
               },
               "primary": true
             }
