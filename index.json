@@ -5184,9 +5184,9 @@
       },
       "releases": [
         {
-          "version": "0.30.2",
+          "version": "0.30.3",
           "source": "modrinth",
-          "published": "2026-12-19T20:09:52.987729Z",
+          "published": "2026-12-27T18:33:10.772799Z",
           "prerelease": false,
           "minecraft": [
             "26.4.1",
@@ -5197,61 +5197,60 @@
           ],
           "files": [
             {
-              "name": "litematica-fabric-26.4.1-0.30.2.jar",
-              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/DjCTpnTQ/litematica-fabric-26.4.1-0.30.2.jar",
-              "size": 2043216,
+              "name": "litematica-fabric-26.4.1-0.30.3.jar",
+              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/grGye6UL/litematica-fabric-26.4.1-0.30.3.jar",
+              "size": 2085418,
               "hashes": {
-                "sha1": "9b1c730d592c3954a02c2b44bfbfdb9dbbeaac37",
-                "sha512": "4a738bf8e59c8663ff98f24447506263bb10f259da98515dd9abc7c28f33db6648127929e884a9f7ca51eefd349d388b7976feded01a78b8e1a44453c627058f"
+                "sha1": "691ff5bdf22b15f96f487b057717a28c902f7865",
+                "sha512": "4190c15a45722ecc7236a443377233606513133843ebffff769d1f8b8a7bb5162d12af351281320567bbcffdc487666b4a9c9916fd29467ef6c67c50d2a74a4d"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "0.30.1",
+          "version": "0.29.3",
           "source": "modrinth",
-          "published": "2026-12-18T00:57:14.209287Z",
+          "published": "2026-12-27T18:32:21.939481Z",
           "prerelease": false,
           "minecraft": [
-            "26.4.1",
-            "26.4"
+            "26.3"
           ],
           "loaders": [
             "fabric"
           ],
           "files": [
             {
-              "name": "litematica-fabric-26.4.1-0.30.1.jar",
-              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/nOuWQ8NE/litematica-fabric-26.4.1-0.30.1.jar",
-              "size": 2046074,
+              "name": "litematica-fabric-26.3-0.29.3.jar",
+              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/1x4fInAx/litematica-fabric-26.3-0.29.3.jar",
+              "size": 2005435,
               "hashes": {
-                "sha1": "f9a578e329fe8b6d54aeabb8be840b86394d89dd",
-                "sha512": "f3b06041794486193f306b1054d3ae2ee71f323a10164e8f910b5d03de3d2630ce14862199229ee0c18947b48c4ac6695027dd2cc000da7860c3b2d9cf114235"
+                "sha1": "8b00ddd612084fda523a4db11e2da0579f51f3ff",
+                "sha512": "301955e10e3abbe68cb730986d839feaa3e038b58ab7e07786de0b7d9dc0b29fcea78c22973c14af000f2d9b3643eb16c7e20a2ca639ebe36bd4c17b0274fb9e"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "0.30.0",
+          "version": "0.28.10",
           "source": "modrinth",
-          "published": "2026-12-09T23:15:18.962966Z",
+          "published": "2026-12-27T18:31:50.408245Z",
           "prerelease": false,
           "minecraft": [
-            "26.4"
+            "26.2"
           ],
           "loaders": [
             "fabric"
           ],
           "files": [
             {
-              "name": "litematica-fabric-26.4-0.30.0.jar",
-              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/HY9kZb7x/litematica-fabric-26.4-0.30.0.jar",
-              "size": 2027713,
+              "name": "litematica-fabric-26.2-0.28.10.jar",
+              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/QI9vZmCq/litematica-fabric-26.2-0.28.10.jar",
+              "size": 1995793,
               "hashes": {
-                "sha1": "107fc81b37bee02d3a0cf1d5d9c28f1402735ca0",
-                "sha512": "67248457eacde4f0909a5950ed304dfa23aee6055542f3e433741be8bcb260bde0944c4062c4d658092622229ee4b1ae9cbc5637a95bc3c8874b0ffa1bff750b"
+                "sha1": "f47b798b52e46131258f1aa7accd478031b57736",
+                "sha512": "aa72014144e9ec0be16e26dcd9241a3f5fd832031451761e75c684dbe02eb214eb6a1ac0008637ef8871d3226facf7de81f19ac2cd4e198402246d7815cfab89"
               },
               "primary": true
             }
@@ -5300,30 +5299,6 @@
               "hashes": {
                 "sha1": "736eda2b7a9f08ef2a104f6a79bce2c2715ecf28",
                 "sha512": "d1c80538f3311b585c9311e59f14fd7fd3eb82288fe5afb399b2139cb35b42d24db7203379f2f61b50a610736335a86dbd395ca1795b001622e6b24dc6fe2a67"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.28.7",
-          "source": "modrinth",
-          "published": "2026-09-04T18:39:35.204363Z",
-          "prerelease": true,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "litematica-fabric-26.2-0.28.7.jar",
-              "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/3CYObkmA/litematica-fabric-26.2-0.28.7.jar",
-              "size": 1929551,
-              "hashes": {
-                "sha1": "e604b8506d9a23b4cc12a4df6fb38cb1d5e511b3",
-                "sha512": "dafe57c511a86fc127272bec9431a24bb158c544acdb26148b3ffc55c3b867e4eeec21ecd20be36aa4281a43d01b713c2d1ee6dbb36c37e0cb1bfcdf0688cd03"
               },
               "primary": true
             }
@@ -5405,7 +5380,7 @@
           ]
         }
       ],
-      "latest": "0.30.2"
+      "latest": "0.30.3"
     },
     "litematica-server-paster": {
       "name": "Litematica Server Paster",
@@ -5955,9 +5930,9 @@
       },
       "releases": [
         {
-          "version": "0.31.1",
+          "version": "0.31.2",
           "source": "modrinth",
-          "published": "2026-12-18T00:48:32.263611Z",
+          "published": "2026-12-27T18:10:20.947510Z",
           "prerelease": false,
           "minecraft": [
             "26.4.1",
@@ -5968,45 +5943,21 @@
           ],
           "files": [
             {
-              "name": "malilib-fabric-26.4.1-0.31.1.jar",
-              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/yh6oUbFh/malilib-fabric-26.4.1-0.31.1.jar",
-              "size": 2165072,
+              "name": "malilib-fabric-26.4.1-0.31.2.jar",
+              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/2j9AnLrn/malilib-fabric-26.4.1-0.31.2.jar",
+              "size": 2183651,
               "hashes": {
-                "sha1": "57d38514505334d410bfcb2fcbe5da3f348e481e",
-                "sha512": "34db76420cf13c4fdd1bf5f6e4fbf135af2773f2e0a601364c4a1729e129572b134c1937c8b201eda5688d4420321002118e48434b145100be89f4ac746c04ac"
+                "sha1": "9b7f70efb7361051d6efa1323b54b1655d72740d",
+                "sha512": "94df48c52d254fb27b3b2ac66c001f95ca9bd9c7ff192d4c094607e6a6232c7a757bb45371beddce7f517d4c9d914901d3cc96096f29de8c918c055fd33f8f91"
               },
               "primary": true
             }
           ]
         },
         {
-          "version": "0.31.0",
+          "version": "0.30.4",
           "source": "modrinth",
-          "published": "2026-12-09T22:58:37.054617Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "malilib-fabric-26.4-0.31.0.jar",
-              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/gWgYWYFw/malilib-fabric-26.4-0.31.0.jar",
-              "size": 2150943,
-              "hashes": {
-                "sha1": "3bea6693a5da4bed800123da53915878b7ef9eb9",
-                "sha512": "c820c4c5e34fd23f3d5de9b430af9dc82318fbfa222fef773e588f48fb4f1eb553f6ca8fe963fd21a3529423d60b52d068fa1e56f7308aed335461b88a89f583"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.30.3",
-          "source": "modrinth",
-          "published": "2026-11-30T23:29:50.352704Z",
+          "published": "2026-12-27T18:09:08.482140Z",
           "prerelease": false,
           "minecraft": [
             "26.3"
@@ -6016,12 +5967,36 @@
           ],
           "files": [
             {
-              "name": "malilib-fabric-26.3-0.30.3.jar",
-              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/231JjEDd/malilib-fabric-26.3-0.30.3.jar",
-              "size": 2122947,
+              "name": "malilib-fabric-26.3-0.30.4.jar",
+              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/FYrw9l7s/malilib-fabric-26.3-0.30.4.jar",
+              "size": 2185329,
               "hashes": {
-                "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
-                "sha512": "0def7164b31101df800011c57a2c97a8fd86c757543b60889d68ae26f28718ba61d6050d33977784bba8dd39d5c1294272822652d8baa9cb72a7aa4d80d03702"
+                "sha1": "a78005a409385d9d34b53605908ed87ee15245c9",
+                "sha512": "a99fc5c6640bcc16cc8d69645ad36fe8c09979a338724c6fb3da771f64f6d93a87f7cf37c8f35b8f2f2690bc7cbf2537bfe128b306236d263231b421e56ccf17"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "0.29.8",
+          "source": "modrinth",
+          "published": "2026-12-27T18:08:41.065445Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "malilib-fabric-26.2-0.29.8.jar",
+              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/XjzszAGd/malilib-fabric-26.2-0.29.8.jar",
+              "size": 2138896,
+              "hashes": {
+                "sha1": "5cf572316f91e1f83215c5d25b4fdf481c67e8d4",
+                "sha512": "2460327d2d4372adbb4836d9ea77e3eaebb7fc7288bab5da8d83d226839f7fa4b1a1b860ed1fc17f85ae165594c84cb947d0b4573e17265c0aec0715d32d9e74"
               },
               "primary": true
             }
@@ -6070,30 +6045,6 @@
               "hashes": {
                 "sha1": "8e4959313bec2d413ac898d1a030f1d73d419d5a",
                 "sha512": "0fab398f835d9c4736dac65510f707c77a60be6e6051bfd008225c20a5ff13e146296da258bee551d39fa28102b8854d77fa25b2ecb6b0f89fb3c874bac563db"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "0.29.5",
-          "source": "modrinth",
-          "published": "2026-08-29T19:59:30.985863Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "malilib-fabric-26.2-0.29.5.jar",
-              "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/74gmDXEM/malilib-fabric-26.2-0.29.5.jar",
-              "size": 2032955,
-              "hashes": {
-                "sha1": "a23ce753972a28387d40014e2a3f2d88dd766a43",
-                "sha512": "44d8ded30574f99105173b36d2f4e5af6ed34d0b76f10115f6118e5c94769c33045bacc43262634578a43cd7d8042ba9d30948295b361cd0626e6b15ba4614d5"
               },
               "primary": true
             }
@@ -6175,7 +6126,7 @@
           ]
         }
       ],
-      "latest": "0.31.1"
+      "latest": "0.31.2"
     },
     "manke": {
       "name": "Manke",
