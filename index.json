@@ -9023,6 +9023,515 @@
       },
       "releases": [
         {
+          "version": "1.7.4+26.4",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:34.876139Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+26.4.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/HlU82Z0m/shapeboard-1.7.4%2B26.4.jar",
+              "size": 263164,
+              "hashes": {
+                "sha1": "4c5947a5f3ab5060b3a8ced443a29e038de9bd11",
+                "sha512": "c8f5cc8a12fdd897034479061144ade72c034c7eb60f7b4d159ccfcf30a14e47ae4970cbcc480a2b3b294e428431a1ecaac350a0bf22945047c42a12ae8123ae"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+26.3",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:34.612364Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+26.3.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/FINmaYzv/shapeboard-1.7.4%2B26.3.jar",
+              "size": 263169,
+              "hashes": {
+                "sha1": "46a407042eec2f254ce610a3890e0268480c78bb",
+                "sha512": "bffb066b7eb3404c72ee4a18275aa79ca9491bea05266bd6e2fb7a01d08424acbf2c62006bb9aebe6f2d33244fc822837514e8777641f3251bf4d8278ac2084f"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+26.2",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:34.336438Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+26.2.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/sHN0dGHJ/shapeboard-1.7.4%2B26.2.jar",
+              "size": 263173,
+              "hashes": {
+                "sha1": "eecd23158ddbe380c859cd4c9c330d1eceb826de",
+                "sha512": "b8d20493b3ece9f145593bfddce7e94557ee07f5c7e771e70082adabc2b2556fee19ef129fdd98cca5778ccf621a319cbef11ca4df929c0def0d8fb9fbf51ad2"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+26.1.2",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:34.105354Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.1.2",
+            "26.1",
+            "26.1.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+26.1.2.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/UjgNzsVF/shapeboard-1.7.4%2B26.1.2.jar",
+              "size": 263180,
+              "hashes": {
+                "sha1": "288adbcf4aa9efd3fb8c9bf6118fef040a375b71",
+                "sha512": "f093adec7aaeb6fd8907e1c1b72dce1ff1fce122df68b17a26bd1ef3cecd5266265f992e25b2889bac99c51c346254ad637f1358c503d67b2cbadb4ec96b368f"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.11",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:33.817726Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.11"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/wg1T0BNs/shapeboard-1.7.4%2B1.21.11.jar",
+              "size": 263213,
+              "hashes": {
+                "sha1": "1cf4db368d62a9bfe7e398af0ff341e6f942d139",
+                "sha512": "01f3b84e870bc9f23c65dc876256e1ef08a4444ff748d699a79ee1154646a10a46a7408966eeb36a811a4b01ee983250ec60bdeb425f91c87c0f3fd2b625bdfd"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.10",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:33.538694Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.10"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.10.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/Ehg3vzDl/shapeboard-1.7.4%2B1.21.10.jar",
+              "size": 263596,
+              "hashes": {
+                "sha1": "15f231ec39be0bda8036263c9058be3097ee3ad8",
+                "sha512": "950642f260ce58ddbfbbf10ac8057645a0850b2a0fdfdbedd1a7f8085a53eb897b3d73a9565b55463ade07efac5770a2af27de634136e5651a139ecc2907eadb"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.9",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:33.280363Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.9"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.9.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/UGAKmPDw/shapeboard-1.7.4%2B1.21.9.jar",
+              "size": 263596,
+              "hashes": {
+                "sha1": "0dda9cc560fd254636979976eeee1b7a6e2238ca",
+                "sha512": "3e8efde01f0db58aadb55b3bde6963051424e73b050240a493fe5ed786b7b3d3482e312391dc2a433e8c569b83a4b86a6b3380a9489b0d87a98937658470b395"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.8",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:33.027518Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.8"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.8.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/ZbteqDmb/shapeboard-1.7.4%2B1.21.8.jar",
+              "size": 263596,
+              "hashes": {
+                "sha1": "79fcbcbee46e02b01afea4f0c0ce714d26d5e844",
+                "sha512": "76d21fecce0a5651c99bb556bf8850c4bf1578f40e05e4cda90ae4eb06e1949df712b1eb649ca810da3327f35b629c4cd41d13c338ad2fc0b0b763f21483b9ba"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.7",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:32.750944Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.7"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.7.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/JcAhOmE5/shapeboard-1.7.4%2B1.21.7.jar",
+              "size": 263595,
+              "hashes": {
+                "sha1": "ff50279b8ae73f8770926f34a3433c7049618c40",
+                "sha512": "6eed5700d9667face16ab2c4917d46699b29d58294d849f4d1f30133c2c83f2ef7ac67febc0429ad65ab0d72f64400faddbb92689e935c8de5eb2471e3f0dddc"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.6",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:32.454867Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.6"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.6.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/seJKJ4Eu/shapeboard-1.7.4%2B1.21.6.jar",
+              "size": 263596,
+              "hashes": {
+                "sha1": "d6536ce4539301162e6e7a35c7ea697f13cd5b7e",
+                "sha512": "2a24c044f67d96df15f9a1e72b52ec76ee78da4385aeed9ef26a6a10d5d6bf402bb19f39227d9b6ec03ced5fd16f21f4a95160aad3423bcf3b318b286a09f86d"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.5",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:32.203803Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.5"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.5.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/lqUUm0aW/shapeboard-1.7.4%2B1.21.5.jar",
+              "size": 263590,
+              "hashes": {
+                "sha1": "3181d551242b2e1262a4f6d921a4b252690c7cd5",
+                "sha512": "776ba9563b2b1e139d810d201e108b111932a4ab573b5b989fa6422c350f911840e1d5cda414288284ebee141a4068562c633b130787f5f77f8126f91bde10c9"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.4",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:31.922345Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.4.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/IwloaGSq/shapeboard-1.7.4%2B1.21.4.jar",
+              "size": 263622,
+              "hashes": {
+                "sha1": "ef63e8bfd144ddf151268b00666edd1816c42ee1",
+                "sha512": "36567ea41ceccc58f61c4d05072a29eca2d25d7dda49f2925ad912ce64152562d67cb15f2aad7ba5997a0c05e0eed2b665ae9f8121cfb7eee69673769590cd50"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.3",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:31.709182Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.3.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/6EUSvAYe/shapeboard-1.7.4%2B1.21.3.jar",
+              "size": 263623,
+              "hashes": {
+                "sha1": "2585d80635e27023ff3d656b8ba1c8253ccff035",
+                "sha512": "5fff331a6c4d2a0c04ea2f19287e4e1b9d3b476299d629217a05b12ac0ee431c3904d7a32dc001384a95c60dc621d0d7566afa63f2af7d80d3c39a753aed5d08"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21.2",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:31.393848Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.2.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/V3IMlHEa/shapeboard-1.7.4%2B1.21.2.jar",
+              "size": 263622,
+              "hashes": {
+                "sha1": "60c1c24ec90e6b586d63c586bf372479edde170a",
+                "sha512": "77df3fbbf65ef4a062d2ffccf3fc56c67728d14872436191b0ca67d8478e1a981518fb9f11c337686711e62d72ebefb689b673ac63e27c57192dfa43f84dd2f3"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4+1.21",
+          "source": "modrinth",
+          "published": "2026-12-28T22:21:31.085911Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/EVckMC4B/shapeboard-1.7.4%2B1.21.jar",
+              "size": 263617,
+              "hashes": {
+                "sha1": "b08a557931dcf4767fa67b6d000ac2b80ce2e9c6",
+                "sha512": "e7ea0429f9eb783f8b7abbf9ab9c0a0b996171d7c1a34fdd41da773c5eed94c97df6dfddb10a3ed6c066ed483ccd33ca867bf2261a9d67e34e19976aca23208b"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.7.4",
+          "tag": "v1.7.4",
+          "source": "github",
+          "published": "2026-12-28T22:21:30Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "shapeboard-1.7.4+1.21.10.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.10.jar",
+              "size": 263596,
+              "minecraft": [
+                "1.21.10"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.11.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.11.jar",
+              "size": 263213,
+              "minecraft": [
+                "1.21.11"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.2.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.2.jar",
+              "size": 263622,
+              "minecraft": [
+                "1.21.2"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.3.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.3.jar",
+              "size": 263623,
+              "minecraft": [
+                "1.21.3"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.4.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.4.jar",
+              "size": 263622,
+              "minecraft": [
+                "1.21.4"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.5.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.5.jar",
+              "size": 263590,
+              "minecraft": [
+                "1.21.5"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.6.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.6.jar",
+              "size": 263596,
+              "minecraft": [
+                "1.21.6"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.7.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.7.jar",
+              "size": 263595,
+              "minecraft": [
+                "1.21.7"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.8.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.8.jar",
+              "size": 263596,
+              "minecraft": [
+                "1.21.8"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.9.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.9.jar",
+              "size": 263596,
+              "minecraft": [
+                "1.21.9"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+1.21.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B1.21.jar",
+              "size": 263617,
+              "minecraft": [
+                "1.21"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+26.1.2.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B26.1.2.jar",
+              "size": 263180,
+              "minecraft": [
+                "26.1.2"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+26.2.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B26.2.jar",
+              "size": 263173,
+              "minecraft": [
+                "26.2"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+26.3.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B26.3.jar",
+              "size": 263169,
+              "minecraft": [
+                "26.3"
+              ]
+            },
+            {
+              "name": "shapeboard-1.7.4+26.4.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B26.4.jar",
+              "size": 263164,
+              "minecraft": [
+                "26.4"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21",
+            "1.21.10",
+            "1.21.11",
+            "1.21.2",
+            "1.21.3",
+            "1.21.4",
+            "1.21.5",
+            "1.21.6",
+            "1.21.7",
+            "1.21.8",
+            "1.21.9",
+            "26.1.2",
+            "26.2",
+            "26.3",
+            "26.4"
+          ]
+        },
+        {
           "version": "1.7.3+26.4",
           "source": "modrinth",
           "published": "2026-12-18T06:23:46.367908Z",
@@ -9119,518 +9628,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "1.7.3+1.21.11",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:35.435259Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.11"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.11.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/b9Xk57tP/shapeboard-1.7.3%2B1.21.11.jar",
-              "size": 263218,
-              "hashes": {
-                "sha1": "67b3b10e17e0efce3d596715fee67da0c71dfb09",
-                "sha512": "1f00d9c6721e43ed282e57b0c81434e056c484dafb5b4b87cba63aa89587bc326138c6972873a8ec4e2bdc946a5908929b33030bcf839713975e884cd4617ef3"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.10",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:34.698440Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.10"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.10.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/ZazYoqWN/shapeboard-1.7.3%2B1.21.10.jar",
-              "size": 263601,
-              "hashes": {
-                "sha1": "6f3b8460f29eaf398017f01eb299c2b94ebd0b61",
-                "sha512": "36f78a8a7bd0d21fa1b59ac8d099f322fb35d3f605903bea12c63073680193316e18388880bde62c6ec2aaf557ea7bb608a20b22a1221fb695522d7146633521"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.9",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:34.288986Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.9"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.9.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/wfpUlbNK/shapeboard-1.7.3%2B1.21.9.jar",
-              "size": 263600,
-              "hashes": {
-                "sha1": "e9ac81f201fe3b95bcd9dca9e14fd2deccf77cd9",
-                "sha512": "11d66a794214bafa8fc4f0e372fc8e98ce28496f4e088e39f83a6c8ef580180fd7f192fc0e0d3286f9050a4599b60afc697310579c202fa2485610bb3e2dda70"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.8",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:33.698005Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.8"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.8.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/XdSkhZyU/shapeboard-1.7.3%2B1.21.8.jar",
-              "size": 263600,
-              "hashes": {
-                "sha1": "343ea2ce16ab08d17d080c9efe2f81b1c08e66ed",
-                "sha512": "17a6ce206a00c2b3fca4dc7a3ee3543a56be191e630ae5852577232f5d99ac53b5efa640e610b5a5e1fa464b2b17daed74eae63445cfa9ad63dd9bfeb8e05785"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.7",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:32.962776Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.7"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.7.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/oaObbtTl/shapeboard-1.7.3%2B1.21.7.jar",
-              "size": 263599,
-              "hashes": {
-                "sha1": "e1a893a12b73b431901d9c72af11585932b40fcd",
-                "sha512": "6e57e3ff1ae16ce4de59cd716def995a428be7615fcf7d6a293a92ec9e689906ea768a7f2d0f5fa2282fe4a50ce1c75c714f073e2162fcd84e2f765afcc6b978"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.6",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:32.245270Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.6"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.6.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/94dpFdGA/shapeboard-1.7.3%2B1.21.6.jar",
-              "size": 263600,
-              "hashes": {
-                "sha1": "3ff3d476946646f41d8a3ffe7a07ef257cf38b63",
-                "sha512": "be02597410a709da17700a51ef8d7875582962bfb30ff8998b3f7f6eb1896ad7efdf9a9c61106800c7e036c04b93e90dc745ed2f4be00007bb933308cde1ab94"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.5",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:31.743599Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.5"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.5.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/IxJ0kLCZ/shapeboard-1.7.3%2B1.21.5.jar",
-              "size": 263585,
-              "hashes": {
-                "sha1": "3ecdaf420aea1dc0a556ea0d723e7fd8aba7974a",
-                "sha512": "9afbbcb2565eb9f4a4fafc2ad93dab3b5096e9174cfe4886f0914e4061f4e1ed338f6d560c1a2fa30d6c2d01dff16eeef438d32c4f8730443d337ecf0488f864"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.4",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:31.135096Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.4.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/jorayq7a/shapeboard-1.7.3%2B1.21.4.jar",
-              "size": 263617,
-              "hashes": {
-                "sha1": "b08e728c7c87a9cd2cee060baa06dfa8eb5bd52a",
-                "sha512": "ce109dca456235c642eefaa7461cfee24940f5bff778a37b8c1a5d2c287e1bc7ed89d31ddc36a0941d0d3bdc497e616a732fc5373c3e0fd69ea295fcf1a3f152"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.3",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:30.550789Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.3.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/kpxkzaCD/shapeboard-1.7.3%2B1.21.3.jar",
-              "size": 263617,
-              "hashes": {
-                "sha1": "5da6a1196e5da9c3f11844d291b0f1b04ef689d9",
-                "sha512": "11dc4ca3ea44b8a21fe84c28dc0a29922cb9f8493b1f88cb0ff7ca3b92aef792313141f809effd00028bef40ee8045af78e95439fff8e30ed42b356507baaaae"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21.2",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:29.935025Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.2.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/fyvDXgZR/shapeboard-1.7.3%2B1.21.2.jar",
-              "size": 263617,
-              "hashes": {
-                "sha1": "2d6de7bd88cd0dd95755513d1d4cc43a8197d6bf",
-                "sha512": "d2ea2c41b3674c173e7064d23c8ec89391b0f6780fa3c5d1412d6d3fc783cbc35a0b7e179329ec62cca8f5ca469cabca70a336e5d01afb2e0f88dbd06f5d7f62"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3+1.21",
-          "source": "modrinth",
-          "published": "2026-12-18T05:53:29.283797Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21",
-            "1.21.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/5VySs8Cy/shapeboard-1.7.3%2B1.21.jar",
-              "size": 263612,
-              "hashes": {
-                "sha1": "8024167536846b76793dfa1ea0803856d329f8bd",
-                "sha512": "e9e038d434cb84c22273bce9de3a6329f181a99c819f5a3e6f9f7447d3759301d58e5f5b0fdc4b8255c1c420b838c5a4639ad065cbbe41f071390d655cbbb7b3"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.3",
-          "tag": "v1.7.3",
-          "source": "github",
-          "published": "2026-12-18T05:53:28Z",
-          "prerelease": false,
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+1.21.10.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.10.jar",
-              "size": 263601,
-              "minecraft": [
-                "1.21.10"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.11.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.11.jar",
-              "size": 263218,
-              "minecraft": [
-                "1.21.11"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.2.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.2.jar",
-              "size": 263617,
-              "minecraft": [
-                "1.21.2"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.3.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.3.jar",
-              "size": 263617,
-              "minecraft": [
-                "1.21.3"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.4.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.4.jar",
-              "size": 263617,
-              "minecraft": [
-                "1.21.4"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.5.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.5.jar",
-              "size": 263585,
-              "minecraft": [
-                "1.21.5"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.6.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.6.jar",
-              "size": 263600,
-              "minecraft": [
-                "1.21.6"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.7.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.7.jar",
-              "size": 263599,
-              "minecraft": [
-                "1.21.7"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.8.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.8.jar",
-              "size": 263600,
-              "minecraft": [
-                "1.21.8"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.9.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.9.jar",
-              "size": 263600,
-              "minecraft": [
-                "1.21.9"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+1.21.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B1.21.jar",
-              "size": 263612,
-              "minecraft": [
-                "1.21"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+26.1.2.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B26.1.2.jar",
-              "size": 263177,
-              "minecraft": [
-                "26.1.2"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+26.2.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B26.2.jar",
-              "size": 263170,
-              "minecraft": [
-                "26.2"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+26.3.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B26.3.jar",
-              "size": 263166,
-              "minecraft": [
-                "26.3"
-              ]
-            },
-            {
-              "name": "shapeboard-1.7.3+26.4.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.3/shapeboard-1.7.3%2B26.4.jar",
-              "size": 263161,
-              "minecraft": [
-                "26.4"
-              ]
-            }
-          ],
-          "minecraft": [
-            "1.21",
-            "1.21.10",
-            "1.21.11",
-            "1.21.2",
-            "1.21.3",
-            "1.21.4",
-            "1.21.5",
-            "1.21.6",
-            "1.21.7",
-            "1.21.8",
-            "1.21.9",
-            "26.1.2",
-            "26.2",
-            "26.3",
-            "26.4"
-          ]
-        },
-        {
-          "version": "1.7.2+26.4",
-          "source": "modrinth",
-          "published": "2026-12-12T20:28:31.327627Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.2+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/m21aZj3P/shapeboard-1.7.2%2B26.4.jar",
-              "size": 262468,
-              "hashes": {
-                "sha1": "a279de599b87c606079eab6c87dfbfeaaecb4383",
-                "sha512": "0f068545a7c5b2ed462205a397701f4351d32fdfea5200f0926a649756361bd5aa21d495843c0f7b499484d69c41c701f63bfbd8cf311813fa159f77237f034b"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.2+26.3",
-          "source": "modrinth",
-          "published": "2026-12-09T23:10:50.322115Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.2+26.3.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/GwugXqiw/shapeboard-1.7.2%2B26.3.jar",
-              "size": 262466,
-              "hashes": {
-                "sha1": "7d96997cf2e4625a1f09a4520e533b6440324c00",
-                "sha512": "72c4626f2c9c2b1e98c74244dbaf28bd91d7e1302846a813c06c94a2658ff9e244dc91bc1ee1b6a613860de8bdb5122733683a895cbef0e91047bc9d8dece6a0"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.2+26.2",
-          "source": "modrinth",
-          "published": "2026-12-09T23:10:49.910615Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.2"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.2+26.2.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/JnBJ7EWU/shapeboard-1.7.2%2B26.2.jar",
-              "size": 262470,
-              "hashes": {
-                "sha1": "464a7b7039ef6ee93986eb43dbb3989adc7969e8",
-                "sha512": "2f03edd8637fed3f98408e9f5335c0bbeeba7b48dbf4b983190acd2f78805b904776e20815805bdd12e095578579d2d6bdfcfb53978594ce7096139847a47c15"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.7.2+26.1.2",
-          "source": "modrinth",
-          "published": "2026-12-09T23:10:49.459373Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.1.2",
-            "26.1",
-            "26.1.1"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.2+26.1.2.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/C9HrQUhT/shapeboard-1.7.2%2B26.1.2.jar",
-              "size": 262477,
-              "hashes": {
-                "sha1": "cf54306f857db5f4b5c63e694bfd23e64bcec996",
-                "sha512": "6dc7d747606a93697c38bcbb7412f02b09f54baac2d453ed4969749c6e90135c4e23ef4ae42170a8e85b6cb2670eb9a0d77e6678dc77374cc2e0107c9364f900"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "1.7.3+26.4"
+      "latest": "1.7.4+26.4"
     },
     "shulkerfix": {
       "name": "ShulkerFix",
