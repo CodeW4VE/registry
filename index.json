@@ -12050,6 +12050,57 @@
       },
       "releases": [
         {
+          "version": "fabric-26.4.1-26.6.8",
+          "source": "modrinth",
+          "published": "2026-12-30T13:14:14.679793Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "xaerominimap-fabric-26.4.1-26.6.8.jar",
+              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/FIBAGeKL/xaerominimap-fabric-26.4.1-26.6.8.jar",
+              "size": 2214600,
+              "hashes": {
+                "sha1": "e3568a6157edaac287db26b694e92050c9c767af",
+                "sha512": "d61f846575868bae883afd2b16d12843b18e6c345381558a3263448c48c7a8897b3195db582728cbee011e28400d6a2811dd80a588fa689e2d617e9fe777290a"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "fabric-26.3-26.6.8",
+          "source": "modrinth",
+          "published": "2026-12-30T13:13:28.810277Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric",
+            "quilt"
+          ],
+          "files": [
+            {
+              "name": "xaerominimap-fabric-26.3-26.6.8.jar",
+              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/p9LXA4V1/xaerominimap-fabric-26.3-26.6.8.jar",
+              "size": 2233172,
+              "hashes": {
+                "sha1": "fc7a9b5927e599056a82655a083b90e33294425f",
+                "sha512": "7d8727801c8bd07aeaa845806c5ab067a0311c57f078c9cb4d7b841010c6f8d54edae613d5fdc652eda86c57f132b8d848346e3f81e0242e88f4e36808a055b1"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "fabric-26.4-26.6.4",
           "source": "modrinth",
           "published": "2026-12-14T21:18:56.744852Z",
@@ -12070,56 +12121,6 @@
               "hashes": {
                 "sha1": "c63057094c5c95c47ef34567beb400d64af11292",
                 "sha512": "b1e70dd1cc21a1e23e593f7ba32eb6ee11c596b8b501f9341fad7c774c0e1590f51c429c599fb7c9cc3b051a88552a40e2a86cf81fac3eb7a8d8c6832cceaa65"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "fabric-26.4-26.6.3",
-          "source": "modrinth",
-          "published": "2026-12-08T10:21:29.105776Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "xaerominimap-fabric-26.4-26.6.3.jar",
-              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/w99BTmsz/xaerominimap-fabric-26.4-26.6.3.jar",
-              "size": 2214129,
-              "hashes": {
-                "sha1": "fbb9141720496c351fa5f5f1fc697946e205f2cc",
-                "sha512": "b18ec9edc4558bede4cfd1db2f1cd239208667d6deade865bd8685016f23a9a46e91e6a96de9cc9acffe237364d7327adbef8ba2445ae7f5217d4ef7d0f8ddf7"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "fabric-26.3-26.6.3",
-          "source": "modrinth",
-          "published": "2026-12-08T10:20:22.935767Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.3"
-          ],
-          "loaders": [
-            "fabric",
-            "quilt"
-          ],
-          "files": [
-            {
-              "name": "xaerominimap-fabric-26.3-26.6.3.jar",
-              "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/nlWMQvIZ/xaerominimap-fabric-26.3-26.6.3.jar",
-              "size": 2233178,
-              "hashes": {
-                "sha1": "eb94e39d8ebaac93757b6249c7b013c81be08a19",
-                "sha512": "e1d2c59576032afb0dbff284d5af99d2641964430f8540e7f49dfb393cad18769546e38d6a7d5e3387cd54e81a6a4b405a0837affceb06cb9e883481f6899710"
               },
               "primary": true
             }
@@ -12354,7 +12355,7 @@
           ]
         }
       ],
-      "latest": "fabric-26.4-26.6.4"
+      "latest": "fabric-26.4.1-26.6.8"
     }
   },
   "profiles": {
