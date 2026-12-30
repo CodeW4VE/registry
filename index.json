@@ -518,6 +518,31 @@
       },
       "releases": [
         {
+          "version": "2.3.3+26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-30T06:27:55.035952Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4",
+            "26.4.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "beaconator-2.3.3+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/JnPcGvp8/beaconator-2.3.3%2B26.4.1.jar",
+              "size": 306075,
+              "hashes": {
+                "sha1": "6a24f4fe6dc8f41ab07001e0009e1b6f369fd432",
+                "sha512": "a5a27c0b327200b888f64f84212de8195b79bd7cfe763f2c07fb60b0c16c956c46fa367291806116fb3a0d11393a6939dcffb3ec1e0bc6634065155532d0a9a4"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "2.3.3+26.3",
           "source": "modrinth",
           "published": "2026-12-03T18:48:16.110911Z",
@@ -884,6 +909,14 @@
               "minecraft": [
                 "26.3"
               ]
+            },
+            {
+              "name": "beaconator-2.3.3+26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/Beaconator/releases/download/v2.3.3/beaconator-2.3.3%2B26.4.1.jar",
+              "size": 306075,
+              "minecraft": [
+                "26.4.1"
+              ]
             }
           ],
           "minecraft": [
@@ -898,7 +931,8 @@
             "1.21.7",
             "1.21.8",
             "26.1.2",
-            "26.3"
+            "26.3",
+            "26.4.1"
           ]
         },
         {
@@ -1068,33 +1102,9 @@
               "primary": true
             }
           ]
-        },
-        {
-          "version": "2.3.2+1.21.4",
-          "source": "modrinth",
-          "published": "2026-10-04T23:52:44.670261Z",
-          "prerelease": false,
-          "minecraft": [
-            "1.21.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "beaconator-2.3.2+1.21.4.jar",
-              "url": "https://cdn.modrinth.com/data/1LmFuBOw/versions/PGqdnkoq/beaconator-2.3.2%2B1.21.4.jar",
-              "size": 304061,
-              "hashes": {
-                "sha1": "fe379b7c96de9c803473a717f6398f7ad8fc1e6a",
-                "sha512": "0c76f048f790d3863fc8630255d452eef72caac660004813b768e3f92ce4116c88c834d62b111fd53ca231b4b1df40c0c10a299ba8406950cb16b9d8699bcac9"
-              },
-              "primary": true
-            }
-          ]
         }
       ],
-      "latest": "2.3.3+26.3"
+      "latest": "2.3.3+26.4.1"
     },
     "beep": {
       "name": "Beep",
@@ -9023,11 +9033,12 @@
       },
       "releases": [
         {
-          "version": "1.7.4+26.4",
+          "version": "1.7.4+26.4.1",
           "source": "modrinth",
-          "published": "2026-12-28T22:21:34.876139Z",
+          "published": "2026-12-30T06:27:54.108022Z",
           "prerelease": false,
           "minecraft": [
+            "26.4.1",
             "26.4"
           ],
           "loaders": [
@@ -9035,12 +9046,12 @@
           ],
           "files": [
             {
-              "name": "shapeboard-1.7.4+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/HlU82Z0m/shapeboard-1.7.4%2B26.4.jar",
-              "size": 263164,
+              "name": "shapeboard-1.7.4+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/7a5w22RW/shapeboard-1.7.4%2B26.4.1.jar",
+              "size": 263228,
               "hashes": {
-                "sha1": "4c5947a5f3ab5060b3a8ced443a29e038de9bd11",
-                "sha512": "c8f5cc8a12fdd897034479061144ade72c034c7eb60f7b4d159ccfcf30a14e47ae4970cbcc480a2b3b294e428431a1ecaac350a0bf22945047c42a12ae8123ae"
+                "sha1": "77c0c3342964c8b7105059abfca5b5f1c2a7178d",
+                "sha512": "d51d782af8b329146fca1c2c301bef026603d816a703e6ed8f200ba7b5c3f77fb9944d33480aa2f9d450d77f516d00bc3316f2368caf61c2ff68f989e2b06f03"
               },
               "primary": true
             }
@@ -9505,11 +9516,11 @@
               ]
             },
             {
-              "name": "shapeboard-1.7.4+26.4.jar",
-              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B26.4.jar",
-              "size": 263164,
+              "name": "shapeboard-1.7.4+26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/ShapeBoard/releases/download/v1.7.4/shapeboard-1.7.4%2B26.4.1.jar",
+              "size": 263228,
               "minecraft": [
-                "26.4"
+                "26.4.1"
               ]
             }
           ],
@@ -9528,31 +9539,7 @@
             "26.1.2",
             "26.2",
             "26.3",
-            "26.4"
-          ]
-        },
-        {
-          "version": "1.7.3+26.4",
-          "source": "modrinth",
-          "published": "2026-12-18T06:23:46.367908Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "shapeboard-1.7.3+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/kCd46bxP/shapeboard-1.7.3%2B26.4.jar",
-              "size": 263161,
-              "hashes": {
-                "sha1": "111a0f0e2aa52bb355499cef87d8121d15ed3350",
-                "sha512": "22a4f3c1f8a0a070e28844e9dc890b6bd78a0f5d505d35546063f78489353345a38e088074ea2c774da943abe071d9ac78482e3a512c9e2008043679ab025489"
-              },
-              "primary": true
-            }
+            "26.4.1"
           ]
         },
         {
@@ -9628,9 +9615,33 @@
               "primary": true
             }
           ]
+        },
+        {
+          "version": "1.7.3+1.21.11",
+          "source": "modrinth",
+          "published": "2026-12-18T05:53:35.435259Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.11"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "shapeboard-1.7.3+1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/42DAgMca/versions/b9Xk57tP/shapeboard-1.7.3%2B1.21.11.jar",
+              "size": 263218,
+              "hashes": {
+                "sha1": "67b3b10e17e0efce3d596715fee67da0c71dfb09",
+                "sha512": "1f00d9c6721e43ed282e57b0c81434e056c484dafb5b4b87cba63aa89587bc326138c6972873a8ec4e2bdc946a5908929b33030bcf839713975e884cd4617ef3"
+              },
+              "primary": true
+            }
+          ]
         }
       ],
-      "latest": "1.7.4+26.4"
+      "latest": "1.7.4+26.4.1"
     },
     "shulkerfix": {
       "name": "ShulkerFix",
@@ -11352,6 +11363,20 @@
       "conflicts": [],
       "releases": [
         {
+          "version": "1.1.1",
+          "tag": "v1.1.1",
+          "source": "github",
+          "published": "2026-12-30T07:29:21Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavechat-server-1.1.1.w4ve",
+              "url": "https://github.com/CodeW4VE/WaveChat-Server/releases/download/v1.1.1/wavechat-server-1.1.1.w4ve",
+              "size": 15194700
+            }
+          ]
+        },
+        {
           "version": "1.1.0",
           "tag": "v1.1.0",
           "source": "github",
@@ -11366,7 +11391,7 @@
           ]
         }
       ],
-      "latest": "1.1.0"
+      "latest": "1.1.1"
     },
     "wavemotes": {
       "name": "WaveChat",
@@ -11398,6 +11423,62 @@
         "server_side": "unsupported"
       },
       "releases": [
+        {
+          "version": "5.1.1",
+          "tag": "v5.1.1",
+          "source": "github",
+          "published": "2026-12-30T07:29:07Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "wavechat-5.1.1+1.21.10.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.1/wavechat-5.1.1%2B1.21.10.jar",
+              "size": 2834714,
+              "minecraft": [
+                "1.21.10"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.1+1.21.11.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.1/wavechat-5.1.1%2B1.21.11.jar",
+              "size": 2843245,
+              "minecraft": [
+                "1.21.11"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.1+1.21.4.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.1/wavechat-5.1.1%2B1.21.4.jar",
+              "size": 2828379,
+              "minecraft": [
+                "1.21.4"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.1+1.21.6.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.1/wavechat-5.1.1%2B1.21.6.jar",
+              "size": 2828628,
+              "minecraft": [
+                "1.21.6"
+              ]
+            },
+            {
+              "name": "wavechat-5.1.1+1.21.jar",
+              "url": "https://github.com/CodeW4VE/WaveChat/releases/download/v5.1.1/wavechat-5.1.1%2B1.21.jar",
+              "size": 2827827,
+              "minecraft": [
+                "1.21"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21",
+            "1.21.10",
+            "1.21.11",
+            "1.21.4",
+            "1.21.6"
+          ]
+        },
         {
           "version": "5.1.0",
           "tag": "v5.1.0",
@@ -11480,7 +11561,7 @@
           ]
         }
       ],
-      "latest": "5.1.0"
+      "latest": "5.1.1"
     },
     "where-is": {
       "name": "WhereIs",
