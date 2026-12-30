@@ -25,7 +25,8 @@ GUIDES = [
      ["index", "first-server", "how-it-works", "everyday", "from-mcdr",
       "reference", "troubleshooting", "fixes"]),
     ("wavechat", "WaveChat", "WaveChat", "https://github.com/CodeW4VE/WaveChat",
-     ["index", "how-it-works", "under-the-hood", "playing", "run-your-own", "troubleshooting"]),
+     ["index", "how-it-works", "under-the-hood", "playing", "run-your-own", "discord",
+      "troubleshooting"]),
 ]
 
 # Guides whose repository is private: the site never links into them, because
