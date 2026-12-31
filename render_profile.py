@@ -35,7 +35,7 @@ FEATURED = [
     ("minimap-sync", f"{RAW}/minimap-sync/1.21/docs/img/minimapsync.gif"),
     ("beaconator", f"{RAW}/Beaconator/main/docs/img/beaconator.gif"),
     ("regioncast", f"{RAW}/RegionCast/master/docs/regioncast.gif"),
-    ("wavematica", f"{RAW}/WaveMatica/wavematica-1.21/docs/img/wavematica-materials.jpg"),
+    ("wavematica", f"{RAW}/WaveMatica/wavematica-1.21/docs/img/wavematica.gif"),
     ("botinventory-carpet", f"{RAW}/BotInventory-Carpet/main/docs/img/botinventory.gif"),
 ]
 

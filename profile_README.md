@@ -10,7 +10,7 @@ Mods, plugins and tools for technical Minecraft servers. They add to the game wi
 | [Beaconator](https://github.com/CodeW4VE/Beaconator) | [RegionCast](https://github.com/CodeW4VE/RegionCast) |
 | [![Beaconator](https://raw.githubusercontent.com/CodeW4VE/Beaconator/main/docs/img/beaconator.gif)](https://github.com/CodeW4VE/Beaconator) | [![RegionCast](https://raw.githubusercontent.com/CodeW4VE/RegionCast/master/docs/regioncast.gif)](https://github.com/CodeW4VE/RegionCast) |
 | [WaveMatica](https://github.com/CodeW4VE/WaveMatica) | [BotInventory](https://github.com/CodeW4VE/BotInventory-Carpet) |
-| [![WaveMatica](https://raw.githubusercontent.com/CodeW4VE/WaveMatica/wavematica-1.21/docs/img/wavematica-materials.jpg)](https://github.com/CodeW4VE/WaveMatica) | [![BotInventory](https://raw.githubusercontent.com/CodeW4VE/BotInventory-Carpet/main/docs/img/botinventory.gif)](https://github.com/CodeW4VE/BotInventory-Carpet) |
+| [![WaveMatica](https://raw.githubusercontent.com/CodeW4VE/WaveMatica/wavematica-1.21/docs/img/wavematica.gif)](https://github.com/CodeW4VE/WaveMatica) | [![BotInventory](https://raw.githubusercontent.com/CodeW4VE/BotInventory-Carpet/main/docs/img/botinventory.gif)](https://github.com/CodeW4VE/BotInventory-Carpet) |
 
 ## w4ve
 
