@@ -3083,6 +3083,25 @@
       "conflicts": [],
       "releases": [
         {
+          "version": "4.2.2",
+          "tag": "v4.2.2",
+          "source": "github",
+          "published": "2026-12-31T14:25:32Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "DigAll-Total-v4.2.2.zip",
+              "url": "https://github.com/CodeW4VE/DigAll/releases/download/v4.2.2/DigAll-Total-v4.2.2.zip",
+              "size": 2905
+            },
+            {
+              "name": "DigAll-v4.2.2.mcdr",
+              "url": "https://github.com/CodeW4VE/DigAll/releases/download/v4.2.2/DigAll-v4.2.2.mcdr",
+              "size": 8324
+            }
+          ]
+        },
+        {
           "version": "4.2.1",
           "tag": "v4.2.1",
           "source": "github",
@@ -3097,7 +3116,7 @@
           ]
         }
       ],
-      "latest": "4.2.1"
+      "latest": "4.2.2"
     },
     "discord-todo-board": {
       "name": "Discord To-Do Board",
@@ -6279,6 +6298,14 @@
               "minecraft": [
                 "26.3"
               ]
+            },
+            {
+              "name": "mankedomath-1.2.1+26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/MankeDoMath/releases/download/v1.2.1/mankedomath-1.2.1%2B26.4.1.jar",
+              "size": 45219,
+              "minecraft": [
+                "26.4.1"
+              ]
             }
           ],
           "minecraft": [
@@ -6295,7 +6322,8 @@
             "1.21.9",
             "26.1.2",
             "26.2",
-            "26.3"
+            "26.3",
+            "26.4.1"
           ]
         },
         {
@@ -6544,6 +6572,118 @@
       },
       "releases": [
         {
+          "version": "1.1.0+26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-31T14:30:09.644575Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "mankelist-1.1.0+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/cvuaajxS/versions/3RCaezVn/mankelist-1.1.0%2B26.4.1.jar",
+              "size": 569278,
+              "hashes": {
+                "sha1": "b96a55257ac513799b01868a65e00e752eca32f7",
+                "sha512": "8832a1f2869a51d2b665378f1c9dfb0fabe26effcc129a216572b7df89958f084bfbb0beb61c6eee6b32ece0cdb54722570d30d1c0f2da7a30d29e2900deb842"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.1.0+26.3",
+          "source": "modrinth",
+          "published": "2026-12-31T14:30:07.963285Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.3"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "mankelist-1.1.0+26.3.jar",
+              "url": "https://cdn.modrinth.com/data/cvuaajxS/versions/O6yHQFmd/mankelist-1.1.0%2B26.3.jar",
+              "size": 569139,
+              "hashes": {
+                "sha1": "74b21f8767bb65868c2a3a4d0e9f093057be8cc5",
+                "sha512": "7bd818695f4fca0f6bb78fec388ae465e45b232f2ff6574a8e8c97a9b26c51ffc0b7ffadaedbecf11dac5c8da5c922b7020fe9f5dd906dbe0c2fed768d8a2c1b"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.1.0+1.21",
+          "source": "modrinth",
+          "published": "2026-12-31T14:30:05.876572Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "mankelist-1.1.0+1.21.jar",
+              "url": "https://cdn.modrinth.com/data/cvuaajxS/versions/YTXIuHV4/mankelist-1.1.0%2B1.21.jar",
+              "size": 568965,
+              "hashes": {
+                "sha1": "043c85dfc31f59f187877244f27b0d2591295e91",
+                "sha512": "589192be024aa879ec353abfb79234034ec004159636129561a4ecad3fb57ac5c37c3c04bbd492aa0b3e42721926f5e82b2d4a97fb1a3f8fd6c763081aa64ebc"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "tag": "v1.1.0",
+          "source": "github",
+          "published": "2026-12-31T14:29:58Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "mankelist-1.1.0+1.21.jar",
+              "url": "https://github.com/CodeW4VE/MankeList/releases/download/v1.1.0/mankelist-1.1.0%2B1.21.jar",
+              "size": 568965,
+              "minecraft": [
+                "1.21"
+              ]
+            },
+            {
+              "name": "mankelist-1.1.0+26.3.jar",
+              "url": "https://github.com/CodeW4VE/MankeList/releases/download/v1.1.0/mankelist-1.1.0%2B26.3.jar",
+              "size": 569149,
+              "minecraft": [
+                "26.3"
+              ]
+            },
+            {
+              "name": "mankelist-1.1.0+26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/MankeList/releases/download/v1.1.0/mankelist-1.1.0%2B26.4.1.jar",
+              "size": 569286,
+              "minecraft": [
+                "26.4.1"
+              ]
+            }
+          ],
+          "minecraft": [
+            "1.21",
+            "26.3",
+            "26.4.1"
+          ]
+        },
+        {
           "version": "1.0.1+1.21.6",
           "source": "modrinth",
           "published": "2026-12-14T08:07:42.731309Z",
@@ -6564,30 +6704,6 @@
               "hashes": {
                 "sha1": "402c7a970dc6897b014ac4d292e5a02ea462e120",
                 "sha512": "d051dabf9d77156ee2fd39245b0211425221aabb533e97b787f01a9002da93efec7055a8a843b86f9a69d0a25b71aab5b7ed6f594e0de8a90773302bb149db24"
-              },
-              "primary": true
-            }
-          ]
-        },
-        {
-          "version": "1.0.1+26.4",
-          "source": "modrinth",
-          "published": "2026-12-12T20:28:40.823536Z",
-          "prerelease": false,
-          "minecraft": [
-            "26.4"
-          ],
-          "loaders": [
-            "fabric"
-          ],
-          "files": [
-            {
-              "name": "mankelist-1.0.1+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/cvuaajxS/versions/rm0kNXSr/mankelist-1.0.1%2B26.4.jar",
-              "size": 474793,
-              "hashes": {
-                "sha1": "91232c3d746b3561b9ead3d10b8e50b61d044f4b",
-                "sha512": "b83272c6cee3a810313d548a18d38e2ce4d3e12f1308ad56a54b36c78b2c021a86998bb53962448a0d5e75ea203ac67b6466ff8e51c7cc33f4a0c5b5c5d0d5d0"
               },
               "primary": true
             }
@@ -6725,7 +6841,7 @@
           ]
         }
       ],
-      "latest": "1.0.1+1.21.6"
+      "latest": "1.1.0+26.4.1"
     },
     "mcdreforged": {
       "name": "MCDReforged",
@@ -6876,11 +6992,20 @@
               "minecraft": [
                 "26.3"
               ]
+            },
+            {
+              "name": "minimapsync-1.2.3-w4ve.3+mc26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/minimap-sync/releases/download/v1.2.3-w4ve.3/minimapsync-1.2.3-w4ve.3%2Bmc26.4.1.jar",
+              "size": 183982,
+              "minecraft": [
+                "26.4.1"
+              ]
             }
           ],
           "minecraft": [
             "1.21.1",
-            "26.3"
+            "26.3",
+            "26.4.1"
           ]
         },
         {
@@ -7253,6 +7378,20 @@
       "conflicts": [],
       "releases": [
         {
+          "version": "1.15.0-w4ve.1",
+          "tag": "v1.15.0-w4ve.1",
+          "source": "github",
+          "published": "2026-12-31T14:34:26Z",
+          "prerelease": false,
+          "files": [
+            {
+              "name": "PrimeBackup-v1.15.0.pyz",
+              "url": "https://github.com/CodeW4VE/PrimeBackup/releases/download/v1.15.0-w4ve.1/PrimeBackup-v1.15.0.pyz",
+              "size": 334868
+            }
+          ]
+        },
+        {
           "version": "1.13.1-w4ve.1",
           "tag": "v1.13.1-w4ve.1",
           "source": "github",
@@ -7267,7 +7406,7 @@
           ]
         }
       ],
-      "latest": "1.13.1-w4ve.1"
+      "latest": "1.15.0-w4ve.1"
     },
     "rconhush": {
       "name": "RconHush",
@@ -7523,11 +7662,12 @@
       },
       "releases": [
         {
-          "version": "1.0.2+26.4",
+          "version": "1.0.2+26.4.1",
           "source": "modrinth",
-          "published": "2026-12-12T20:28:41.732143Z",
+          "published": "2026-12-31T14:22:33.978934Z",
           "prerelease": false,
           "minecraft": [
+            "26.4.1",
             "26.4"
           ],
           "loaders": [
@@ -7535,12 +7675,12 @@
           ],
           "files": [
             {
-              "name": "regioncast-1.0.2+26.4.jar",
-              "url": "https://cdn.modrinth.com/data/t75vYk7n/versions/68klXyyX/regioncast-1.0.2%2B26.4.jar",
-              "size": 125707,
+              "name": "regioncast-1.0.2+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/t75vYk7n/versions/JElYJT3y/regioncast-1.0.2%2B26.4.1.jar",
+              "size": 125887,
               "hashes": {
-                "sha1": "b7635b0b03b77caac6fcaff9a7410df47bfc4a81",
-                "sha512": "04007fb6a698d2c8f7af6b99ceae87846402963c89e51ec18ad64f582b1610a47b83252a0c2c5e9abe42793bf5b68a2b59eae7949adad95dc6c12d346ebfbdc8"
+                "sha1": "c51e67f16d41d7f1eab4609928e8595a94721aa9",
+                "sha512": "f2431bd43b043f95c755f5e28ef43d26f3df4c30242e35b770c491d4f59cdaea31e04060780fcf16ef507250aec9494b1e51b655a130d13896e7ea6007388067"
               },
               "primary": true
             }
@@ -7617,11 +7757,20 @@
               "minecraft": [
                 "26.3"
               ]
+            },
+            {
+              "name": "regioncast-1.0.2+26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/RegionCast/releases/download/v1.0.2/regioncast-1.0.2%2B26.4.1.jar",
+              "size": 125887,
+              "minecraft": [
+                "26.4.1"
+              ]
             }
           ],
           "minecraft": [
             "1.21",
-            "26.3"
+            "26.3",
+            "26.4.1"
           ]
         },
         {
@@ -7706,7 +7855,7 @@
           ]
         }
       ],
-      "latest": "1.0.2+26.4"
+      "latest": "1.0.2+26.4.1"
     },
     "ripdeepslate": {
       "name": "RipDeepslate",
@@ -7735,6 +7884,31 @@
         "server_side": "required"
       },
       "releases": [
+        {
+          "version": "1.0.1+26.4.1",
+          "source": "modrinth",
+          "published": "2026-12-31T14:25:20.927947Z",
+          "prerelease": false,
+          "minecraft": [
+            "26.4.1",
+            "26.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "ripdeepslate-1.0.1+26.4.1.jar",
+              "url": "https://cdn.modrinth.com/data/Py3wTTzj/versions/627tHbev/ripdeepslate-1.0.1%2B26.4.1.jar",
+              "size": 17302,
+              "hashes": {
+                "sha1": "5abe3d8c0d608750eb73ed0c4d479b54a3ebebe7",
+                "sha512": "6fbe8a6a4b1ad7d5e37420bb9f1c774e0d9fe5b97e22141e29a75c0e44fe248a8be6c40e8eb1064207c683ea389f3724455e2875934073956a188e261a639c20"
+              },
+              "primary": true
+            }
+          ]
+        },
         {
           "version": "1.0.1+26.4",
           "source": "modrinth",
@@ -7862,12 +8036,21 @@
               "minecraft": [
                 "26.3"
               ]
+            },
+            {
+              "name": "ripdeepslate-1.0.1+26.4.1.jar",
+              "url": "https://github.com/CodeW4VE/RipDeepslate/releases/download/v1.0.1/ripdeepslate-1.0.1%2B26.4.1.jar",
+              "size": 17302,
+              "minecraft": [
+                "26.4.1"
+              ]
             }
           ],
           "minecraft": [
             "1.21",
             "26.2",
-            "26.3"
+            "26.3",
+            "26.4.1"
           ]
         },
         {
@@ -7910,7 +8093,7 @@
           ]
         }
       ],
-      "latest": "1.0.1+26.4"
+      "latest": "1.0.1+26.4.1"
     },
     "scalablelux": {
       "name": "ScalableLux",
