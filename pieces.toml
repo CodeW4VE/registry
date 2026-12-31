@@ -398,21 +398,6 @@ requires = []
 repo = "CodeW4VE/Schem-Converter"
 tags = ["discord", "litematica", "schematics"]
 
-[pieces.manke]
-name = "Manke"
-summary = "The Discord bot that runs MineWave. Public so you can read it, not packaged for you to install."
-blurb = "MineWave's own **Discord bot**: chat bridge, stats dashboards, roles, logs and more. Powered by monkeys, for monkeys. 🐒 Public to read, not packaged to install."
-type = "discord-bot"
-side = "standalone"
-origin = "w4ve"
-# Deliberately NOT a product. README says so, no release, no support.
-status = "infra"
-install_dir = "."
-requires = []
-repo = "CodeW4VE/Manke"
-tags = ["discord", "minewave", "reference"]
-
-
 # =============================================================================
 # THE PLATFORM (does not exist yet - listed so the plan is public)
 # =============================================================================

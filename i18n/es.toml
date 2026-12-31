@@ -266,10 +266,6 @@ summary = "Optimización de servidor que deja el comportamiento vanilla intacto.
 [pieces.malilib]
 summary = "Librería compartida de Litematica, MiniHUD y Tweakeroo."
 
-[pieces.manke]
-summary = "El bot de Discord que lleva MineWave. Público para que lo puedas leer, no empaquetado para que lo instales."
-blurb = "El **bot de Discord** propio de MineWave: puente de chat, paneles de stats, roles, logs y más. Hecho por monos, para monos. 🐒 Público para leerlo, no empaquetado para instalarlo."
-
 [pieces.mankedomath]
 summary = "Una calculadora dentro del juego: cuentas rápidas en el chat, con unidades de Minecraft como stacks, shulkers y ticks."
 blurb = "Una calculadora que **sabe lo que es una shulker box**. Ritmos de granja, cuentas de ítems y tiempos sin salir del juego, con stacks, shulker boxes, ticks y chunks como unidades de verdad: `5sb / 2h` te saca solo los ítems por hora."

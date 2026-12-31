@@ -6138,27 +6138,6 @@
       ],
       "latest": "0.31.2"
     },
-    "manke": {
-      "name": "Manke",
-      "summary": "The Discord bot that runs MineWave. Public so you can read it, not packaged for you to install.",
-      "blurb": "MineWave's own **Discord bot**: chat bridge, stats dashboards, roles, logs and more. Powered by monkeys, for monkeys. 🐒 Public to read, not packaged to install.",
-      "type": "discord-bot",
-      "side": "standalone",
-      "origin": "w4ve",
-      "status": "infra",
-      "install_dir": ".",
-      "requires": [],
-      "repo": "CodeW4VE/Manke",
-      "tags": [
-        "discord",
-        "minewave",
-        "reference"
-      ],
-      "id": "manke",
-      "conflicts": [],
-      "releases": [],
-      "latest": null
-    },
     "mankedomath": {
       "name": "MankeDoMath",
       "summary": "A calculator inside the game: quick maths in chat, with Minecraft units like stacks, shulkers and ticks.",
@@ -11424,6 +11403,129 @@
       },
       "releases": [
         {
+          "version": "5.1.1+1.21.11",
+          "source": "modrinth",
+          "published": "2026-12-31T05:55:32.622732Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.11"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "wavechat-5.1.1+1.21.11.jar",
+              "url": "https://cdn.modrinth.com/data/s0rCmAsD/versions/MTm92jI1/wavechat-5.1.1%2B1.21.11.jar",
+              "size": 2843245,
+              "hashes": {
+                "sha1": "43361b0fdafe0971e4c662816f5920ca0caa1a94",
+                "sha512": "28f6bd47a337cb0b7c7fa944e6a8f8b842731ff0f6ae7a6239b926f00c6dbe501c6b1abaa9766eb1e07fd9adafe5dc5040e7eb3763bab9c1fee9d34ac2b33569"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "5.1.1+1.21.10",
+          "source": "modrinth",
+          "published": "2026-12-31T05:55:31.332265Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.10"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "wavechat-5.1.1+1.21.10.jar",
+              "url": "https://cdn.modrinth.com/data/s0rCmAsD/versions/5IIQOE2b/wavechat-5.1.1%2B1.21.10.jar",
+              "size": 2834714,
+              "hashes": {
+                "sha1": "0038eb387b8abee74819fa4a28314fc668591019",
+                "sha512": "99a03a9168e1b73591bcf8bd3424a8de67c96f2268085ece57d57a152a9484fc30ed10bdfce37a9723497cba3e3f1f32fb11bdce33208d0ff592c6e76ae1fa91"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "5.1.1+1.21.6",
+          "source": "modrinth",
+          "published": "2026-12-31T05:55:30.037892Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.6",
+            "1.21.7",
+            "1.21.8"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "wavechat-5.1.1+1.21.6.jar",
+              "url": "https://cdn.modrinth.com/data/s0rCmAsD/versions/RJG7FABv/wavechat-5.1.1%2B1.21.6.jar",
+              "size": 2828628,
+              "hashes": {
+                "sha1": "cfdf032acc297d480f8d89e38de947be565c3469",
+                "sha512": "9d18546e613229a9a4c0e85aed3f51551d8db8d482b9d39eadec19251c9365118afa69bef61736e0c2d85576600ec5f8bde13083ae4cf3b0f03ca61463304dbf"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "5.1.1+1.21.4",
+          "source": "modrinth",
+          "published": "2026-12-31T05:55:28.565462Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21.4"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "wavechat-5.1.1+1.21.4.jar",
+              "url": "https://cdn.modrinth.com/data/s0rCmAsD/versions/47C42tEv/wavechat-5.1.1%2B1.21.4.jar",
+              "size": 2828379,
+              "hashes": {
+                "sha1": "588640b42eddac2445f0476e2bb0150df1723958",
+                "sha512": "2dbb5b3c7660c767061003dcc3a79a147022a03386ce352172d26afc6cf43a0e1a6ec42c879cb421657bbaa0cfd58dd37b2b523138120aa9bbc45b7fa4ebe06e"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
+          "version": "5.1.1+1.21",
+          "source": "modrinth",
+          "published": "2026-12-31T05:55:27.176996Z",
+          "prerelease": false,
+          "minecraft": [
+            "1.21",
+            "1.21.1"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "files": [
+            {
+              "name": "wavechat-5.1.1+1.21.jar",
+              "url": "https://cdn.modrinth.com/data/s0rCmAsD/versions/VeGQB3m4/wavechat-5.1.1%2B1.21.jar",
+              "size": 2827827,
+              "hashes": {
+                "sha1": "a36adcbcaad6ed312f206800dc2d1595708533b3",
+                "sha512": "a391af42161265950db82ffa95742f7b276a9b4316bd9265d23f95942c72296d6b4f51fce925cfe2e5fa2e5f630aa23d8eb1b5478e5d5a7babed064d559f97cb"
+              },
+              "primary": true
+            }
+          ]
+        },
+        {
           "version": "5.1.1",
           "tag": "v5.1.1",
           "source": "github",
@@ -11561,7 +11663,7 @@
           ]
         }
       ],
-      "latest": "5.1.1"
+      "latest": "5.1.1+1.21.11"
     },
     "where-is": {
       "name": "WhereIs",
